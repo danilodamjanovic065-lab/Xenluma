@@ -335,6 +335,14 @@ footer{border-top:1px solid var(--line);padding:44px 0 56px;color:var(--dim);fon
   .band .rings,.radar::after{display:none}
 }
 @media print{header.nav,.hero-bg,.band .rings{display:none}}
+.sample-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+.sample-img{display:block;border-radius:18px;border:1px solid var(--line2);overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.45);transform:rotate(-1.2deg);transition:transform .3s ease}
+.sample-img:hover{transform:rotate(0) scale(1.01)}
+.sample-img img{display:block;width:100%;height:auto}
+.sample-list{list-style:none;padding:0;margin:22px 0 28px;display:grid;gap:12px}
+.sample-list li{display:flex;gap:12px;color:var(--muted)}.sample-list b{color:var(--text)}
+.sample-list li::before{content:"";flex:none;width:8px;height:8px;margin-top:9px;border-radius:50%;background:var(--accent)}
+@media (max-width:860px){.sample-grid{grid-template-columns:1fr}.sample-img{transform:none}}
 </style>
 </head>
 <body>
@@ -346,7 +354,7 @@ footer{border-top:1px solid var(--line);padding:44px 0 56px;color:var(--dim);fon
     <nav aria-label="Main">
       <ul class="nav-links" id="navlinks">
         <li><a href="#how">How it works</a></li>
-        <li><a href="#packages">Packages</a></li>
+        <li><a href="#sample">Sample</a></li><li><a href="#packages">Packages</a></li>
         <li><a href="#tools">Tools</a></li>
         <li><a href="#principles">Principles</a></li>
         <li><a href="#faq">FAQ</a></li>
@@ -441,6 +449,26 @@ footer{border-top:1px solid var(--line);padding:44px 0 56px;color:var(--dim);fon
         </ul>
       </div>
     </div>
+  </div>
+</section>
+
+<!-- SAMPLE RESULT -->
+<section class="sec" id="sample" aria-labelledby="sm-h" style="padding-top:20px">
+  <div class="wrap sample-grid">
+    <div>
+      <p class="eyebrow rv">Sample result</p>
+      <h2 id="sm-h" class="rv d1">This is what lands <em class="s">in your inbox.</em></h2>
+      <p class="lead rv d2">A Bid-Ready result built on three live SAM.gov opportunities. Only the company is made up. Yours looks the same, built on your NAICS codes and your profile.</p>
+      <ul class="sample-list rv d2">
+        <li><span><b>The answer comes first.</b> Bid one, skip two, and why, in one line each.</span></li>
+        <li><span><b>We read the attachments.</b> Amendments, Q&amp;A and the statement of work, not just the notice.</span></li>
+        <li><span><b>Every point has a source.</b> You can check each line yourself in a minute.</span></li>
+      </ul>
+      <a class="btn btn-primary rv d3" href="sample/xenluma-bid-ready-sample.pdf" target="_blank" rel="noopener">Open the full sample (PDF, 3 pages) <span class="arr" aria-hidden="true">→</span></a>
+    </div>
+    <a class="sample-img rv d1" href="sample/xenluma-bid-ready-sample.pdf" target="_blank" rel="noopener" aria-label="Open the Bid-Ready sample result PDF">
+      <img src="sample/bid-ready-page1.png" width="935" height="1210" loading="lazy" alt="First page of a Bid-Ready sample result: three open federal opportunities for a fictional company, bid one, skip two, with due dates and a one-line reason for each">
+    </a>
   </div>
 </section>
 
