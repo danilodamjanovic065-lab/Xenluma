@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Xenluma, See the work before you pay for it</title>
-<meta name="description" content="You just opened a role for outbound, proposals, partnerships, RevOps or product marketing. Xenluma delivers a free, sourced piece of that work in 3–5 business days. You pay only after you've seen it.">
+<meta name="description" content="You just opened a role for outbound, proposals, partnerships, RevOps or product marketing. Xenluma delivers a free, sourced piece of that work in 3 to 5 business days. You pay only after you've seen it.">
 <meta name="theme-color" content="#0b0d0c">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/inter@5/index.css">
@@ -343,9 +343,132 @@ footer{border-top:1px solid var(--line);padding:44px 0 56px;color:var(--dim);fon
 .sample-list li{display:flex;gap:12px;color:var(--muted)}.sample-list b{color:var(--text)}
 .sample-list li::before{content:"";flex:none;width:8px;height:8px;margin-top:9px;border-radius:50%;background:var(--accent)}
 @media (max-width:860px){.sample-grid{grid-template-columns:1fr}.sample-img{transform:none}}
+
+/* ===== v2 dodaci ===== */
+.progress{position:fixed;left:0;top:0;height:3px;width:0;background:var(--accent);z-index:60;transition:width .1s linear}
+.pk-tabs{gap:8px}
+.ladder{grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch;gap:16px}
+.ladder .rung,.ladder .rung:nth-child(n){min-height:0}
+.ladder .rung-arrow{display:none}
+.rung{opacity:0;transform:translateY(14px);animation:rise .55s cubic-bezier(.2,.8,.2,1) forwards}
+.pk-panel:not(.on) .rung{animation:none;opacity:1;transform:none}
+.rung:nth-child(2){animation-delay:.06s}.rung:nth-child(3){animation-delay:.12s}.rung:nth-child(4){animation-delay:.18s}.rung:nth-child(5){animation-delay:.24s}.rung:nth-child(6){animation-delay:.3s}
+@keyframes rise{to{opacity:1;transform:none}}
+.rung .sub{font-size:13.5px;color:var(--accent);font-family:var(--mono);line-height:1.4}
+.rung ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.rung li{position:relative;padding-left:20px;color:var(--muted);font-size:14.5px;line-height:1.5}
+.rung li:before{content:"";position:absolute;left:0;top:.5em;width:8px;height:8px;border-radius:2px;background:var(--accent);opacity:.8}
+.rung .gl{font-size:13.5px;color:var(--text);border:1px solid rgba(200,245,106,.35);background:rgba(200,245,106,.07);border-radius:10px;padding:10px 12px;line-height:1.45}
+.rung .gl b{color:var(--accent)}
+.rung .mathlink{background:none;border:0;color:var(--accent);font:inherit;font-size:13.5px;cursor:pointer;text-align:left;padding:2px 0;min-height:32px}
+.rung .mathlink:hover{text-decoration:underline}
+.rung.free{box-shadow:0 0 0 0 rgba(200,245,106,.35);animation:rise .55s cubic-bezier(.2,.8,.2,1) forwards,pulse 3.2s ease-in-out 1s infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(200,245,106,.0)}50%{box-shadow:0 0 0 8px rgba(200,245,106,.08)}}
+.gl-list{display:grid;gap:10px}
+.gl-list p{font-size:14.5px;color:var(--muted)}
+.gl-list b{color:var(--text)}
+.parts{display:grid;gap:6px;margin:0;padding:0;list-style:none}
+.part{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) 78px;gap:10px;align-items:center;font-size:13.5px;color:var(--muted)}
+.part .pt{height:8px;border-radius:99px;background:var(--bg2);border:1px solid var(--line);overflow:hidden}
+.part .pt i{display:block;height:100%;background:var(--dim);border-radius:99px;width:0;transition:width .7s cubic-bezier(.2,.8,.2,1)}
+.part .pv{font-family:var(--mono);text-align:right;color:var(--text)}
+.calc-out.three{grid-template-columns:repeat(3,1fr)}
+.calc-out.three .stat.win{grid-column:auto}
+.calc-out.three .stat .v{font-size:22px}
+.calc-out.three .stat.win .v{font-size:26px}
+.tool-wide{grid-column:1/-1}
+.calc-cols{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.cap2{margin-top:18px;border:1px dashed var(--line2);border-radius:var(--radius);padding:20px 26px;color:var(--muted)}
+.cap2 strong{color:var(--text)}
+.terms{grid-template-columns:repeat(4,1fr)}
+.sendnote{margin-top:14px;border:1px solid var(--line);border-radius:var(--radius-s);padding:16px 18px;color:var(--muted);font-size:14.5px;background:var(--bg2)}
+.sendnote b{color:var(--text)}
+@media (max-width:1020px){.ladder{grid-template-columns:repeat(2,minmax(0,1fr))}.calc-cols{grid-template-columns:1fr}}
+@media (max-width:640px){
+  .ladder{grid-template-columns:1fr}
+  .calc-out.three{grid-template-columns:1fr}
+  .part{grid-template-columns:minmax(0,1fr) 70px}
+  .part .pt{display:none}
+  .terms{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){.rung,.rung.free{animation:none;opacity:1;transform:none}.part .pt i{transition:none}}
+
+.gl-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.gl-quiz{grid-column:auto}
+.gl-card{display:flex;flex-direction:column;gap:12px;border:1px solid var(--line);background:var(--surface);border-radius:var(--radius);padding:20px;transition:transform .25s ease,border-color .25s,box-shadow .25s;color:var(--text)}
+.gl-card:hover{transform:translateY(-4px);border-color:var(--accent);box-shadow:0 14px 34px -18px rgba(200,245,106,.45)}
+.gl-top{display:flex;align-items:center;gap:10px;font-size:16px}
+.gl-top .chip{width:28px;height:28px;border-radius:8px;display:grid;place-items:center;font-family:var(--mono);font-size:11.5px;font-weight:700;color:var(--accent-ink)}
+.gl-free{font-size:14px;color:var(--muted);line-height:1.45;flex:1}
+.gl-free i{font-style:normal;font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--accent-ink);background:var(--accent);border-radius:6px;padding:2px 6px;margin-right:4px}
+.gl-prices{display:grid;gap:4px;font-size:14px;color:var(--muted);border-top:1px dashed var(--line2);padding-top:12px}
+.gl-prices b{color:var(--text);font-size:17px;font-family:var(--mono)}
+@media (max-width:1200px){.gl-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.gl-quiz{grid-column:1/-1}}
+@media (max-width:1020px){.gl-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.gl-quiz{grid-column:1/-1}}
+@media (max-width:640px){.gl-grid{grid-template-columns:1fr}}
+.gl-card,.gl-card:hover{text-decoration:none}.gl-card *{text-decoration:none}.gl-quiz{border-style:dashed;background:transparent}
+
+/* ===== v3: izbor paketa odmah vidljiv ===== */
+.pk-choose-head{margin:6px 0 18px;display:grid;gap:6px}
+.pk-choose-head h3{font-size:clamp(26px,4vw,38px);letter-spacing:-.02em}
+.pk-choose-head p{color:var(--muted);font-size:16px;max-width:640px}
+.pk-bar{position:sticky;top:var(--navh,64px);z-index:40;background:rgba(11,13,12,.94);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:10px 0 12px;margin-bottom:22px}
+.pk-bar-top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:8px;font-size:14px;color:var(--muted)}
+.pk-bar-top b{color:var(--accent);font-family:var(--mono);font-size:12px;text-transform:uppercase;letter-spacing:.08em}
+.pk-scroll{overflow-x:auto;scrollbar-width:thin;-webkit-overflow-scrolling:touch;position:relative}
+.pk-tabs{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:6px;margin:0;flex-wrap:nowrap}
+.pk-tab{border-radius:14px;padding:10px 12px 10px 10px;gap:9px;position:relative;text-align:left;min-height:58px}
+.pk-tab .pk-tab-t{display:grid;gap:2px;line-height:1.2;min-width:0}
+.pk-tab .pk-tab-t b{font-size:14px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pk-tab .pk-tab-t small{font-size:12px;font-weight:500;opacity:.75;font-family:var(--mono)}
+.pk-tab .pk-num{position:absolute;top:5px;right:8px;font-family:var(--mono);font-size:10.5px;opacity:.55}
+.pk-tab[aria-selected="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);box-shadow:0 8px 24px -10px rgba(200,245,106,.7)}
+.pk-tab[aria-selected="true"] .pk-tab-t small{opacity:.85}
+.pk-swipe{display:none;margin:8px 0 0;font-size:12.5px;color:var(--accent);font-family:var(--mono)}
+.pk-pos{display:flex;align-items:center;gap:10px;font-family:var(--mono);font-size:12.5px;text-transform:uppercase;letter-spacing:.08em;color:var(--accent);margin-bottom:16px}
+.pk-pos .chip{width:24px;height:24px;border-radius:7px;display:grid;place-items:center;font-size:11px;font-weight:700;color:var(--accent-ink)}
+.pk-next{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:28px;border-top:1px dashed var(--line2);padding-top:22px}
+.pk-nx{display:grid;gap:4px;text-align:left;background:var(--bg2);border:1px solid var(--line2);border-radius:14px;padding:14px 18px;cursor:pointer;color:var(--text);font:inherit;min-height:64px;transition:border-color .2s,transform .2s}
+.pk-nx:hover{border-color:var(--accent);transform:translateY(-2px)}
+.pk-nx small{font-size:12px;color:var(--muted);font-family:var(--mono);text-transform:uppercase;letter-spacing:.05em}
+.pk-nx b{font-size:17px}
+.pk-nx.next{text-align:right;border-color:rgba(200,245,106,.45)}
+.pk-nx.next b{color:var(--accent)}
+@media (max-width:1100px){
+  .pk-tabs{display:flex;gap:8px;width:max-content;min-width:100%}
+  .pk-tab{flex:0 0 auto;min-width:176px}
+  .pk-swipe{display:block}
+  .pk-bar.scrollable .pk-scroll{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 48px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 48px),transparent)}
+  .pk-bar.scrollable:not(.has-more) .pk-scroll{-webkit-mask-image:none;mask-image:none}
+  .pk-bar:not(.has-more) .pk-swipe{opacity:.0}
+}
+@media (max-width:640px){
+  .pk-bar-top span{display:none}
+  .pk-tab{min-width:158px}
+  .pk-next{grid-template-columns:1fr}
+  .pk-nx.next{text-align:left}
+}
+.pk-tab .pk-tab-t b{white-space:normal;overflow:visible;text-overflow:clip;font-size:13.5px;line-height:1.18}
+.pk-tab{padding-right:18px}
+@media (max-width:1100px){.pk-tab .pk-tab-t b{white-space:nowrap}}
+
+/* ===== spoj6: 9 paketa, grupe stepenica ===== */
+.lad-group{margin-top:22px}
+.lad-group:first-child{margin-top:0}
+.lad-group h5{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 12px;font-size:16px;margin:0 0 12px;color:var(--text);font-weight:700}
+.lad-group h5 small{font-size:13px;font-weight:500;color:var(--muted)}
+.slots-tag{justify-self:start;font-family:var(--mono);font-size:11.5px;text-transform:uppercase;letter-spacing:.05em;color:var(--accent);border:1px solid rgba(200,245,106,.4);border-radius:6px;padding:3px 8px}
+@media (max-width:640px){
+  .lad-group{margin-top:18px}
+  .rung{padding:18px 16px}
+  .rung li{font-size:14px}
+}
+#packages [id],.pk-panel,[id^="pk-"]{scroll-margin-top:190px}
+
 </style>
 </head>
 <body>
+<div class="progress" id="progress" aria-hidden="true"></div>
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="nav" id="top">
@@ -375,15 +498,15 @@ footer{border-top:1px solid var(--line);padding:44px 0 56px;color:var(--dim);fon
     <div>
       <p class="eyebrow rv">Signal-based work for B2B teams</p>
       <h1 id="h1" class="rv d1">You just opened the role. <em class="s">The work</em> can start this week.</h1>
-      <p class="lead rv d2">We spot fresh signals, a new role, a new contract, a merger, and hand you a free, sourced piece of that work in 3–5 business days. You pay only after you've seen it.</p>
+      <p class="lead rv d2">We spot fresh signals, such as a new role or a new contract. Then we hand you a free, sourced piece of that work in 3 to 5 business days. You pay only after you've seen it.</p>
       <div class="hero-cta rv d3">
         <a class="btn btn-primary" href="#request">Request your free result <span class="arr" aria-hidden="true">→</span></a>
-        <a class="btn btn-ghost" href="#packages">See the 5 packages</a>
+        <a class="btn btn-ghost" href="#packages">See all 9 packages</a>
       </div>
       <ul class="hero-facts rv d3">
         <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>No logins or data access before you pay</li>
         <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Every point with its link and date</li>
-        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Cancel monthly plans any week</li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Cancel monthly plans with 7 days notice</li>
       </ul>
     </div>
 
@@ -402,13 +525,24 @@ footer{border-top:1px solid var(--line);padding:44px 0 56px;color:var(--dim);fon
   <div class="strip-track" id="strip"></div>
 </div>
 
+<!-- GLANCE -->
+<section class="sec" id="glance" aria-labelledby="gl-h" style="padding:56px 0 8px">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow rv">What you get and what it costs</p>
+      <h2 id="gl-h" class="rv d1">Free first. <em class="s">Then you choose.</em></h2>
+    </div>
+    <div class="gl-grid" id="glgrid"></div>
+  </div>
+</section>
+
 <!-- HOW -->
 <section class="sec" id="how" aria-labelledby="how-h">
   <div class="wrap">
     <div class="sec-head">
       <p class="eyebrow rv">How it works</p>
       <h2 id="how-h" class="rv d1">Result first. <em class="s">Call after.</em></h2>
-      <p class="lead rv d2">Most firms pitch, then ask for a call, then start. We flip it: you judge us on real work for your company, before any money or meeting.</p>
+      <p class="lead rv d2">Most firms pitch first and ask for a call next. We flip it. You judge us on real work for your company. You see it before you pay or meet us.</p>
     </div>
     <div class="how-grid">
       <article class="how-card rv">
@@ -421,13 +555,13 @@ footer{border-top:1px solid var(--line);padding:44px 0 56px;color:var(--dim);fon
         <div class="ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 12v8H4v-8M2 7h20v5H2zM12 22V7M12 7H7.5a2.5 2.5 0 1 1 0-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 1 0 0-5C13 2 12 7 12 7z"/></svg></div>
         <p class="num">02 · Free result</p>
         <h3>You get real work, free</h3>
-        <p>Target accounts, open solicitations, a partner map, a duplicate map or a competitor read, built for your company in 3–5 business days, every point sourced.</p>
+        <p>Whichever package fits, you get a free result built for your company in 3 to 5 business days. Every point is sourced.</p>
       </article>
       <article class="how-card rv d2">
         <div class="ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 20h4v-5h5v-5h5V5h4"/></svg></div>
-        <p class="num">03 · Small step, then monthly</p>
+        <p class="num">03 · You choose how far</p>
         <h3>Climb only if it's useful</h3>
-        <p>Next is one small paid package with a clear deadline. The monthly plan comes only after that. If the free result isn't useful, you won't hear from us again.</p>
+        <p>After that you choose how far we go. Take a one-time package or a monthly plan, or let us do the whole job. If the free result isn't useful, you won't hear from us again.</p>
       </article>
     </div>
 
@@ -436,16 +570,16 @@ footer{border-top:1px solid var(--line);padding:44px 0 56px;color:var(--dim);fon
         <h3><span class="tag">Today</span> While the seat is open</h3>
         <ul>
           <li>The new hire spends the first weeks building a list or a map before doing the actual job.</li>
-          <li>Deadlines, partners and competitors don't wait for the hiring process.</li>
+          <li>Deadlines and competitors don't wait for the hiring process.</li>
           <li>Research piles up on the people who are already busy.</li>
         </ul>
       </div>
       <div class="vs-card us rv d1">
         <h3><span class="tag" style="color:var(--accent);border-color:rgba(200,245,106,.4)">With Xenluma</span> We don't replace the hire</h3>
         <ul>
-          <li>Your new person starts on day one with a ready list, map or matrix.</li>
+          <li>Your new person starts on day one with a ready list or map.</li>
           <li>The work keeps moving while the role is still open.</li>
-          <li>Monthly plans are priced below what the same role costs you.</li>
+          <li>Every price is 70% of what the same work costs when you buy it piece by piece.</li>
         </ul>
       </div>
     </div>
@@ -458,9 +592,9 @@ footer{border-top:1px solid var(--line);padding:44px 0 56px;color:var(--dim);fon
     <div>
       <p class="eyebrow rv">Sample result</p>
       <h2 id="sm-h" class="rv d1">This is what lands <em class="s">in your inbox.</em></h2>
-      <p class="lead rv d2">A Bid-Ready result built on three live SAM.gov opportunities. Only the company is made up. Yours looks the same, built on your NAICS codes and your profile.</p>
+      <p class="lead rv d2">A free Bid Radar result built on three live SAM.gov opportunities. Only the company is made up. Yours looks the same, built on your NAICS codes and your profile.</p>
       <ul class="sample-list rv d2">
-        <li><span><b>The answer comes first.</b> Bid one, skip two, and why, in one line each.</span></li>
+        <li><span><b>The answer comes first.</b> Bid one and skip two. Each has its reason in one line.</span></li>
         <li><span><b>We read the attachments.</b> Amendments, Q&amp;A and the statement of work, not just the notice.</span></li>
         <li><span><b>Every point has a source.</b> You can check each line yourself in a minute.</span></li>
       </ul>
@@ -477,19 +611,29 @@ footer{border-top:1px solid var(--line);padding:44px 0 56px;color:var(--dim);fon
   <div class="wrap">
     <div class="sec-head">
       <p class="eyebrow rv">Packages</p>
-      <h2 id="pk-h" class="rv d1">Five packages. <em class="s">Three steps each.</em></h2>
-      <p class="lead rv d2">Pick the one that matches what you just opened. Every package starts with a free result, then a small one-time package, then a monthly plan.</p>
+      <h2 id="pk-h" class="rv d1">Nine packages. <em class="s">You choose how far we go.</em></h2>
+      <p class="lead rv d2">Every package starts with a free result. After that you choose how far we go. Take a one-time package or a monthly plan, or let us do the whole job.</p>
     </div>
 
-    <div class="pk-tabs rv" role="tablist" aria-label="Packages" id="pktabs"></div>
+    <div class="pk-choose-head" id="pkchoose">
+      <h3>Choose a package</h3>
+      <p>There are 9 packages. Pick one below to see its steps and prices. Each one starts with a free result.</p>
+    </div>
+  </div>
+  <div class="pk-bar" id="pkbar">
+    <div class="wrap">
+      <div class="pk-bar-top"><b>Choose a package</b><span id="pkcount" aria-live="polite">Showing 1 of 9</span></div>
+      <div class="pk-scroll" id="pkscroll">
+        <div class="pk-tabs" role="tablist" aria-label="Choose a package" id="pktabs"></div>
+      </div>
+      <p class="pk-swipe" id="pkswipe" aria-hidden="true">Swipe to see all 9 packages →</p>
+    </div>
+  </div>
+  <div class="wrap">
     <div id="pkpanels"></div>
 
-    <div class="terms">
-      <div class="term rv"><b>One-time packages</b>Invoiced when delivered.</div>
-      <div class="term rv d1"><b>Monthly plans</b>Invoiced every week for what was delivered. Due in 3 days; work pauses if payment is late.</div>
-      <div class="term rv d2"><b>Cancel any week</b>No long contracts on monthly plans.</div>
-      <div class="term rv d3"><b>Your domain stays yours</b>We never send from your domains. We load messages into your tool and you press start.</div>
-    </div>
+    <div class="terms"><div class="term rv"><b>One-time packages</b>Paid in full in advance. Work starts when we have the payment and the signed Order Form.</div><div class="term rv d1"><b>Monthly plans</b>Paid monthly in advance. Invoices are due in 3 days. If one is 3 days late, work pauses until it is paid.</div><div class="term rv d2"><b>Cancel with 7 days notice</b>Monthly plans run month to month. Cancel by email and we refund full unused weeks.</div><div class="term rv d3"><b>Guarantees are paid back</b>If a guarantee says a week or a deliverable is not charged and you already paid, we credit your next invoice or refund within 14 days.</div></div>
+    <div class="sendnote"><b>Payment.</b> Bank transfer in US dollars. Pay Per Meeting is invoiced monthly, after the meetings are held. All prices are in US dollars.</div>
   </div>
 </section>
 
@@ -503,38 +647,51 @@ footer{border-top:1px solid var(--line);padding:44px 0 56px;color:var(--dim);fon
     </div>
     <div class="tools-grid">
       <!-- calculator -->
-      <div class="tool rv" id="calc">
+      <div class="tool tool-wide rv" id="calc">
         <div class="tool-head">
           <div class="ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 10h2M12 10h2M16 10h0M8 14h2M12 14h2M8 18h2M12 18h4"/></svg></div>
-          <div><h3>Role cost vs. our monthly plan</h3><p>What the same work costs you in-house.</p></div>
+          <div><h3>Buy it piece by piece, or from us</h3><p>Add up what the same work costs when you buy it piece by piece. Our price is 70% of that.</p></div>
         </div>
-        <div class="field">
-          <span class="lbl" id="calc-pk-l">Package</span>
-          <div class="seg" id="calcseg" role="group" aria-labelledby="calc-pk-l"></div>
+        <div class="calc-cols">
+          <div style="display:grid;gap:18px;align-content:start">
+            <div class="field">
+              <span class="lbl" id="calc-pk-l">Package</span>
+              <div class="seg" id="calcseg" role="group" aria-labelledby="calc-pk-l"></div>
+            </div>
+            <div class="field">
+              <span class="lbl" id="calc-st-l">Step</span>
+              <div class="seg" id="calcsteps" role="group" aria-labelledby="calc-st-l"></div>
+            </div>
+            <div class="field">
+              <label for="owncost">What you pay today for this work (optional)</label>
+              <div class="money-in"><span>$</span><input id="owncost" inputmode="numeric" autocomplete="off" aria-describedby="owncost-h" placeholder="optional"></div>
+              <span class="hint" id="owncost-h">Replace our total with your own number to compare.</span>
+            </div>
+            <div class="field" id="monthsrow" hidden>
+              <label for="months">Months: <b id="monthsv">6</b></label>
+              <input type="range" id="months" min="1" max="12" value="6">
+            </div>
+          </div>
+          <div style="display:grid;gap:18px;align-content:start">
+            <h4 id="calctitle" style="font-size:17px"></h4>
+            <div class="calc-out three" aria-live="polite">
+              <div class="stat"><div class="k" id="o-k1">Piece by piece</div><div class="v" id="o-sep" data-v="0">$0</div></div>
+              <div class="stat"><div class="k">Xenluma</div><div class="v" id="o-us" data-v="0">$0</div></div>
+              <div class="stat win"><div class="k" id="o-k3">You keep</div><div class="v" id="o-diff" data-v="0">$0</div></div>
+            </div>
+            <div class="bars" aria-hidden="true">
+              <div class="bar"><span>Piece by piece</span><div class="bar-track"><div class="bar-fill" id="b-sep" style="background:var(--dim)"></div></div></div>
+              <div class="bar"><span>Xenluma</span><div class="bar-track"><div class="bar-fill" id="b-us" style="background:var(--accent)"></div></div></div>
+            </div>
+            <div id="partshead"><span class="lbl" style="font-size:14px;font-weight:600">What is in the price, if you hired it separately</span></div>
+            <ul class="parts" id="parts"></ul>
+            <p class="fine" id="calcnote"></p>
+          </div>
         </div>
-        <div class="field">
-          <label for="rolecost">Monthly cost of the role to you (salary, taxes, benefits, tools)</label>
-          <div class="money-in"><span>$</span><input id="rolecost" inputmode="numeric" autocomplete="off" aria-describedby="rolecost-h"></div>
-          <span class="hint" id="rolecost-h">Pre-filled with our estimate. Replace it with your own number.</span>
-        </div>
-        <div class="field">
-          <label for="months">Months: <b id="monthsv">6</b></label>
-          <input type="range" id="months" min="1" max="12" value="6">
-        </div>
-        <div class="calc-out" aria-live="polite">
-          <div class="stat"><div class="k">The role</div><div class="v" id="o-role">—</div></div>
-          <div class="stat"><div class="k">Our monthly plan</div><div class="v" id="o-us">—</div></div>
-          <div class="stat win"><div class="k">Difference over <span id="o-m">6</span> months</div><div class="v" id="o-diff">—</div></div>
-        </div>
-        <div class="bars" aria-hidden="true">
-          <div class="bar"><span>The role</span><div class="bar-track"><div class="bar-fill" id="b-role" style="background:var(--dim)"></div></div></div>
-          <div class="bar"><span>Xenluma</span><div class="bar-track"><div class="bar-fill" id="b-us" style="background:var(--accent)"></div></div></div>
-        </div>
-        <p class="fine" id="calcnote"></p>
       </div>
 
       <!-- quiz -->
-      <div class="tool rv d1" id="quiz">
+      <div class="tool tool-wide rv d1" id="quiz">
         <div class="tool-head">
           <div class="ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m16.2 7.8-2.1 6.3-6.3 2.1 2.1-6.3z"/></svg></div>
           <div><h3>Which package fits you?</h3><p>Three questions, about 20 seconds.</p></div>
@@ -542,17 +699,21 @@ footer{border-top:1px solid var(--line);padding:44px 0 56px;color:var(--dim);fon
         <div class="quiz-progress" aria-hidden="true"><i class="on"></i><i></i><i></i></div>
         <form id="quizform" novalidate>
           <fieldset class="quiz-q" data-q="0">
-            <legend>1. What just changed at your company?</legend>
+            <legend>1. What do you need done?</legend>
             <div class="opts">
-              <label class="opt"><input type="radio" name="q0" value="outbound">We opened an SDR, BDR, AE, demand gen or head of sales role</label>
-              <label class="opt"><input type="radio" name="q0" value="bid">We opened a proposal or capture role, or won a federal contract</label>
-              <label class="opt"><input type="radio" name="q0" value="partner">We opened a partnerships, channel or alliances role</label>
-              <label class="opt"><input type="radio" name="q0" value="clean">We opened a RevOps or sales ops role, or merged with another company</label>
-              <label class="opt"><input type="radio" name="q0" value="rival">We opened a product marketing role</label>
+              <label class="opt"><input type="radio" name="q0" value="target">A list of companies my sales team should contact now</label>
+              <label class="opt"><input type="radio" name="q0" value="meetings">Qualified meetings on my calendar, with the sending done for me</label>
+              <label class="opt"><input type="radio" name="q0" value="closing">Proposals and sales plans prepared for my sellers, and a closer on the calls</label>
+              <label class="opt"><input type="radio" name="q0" value="radar">To know which federal bids are worth my time</label>
+              <label class="opt"><input type="radio" name="q0" value="bidready">A complete federal proposal written and ready early</label>
+              <label class="opt"><input type="radio" name="q0" value="postaward">Help keeping my federal contracts on track after I win them</label>
+              <label class="opt"><input type="radio" name="q0" value="partner">Partners who send us customers, and the channel run for us</label>
+              <label class="opt"><input type="radio" name="q0" value="clean">A CRM with no duplicates that leadership trusts</label>
+              <label class="opt"><input type="radio" name="q0" value="rival">To see every move our competitors make</label>
             </div>
           </fieldset>
           <fieldset class="quiz-q" data-q="1" hidden>
-            <legend>2. Where is that role right now?</legend>
+            <legend>2. Where is the role for this work right now?</legend>
             <div class="opts">
               <label class="opt"><input type="radio" name="q1" value="open">Still open, nobody in the seat yet</label>
               <label class="opt"><input type="radio" name="q1" value="new">Just filled, the person is starting soon</label>
@@ -563,8 +724,8 @@ footer{border-top:1px solid var(--line);padding:44px 0 56px;color:var(--dim);fon
             <legend>3. How do you want to start?</legend>
             <div class="opts">
               <label class="opt"><input type="radio" name="q2" value="free">See a free result first</label>
-              <label class="opt"><input type="radio" name="q2" value="entry">A small paid package with a clear deadline</label>
-              <label class="opt"><input type="radio" name="q2" value="main">Ongoing work every week</label>
+              <label class="opt"><input type="radio" name="q2" value="once">A one-time package with a clear deadline</label>
+              <label class="opt"><input type="radio" name="q2" value="main">Ongoing work every month</label>
             </div>
           </fieldset>
           <p class="err" id="quizerr" role="alert"></p>
@@ -585,20 +746,18 @@ footer{border-top:1px solid var(--line);padding:44px 0 56px;color:var(--dim);fon
     <div class="sec-head">
       <p class="eyebrow rv">Principles</p>
       <h2 id="pr-h" class="rv d1">No made-up numbers. <em class="s">Just the work.</em></h2>
-      <p class="lead rv d2">We don't show logos, testimonials or results we can't back up. Here is what you can hold us to instead.</p>
+      <p class="lead rv d2">We don't show logos or testimonials. We don't show results we can't back up. Here is what you can hold us to instead.</p>
     </div>
     <div class="prin-grid">
-      <div class="prin rv"><div class="ico" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg></div><h3>Every point is sourced</h3><p>Each account, partner, solicitation or competitor move comes with its public link and date, so you can check it yourself.</p></div>
+      <div class="prin rv"><div class="ico" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg></div><h3>Every point is sourced</h3><p>Each account or partner comes with its public link and date. So does each solicitation and competitor move. You can check it yourself.</p></div>
       <div class="prin rv d1"><div class="ico" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div><h3>No access before you pay</h3><p>Free results use public data and your website. No CRM logins, no inbox access. Clean Pipeline needs only a plain export without contact data.</p></div>
-      <div class="prin rv d2"><div class="ico" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><h3>Guarantees with names</h3><p>"On time or that week is free." "Two days early or it's free." "25 in 7." Each one says exactly what happens if we miss.</p></div>
-      <div class="prin rv"><div class="ico" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M4.9 4.9l14.2 14.2"/></svg></div><h3>We say what we don't promise</h3><p>Meetings, won bids, signed partners: those depend on your conversations. We promise the work and its deadlines.</p></div>
-      <div class="prin rv d1"><div class="ico" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4z"/></svg></div><h3>Your tool, your start button</h3><p>We never send from your domains. Messages go into your own tool and you decide when they go out.</p></div>
-      <div class="prin rv d2"><div class="ico" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 15l2 2 4-4"/></svg></div><h3>Public documents only</h3><p>For federal work we use public solicitation documents and public company data only, no CUI, ITAR-controlled or classified information.</p></div>
+      <div class="prin rv d2"><div class="ico" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><h3>Guarantees with names</h3><p>"On time or that week is free." "Two days early or it's free." "25 in 7." Each says what happens if we miss, and how we pay it back.</p></div>
+      <div class="prin rv"><div class="ico" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M4.9 4.9l14.2 14.2"/></svg></div><h3>We say what we don't promise</h3><p>Won bids and signed partners depend on your conversations. So does revenue. We promise meetings only where a package says so, with the credit written next to it.</p></div>
+      <div class="prin rv d1"><div class="ico" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4z"/></svg></div><h3>You choose who sends</h3><p>With Meetings Booked and Partner Desk we send for you from mailboxes set up in your name, and you keep them. Elsewhere we write and you press send.</p></div>
+      <div class="prin rv d2"><div class="ico" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 15l2 2 4-4"/></svg></div><h3>Public documents only</h3><p>For federal work we use public solicitation documents and public company data only. We never handle classified information or controlled data such as CUI or ITAR. Your authorized officer signs.</p></div>
     </div>
-    <div class="cap rv">
-      <p><strong>Real capacity, stated plainly:</strong> in January we take at most 4 new clients per package.</p>
-      <div class="slots" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-    </div>
+    <div class="cap2 rv"><p><strong>Start dates:</strong> Sending needs 2 to 3 weeks of mailbox warm-up. We set up mailboxes for each new client, so your start date depends on warm-up.</p></div>
+  
   </div>
 </section>
 
@@ -667,7 +826,7 @@ footer{border-top:1px solid var(--line);padding:44px 0 56px;color:var(--dim);fon
   <div class="rings" aria-hidden="true"><i></i><i></i><i></i></div>
   <div class="wrap">
     <h2 id="band-h">The fastest way to judge us is <em class="s">our work.</em></h2>
-    <p>Free, sourced and built for your company, in 3 to 5 business days.</p>
+    <p>Free and sourced, built for your company in 3 to 5 business days.</p>
     <div class="hero-cta" style="margin-top:34px">
       <a class="btn btn-primary" href="#request">Request your free result <span class="arr" aria-hidden="true">→</span></a>
       <a class="btn btn-ghost" href="mailto:danilo@xenluma.com">danilo@xenluma.com</a>
@@ -691,113 +850,23 @@ footer{border-top:1px solid var(--line);padding:44px 0 56px;color:var(--dim);fon
 "use strict";
 var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-/* ---------- DATA (from PAKETI_KONACNI.md) ---------- */
-var P = {
-  outbound:{
-    short:"Outbound Engine", chip:"OE", color:"#c8f56a",
-    name:"Your Outbound Engine in 15 Days",
-    trigger:"You opened an SDR, BDR, AE, demand gen or head of sales role",
-    who:"Founders, CEOs and sales leaders at B2B companies up to ~1,000 people",
-    dream:"Every Monday your reps get accounts with a dated reason to reach out now, and messages ready to go. Your new hire sells from day one instead of building a list for a month.",
-    proof:"Every data point has a link and a date. A second AI model checks the list.",
-    steps:[
-      {t:"50 target accounts with a \u201cwhy now\u201d reason", price:"Free", unit:"", d:"Each account comes with the signal, the date and the public source behind it.", time:"5 business days", effort:"Nothing, built from public data and your website."},
-      {t:"50 Target-Account Dossiers in 10 Days", price:"$1,750", unit:"one-time", d:"A full dossier on each of 50 accounts you would actually want to reach. If fewer than 40 of the 50 fit your buyer profile, you get your money back.", time:"10 days", effort:"A 20-minute questionnaire and a confirmed buyer profile."},
-      {t:"Your Outbound Engine in 15 Days", price:"$6,710", unit:"/ month", d:"A fresh account list every Monday, ready messages, and a report every Friday.", time:"Engine live in 15 business days", effort:"Questionnaire, buyer profile, and you press start in your own tool."}
-    ],
-    gname:"On time or that week is free",
-    gtext:"A new list every Monday and a report every Friday. If either is late, that week isn't billed.",
-    bonus:["Sales stage rules: when a lead counts as qualified","One-page positioning for the US market"],
-    nope:"A number of meetings. That depends on your sending.",
-    limit:null,
-    role:9582, roleSrc:"our estimate of what this role costs per month"
-  },
-  bid:{
-    short:"Bid-Ready", chip:"BR", color:"#7fd8e8",
-    name:"Bid-Ready: a federal proposal ready 2 business days before the deadline",
-    trigger:"You opened a proposal or capture role, or just won a federal contract",
-    who:"CEOs and business development leads at small and mid-size federal contractors",
-    dream:"Every proposal done 2 business days before the deadline, with no late nights, and a clear call on which solicitations to bid and which to skip.",
-    proof:"A free review of 3 real open SAM.gov solicitations for your NAICS codes, with the reasons. Every claim has a source.",
-    steps:[
-      {t:"3 open solicitations with a bid / no-bid call", price:"Free", unit:"", d:"Matched to your NAICS codes, each with the reason. Then a free compliance matrix for one solicitation of your choice.", time:"3 business days", effort:"Nothing, public SAM.gov and USAspending data."},
-      {t:"One More Proposal, Ready 2 Days Before the Deadline", price:"$4,020", unit:"per proposal", d:"One proposal draft, finished two business days before the due date.", time:"Draft 2 business days before the deadline", effort:"Your experts answer our questions by agreed dates."},
-      {t:"Bid-Ready in 11 Days", price:"$8,710", unit:"/ month", d:"Ongoing proposal support: bid/no-bid calls, compliance matrices and drafts.", time:"Running in 11 days", effort:"Your experts answer our questions by agreed dates."}
-    ],
-    gname:"Two days early or it's free",
-    gtext:"The draft is ready 2 business days before the deadline. If not, that proposal isn't billed. Condition: your experts answer our questions by the agreed dates.",
-    bonus:null,
-    nope:"Winning the bid.",
-    limit:"Public solicitation documents and public company data only. We don't handle CUI, ITAR-controlled or classified information. You submit the proposal yourself.",
-    role:12400, roleSrc:"our estimate of what a proposal manager costs per month"
-  },
-  partner:{
-    short:"Partner Engine", chip:"PE", color:"#b9a6ff",
-    name:"Partner Engine: 25 Ranked Partners in 7 Days, then your partner channel run for you",
-    trigger:"You opened a partnerships, channel or alliances role",
-    who:"CEOs and CROs building a partner channel",
-    dream:"Your new partner manager starts with 25 ranked partners and 10 intros ready for approval, so first partner revenue comes sooner.",
-    proof:"A free map of 10 partners, each with the customer overlap that makes it a fit and its source.",
-    steps:[
-      {t:"A map of 10 partners", price:"Free", unit:"", d:"Ranked by shared customers and integration fit, not by partner size. Each with its source.", time:"5 business days", effort:"Nothing."},
-      {t:"25 Ranked Partners in 7 Days", price:"$2,100", unit:"one-time", d:"25 ranked partners plus 10 intros ready to send with one click.", time:"7 business days", effort:"Approve the list once, one click per intro."},
-      {t:"Your Partner Channel, Run for You", price:"$14,200", unit:"/ month", d:"Offered only after the sprint, once you've seen what it produced.", time:"After the sprint", effort:"Approve intros; you run the partner conversations."}
-    ],
-    gname:"25 in 7",
-    gtext:"25 ranked partners in 7 business days, or you don't pay for the sprint.",
-    bonus:null,
-    nope:"Signed partners or partner revenue. Those depend on your conversations.",
-    limit:null,
-    role:20286, roleSrc:"implied by our rule of pricing at about 70% of the role's cost"
-  },
-  clean:{
-    short:"Clean Pipeline", chip:"CP", color:"#ffbf5c",
-    name:"Clean Pipeline in 30 Days",
-    trigger:"You opened a RevOps or sales ops role, or merged with another company",
-    who:"CEOs and CROs who need reports leadership can trust",
-    dream:"Your new RevOps hire doesn't spend the first month cleaning, and leadership trusts the reports.",
-    proof:"A free duplicate and empty-field map in 72 hours, from a plain accounts export. No contacts, no login.",
-    steps:[
-      {t:"Duplicate and empty-field map, by owner", price:"Free", unit:"", d:"From a plain accounts export: name, domain, owner, created date. No contact data. Deleted within 7 days; a short NDA before you send.", time:"72 hours", effort:"One plain export. No CRM login."},
-      {t:"Pipeline Truth Audit in 10 Days", price:"$4,550", unit:"one-time", d:"A full audit of what in your pipeline can and can't be trusted.", time:"10 days", effort:"Exports agreed in advance."},
-      {t:"Clean Pipeline in 30 Days", price:"$8,680", unit:"/ month", d:"Ongoing cleanup and RevOps support, ticket by ticket.", time:"30 days to clean", effort:"Signed contract and data processing agreement first."}
-    ],
-    gname:"72 hours",
-    gtext:"Duplicate map within 72 hours of your export, or you don't pay the first week of the monthly plan. Any ticket solved within 1 business day, or it isn't billed.",
-    bonus:null,
-    nope:null,
-    limit:"Until a contract and a data processing agreement are signed, we work only with exports that contain no personal data.",
-    role:12400, roleSrc:"implied by our rule of pricing at about 70% of the role's cost"
-  },
-  rival:{
-    short:"Rival Radar", chip:"RR", color:"#ff9b8a",
-    name:"Rival Radar: Know Every Rival Move Within 72 Hours",
-    trigger:"You opened a product marketing role",
-    who:"CMOs, CEOs and CROs whose deals involve competitors",
-    dream:"Your reps know what to say when a buyer brings up a competitor, and your new product marketer doesn't spend a third of the week on research.",
-    proof:"A free read on what your top 3 competitors are hiring for right now. Every point with its source.",
-    steps:[
-      {t:"What your top 3 competitors are hiring for", price:"Free", unit:"", d:"What it points to, plus 3 lines your reps can use on calls this month.", time:"3 business days", effort:"Nothing."},
-      {t:"30 Competitors' Prices in One Table in 5 Days", price:"$990", unit:"one-time", d:"Every price that is public. Many companies hide theirs, so we don't promise all 30.", time:"5 days", effort:"Tell us who you compete with."},
-      {t:"Rival Radar", price:"$6,710", unit:"/ month", d:"Every competitor change, price, product, key hire, reported within 72 hours.", time:"Weekly report", effort:"Nothing beyond your competitor list."}
-    ],
-    gname:"72 hours",
-    gtext:"Every competitor change (price, product, key hire) is in your report within 72 hours, or that week isn't billed.",
-    bonus:null,
-    nope:null,
-    limit:null,
-    role:9586, roleSrc:"implied by our rule of pricing at about 70% of the role's cost"
-  }
-};
-var monthly = {outbound:6710,bid:8710,partner:14200,clean:8680,rival:6710};
-var ORDER = ["outbound","bid","partner","clean","rival"];
+/* ---------- DATA (generated from KATALOG_PREDLOG.json by gen_sajt.py) ---------- */
+var P = {"target": {"id": "target", "short": "Target Accounts", "chip": "TA", "color": "#c8f56a", "name": "Target Accounts for Your Sales Team", "trigger": "You opened a demand generation or SDR role", "who": "Founders and sales leaders at B2B companies whose reps start from a blank sheet.", "dream": "Your reps open a list of companies that each have a dated reason to hear from you now, with the first message already written.", "proof": "Every account carries its public link and date. A second AI model checks the list before you see it.", "sending": "You send the messages from your own tool. We write them. Ads run only from your own ad account, after you approve them.", "nope": "Replies or meetings. Here you send, so those depend on your sending. For meetings booked by us, see Meetings Booked. The ad budget and the ad accounts stay with you. We plan events and write the invitations. Your host runs them.", "bonus": null, "steps": [{"name": "50 target accounts with a why-now reason", "get": ["Fifty companies that fit your buyer profile.", "Each has a dated reason to contact it now and the public source behind it."], "time": "5 business days", "effort": "Nothing. Built from public data and your website.", "price": null, "free": true, "price_txt": "Free", "parts": [], "sep": null, "mix": null, "unit": "", "slots": false, "calcnote": "", "idx": 0}, {"name": "50 Target-Account Dossiers in 10 Days", "unit": "one-time", "get": ["A full dossier on each of 50 accounts: who they are, the why-now reason with its source, and the buyer role to write to.", "Written opening angles for your top 5 accounts."], "time": "10 business days", "effort": "A 20 minute questionnaire and your confirmation of the buyer profile we draft.", "guar": ["Full refund guarantee", "If fewer than 40 of the 50 dossiers describe companies you would really write to, we refund the full fee."], "price": 2280, "free": false, "price_txt": "$2,280", "parts": [["Ideal customer profile", 174], ["Research on 50 accounts", 1740], ["Data verification", 261], ["Why-now reasons and top 5 write-ups", 896], ["Quality check", 157], ["Account manager", 266]], "sep": 3494, "mix": 3253, "slots": false, "calcnote": "", "idx": 1}, {"name": "Weekly Target List", "unit": "per month", "get": ["200 researched and verified companies a month, delivered every week.", "Each has a why-now reason and its source.", "Messages are written for your top 50 accounts."], "time": "A fresh batch every Monday", "effort": "Confirm the buyer profile once and name who receives the list.", "guar": ["On time or that week is free", "If the Monday list is late, that week is not charged."], "price": 2820, "free": false, "price_txt": "$2,820", "parts": [["Ideal customer profile", 174], ["Research on 200 companies", 1740], ["Data verification", 522], ["Messages for the top 50", 1120], ["Data tool", 185], ["Quality check", 261], ["Account manager", 532]], "sep": 4534, "mix": 4029, "slots": false, "calcnote": "", "idx": 2}, {"name": "ABM Program Run for You", "sub": "The whole job of a demand generation or ABM manager, for 200 named companies", "unit": "per month", "get": ["Everything in Weekly Target List, plus a monthly ABM plan with pipeline goals and a weekly review.", "Personalized content for your top 50 accounts. Nurture emails and account pages that we keep current.", "A content calendar with thought leadership and case study drafts.", "Ad copy and a plan for your LinkedIn and Google ads, tuned every week. We also plan your webinars and write the invitations and follow-ups.", "A monthly report on pipeline by account."], "time": "Plan in week 1, then every week", "effort": "Your own ad account and ad budget. One approver. Someone on your team to host any webinar.", "price": 13820, "free": false, "price_txt": "$13,820", "parts": [["Weekly Target List base", 4029], ["Personalized content for the top 50", 4480], ["Email and nurture programs", 1792], ["Account pages upkeep", 841], ["Paid media management", 2160], ["Webinar and event planning and follow-up", 1728], ["Thought leadership and case study content", 2688], ["Marketing calendar and strategy", 864], ["Pipeline impact report", 522], ["Quality check", 281], ["Account manager", 797]], "sep": 20182, "mix": 19738, "slots": false, "calcnote": "", "idx": 3}], "num": "01"}, "meetings": {"id": "meetings", "short": "Meetings Booked", "chip": "MB", "color": "#8ee0c4", "name": "Meetings Booked on Your Calendar", "trigger": "You opened an SDR role and want meetings, not just a list", "who": "Founders and sales leaders who want qualified meetings on the calendar without building an outbound team.", "dream": "Qualified meetings land on your calendar. We write and send the emails. We also handle every reply and book the meeting. Your team only takes the calls.", "proof": "Before you pay we show 50 accounts and the first email we would send to your top 5.", "sending": "We send for you. Domains and mailboxes are set up in your name and you keep them if you leave. You approve the profile and the first messages.", "nope": "Sales or revenue. A meeting counts as qualified only when it is held with someone in the profile you approved. Cold calls are made by your person. Calls with an AI voice need the written consent of the person called (47 CFR 64.1200), so we do not make them. LinkedIn does not allow automated sending, so we write the messages and your person sends them.", "bonus": null, "steps": [{"name": "50 accounts + the first email we would send to your top 5", "get": ["Fifty accounts with a why-now reason.", "The first email we would send to each of your top 5, so you see our writing before anything else."], "time": "5 business days", "effort": "Nothing. Built from public data and your website.", "price": null, "free": true, "price_txt": "Free", "parts": [], "sep": null, "mix": null, "unit": "", "slots": false, "calcnote": "", "idx": 0}, {"name": "Pilot Lite", "sub": "14 days of sending, up to 2 qualified meetings held", "unit": "one-time", "get": ["We set up domains and mailboxes in your name and build the list.", "We write the messages and send them. We answer replies and book up to 2 qualified meetings.", "Mailbox warm-up takes 2 to 3 weeks and comes before the 14 days of sending."], "time": "Warm-up 2 to 3 weeks, then 14 days of sending", "effort": "Who counts as qualified and access to your calendar. The sender name and your written permission to send for you.", "price": 2580, "free": false, "price_txt": "$2,580", "parts": [["Ideal customer profile", 348], ["Prospect list", 261], ["Message writing", 896], ["Domains and mailboxes", 732], ["Sending and data platforms", 206], ["Reply handling", 91], ["Meeting booking", 208], ["LinkedIn work", 270], ["Quality check and report", 313], ["Account manager", 266], ["Compliance review", 92]], "sep": 3683, "mix": 3683, "slots": false, "calcnote": "", "idx": 1}, {"name": "Pilot 30 Days", "sub": "Optional, up to 5 qualified meetings held", "unit": "one-time", "get": ["The same work as Pilot Lite over 30 days of sending, with room for up to 5 qualified meetings.", "A weekly report on what was sent and who replied. It also lists what was booked."], "time": "Warm-up, then 30 days of sending", "effort": "Same as Pilot Lite.", "guar": ["Pilot refund", "If fewer than 3 qualified meetings are held in the pilot, we refund the full fee."], "price": 5040, "free": false, "price_txt": "$5,040", "parts": [["Ideal customer profile", 348], ["Prospect list", 652], ["Message writing", 2240], ["Domains and mailboxes", 732], ["Sending and data platforms", 412], ["Reply handling", 227], ["Meeting booking", 520], ["LinkedIn work", 675], ["Quality check and report", 626], ["Account manager", 1063], ["Compliance review", 184]], "sep": 7679, "mix": 7198, "slots": false, "calcnote": "", "idx": 2}, {"name": "Pay Per Meeting", "unit": "per qualified meeting", "get": ["The same work with no base fee.", "You pay for each qualified meeting that is held. No-shows and meetings outside your profile are not charged."], "time": "Invoiced monthly after the meetings", "effort": "Same as Pilot Lite. Cancel with 7 days notice.", "guar": ["Pay only for results", "You pay only for qualified meetings held."], "price": 620, "free": false, "price_txt": "$620", "parts": [], "sep": null, "mix": 891, "mix_derived": true, "slots": false, "calcnote": "", "idx": 3}, {"name": "Meetings Booked", "sub": "One unit: 250 first emails a day, about 16 qualified meetings a month", "unit": "per month", "get": ["The whole machine every month, from the buyer profile to the booked meeting.", "We build the list and write the messages. We run the mailboxes and the sending.", "We handle replies and booking. We also write LinkedIn messages for your person to send. You get a weekly report and an account manager.", "Target: about 16 qualified meetings held a month."], "time": "Sending starts after warm-up", "effort": "The Pilot Lite inputs, then a weekly check-in if you want one.", "guar": ["Credit per missing meeting", "Each qualified meeting below 16 in a month is credited at $353 on your next invoice."], "price": 5650, "free": false, "price_txt": "$5,650", "parts": [["Ideal customer profile", 348], ["Prospect list", 2088], ["Message writing", 2240], ["Domains and mailboxes", 468], ["Sending and data platforms", 412], ["Reply handling", 726], ["Meeting booking", 1665], ["LinkedIn work", 2160], ["Quality check and report", 626], ["Account manager", 1063], ["Compliance review", 184]], "sep": 11980, "mix": 8075, "slots": false, "calcnote": "", "idx": 4}, {"name": "Sales Development Team Run for You", "sub": "The whole SDR team and its manager, in one monthly plan", "unit": "per month", "get": ["Everything in Meetings Booked, with a target of about 16 qualified meetings a month.", "Fast first replies to inbound inquiries, aimed at 5 minutes. Activity tracking and a clean pipeline in your CRM.", "A sales playbook with objection answers and messages. A/B tests of messages and channels.", "Call lists with direct numbers and a script, checked against do-not-call lists. Silent video teardowns for your top 25 accounts.", "A weekly report with training tips for your reps, and a report on market gaps and trends."], "time": "Sending starts after warm-up, then weekly", "effort": "The Meetings Booked inputs. CRM access only after the contract and a data processing agreement. A person on your side who makes the calls.", "price": 9470, "free": false, "price_txt": "$9,470", "parts": [["Meetings Booked base, 16 meetings", 8075], ["Fast reply to inbound inquiries", 1089], ["Activity tracking and CRM pipeline hygiene", 522], ["Sales playbook, objections and messages", 896], ["Weekly report and training tips", 418], ["Silent video teardowns for the top 25", 908], ["Call lists with direct numbers and a script", 580], ["A/B tests of messages and channels", 418], ["Market gaps and trends report", 348], ["Compliance review and CRM access terms", 276]], "sep": 13530, "mix": 13530, "slots": false, "calcnote": "", "idx": 5}, {"name": "Meetings Booked ×2", "sub": "Two units: 500 first emails a day, about 32 qualified meetings a month", "unit": "per month", "get": ["Everything in Meetings Booked, doubled.", "Two segments or twice the volume. Each gets its own mailboxes and messages."], "time": "Sending starts after warm-up", "effort": "Same as Meetings Booked.", "guar": ["Credit per missing meeting", "Each qualified meeting below 32 in a month is credited at $353 on your next invoice."], "price": 11300, "free": false, "price_txt": "$11,300", "parts": [], "sep": null, "mix": 16150, "mix_derived": true, "slots": false, "calcnote": "", "idx": 6}], "num": "02"}, "closing": {"id": "closing", "short": "Closing Desk", "chip": "CD", "color": "#f58fc7", "name": "Closing Desk: the sales leadership and closing work around every call", "trigger": "You opened an Account Executive or VP of Sales role", "who": "Founders and sales leaders whose sellers lose hours on briefs and proposals. Also teams with no head of sales yet.", "dream": "Your seller walks into each call with a brief and leaves with the proposal and follow-up already drafted. Your sales plan and forecast stay current.", "proof": "A free call brief and one page account plan for your next booked meeting. Every fact about the company has its public source.", "sending": "Nothing goes out in your name without your approval. We draft the proposals and follow-ups.", "nope": "Winning the deal. A senior closer from our side runs the live calls and demos, in limited slots each month. Your authorized person signs the contract. We write the hiring kit but do not rank job candidates with AI, because New York City and Colorado rules limit it.", "bonus": null, "steps": [{"name": "Call brief + one-page account plan for your next booked meeting", "get": ["A brief on the company you meet next: what changed, who is in the room and the questions to ask.", "A one page plan for that account."], "time": "3 business days", "effort": "The company and person you meet next, and the date.", "price": null, "free": true, "price_txt": "Free", "parts": [], "sep": null, "mix": null, "unit": "", "slots": false, "calcnote": "", "idx": 0}, {"name": "Account Executive Desk", "sub": "The whole job of an Account Executive. Calls and demos are run by a senior closer", "unit": "per month", "slots": true, "get": ["A brief for every meeting, up to 40 a month, and a one page plan for 12 accounts.", "A decision map with several contacts for 12 accounts. Mutual action plans for 8 of them.", "Drafts of 8 proposals and order forms a month, with ROI cases. Objection answers, and a follow-up message after every meeting.", "Security review and procurement packs for 4 deals. Expansion signals from your current customers.", "A senior closer from our side runs the live calls and demos, in limited slots each month. We keep your CRM and forecast clean."], "time": "Each brief ready before its meeting", "effort": "Your calendar and meeting notes. CRM access only after the contract and a data processing agreement.", "price": 7670, "free": false, "price_txt": "$7,670", "parts": [["Meeting briefs, 40 a month", 1740], ["One page account plans, 12", 1044], ["Decision maps with several contacts, 12", 696], ["Mutual action plans, 8", 1063], ["Proposal and order form drafts, 8", 1792], ["Follow-up messages after meetings, 40", 1120], ["Security review and procurement packs, 4", 815], ["Expansion signals from current customers", 580], ["Objection answer library", 672], ["CRM entries and clean forecast", 626], ["Quality check", 281], ["Account manager", 532]], "sep": 10961, "mix": 10961, "calcnote": "", "idx": 1}, {"name": "Sales Leader Desk", "sub": "The whole job of a head of sales. Live sessions are led by a senior closer", "unit": "per month", "slots": true, "get": ["A sales playbook and ideal customer profile, refreshed every month.", "A weekly pipeline review and forecast. A quarterly review and board report.", "A model for territories and quotas, and a commission plan.", "Training for your sellers. A hiring kit with a job description and interview questions.", "A strategy memo with experiments to try. Live reviews and coaching sessions are led by a senior closer, in limited slots each month."], "time": "Weekly, every month", "effort": "Your sales data and goals. One named leader who approves each plan.", "price": 4840, "free": false, "price_txt": "$4,840", "parts": [["Sales playbook and ideal customer profile refresh", 864], ["Weekly pipeline review and forecast", 835], ["Territory, quota and commission model", 426], ["Training program and materials for sellers", 1344], ["Seller hiring kit", 672], ["Quarterly review and board report", 522], ["Strategy memo and experiments", 1080], ["Compliance review", 184], ["Quality check", 187], ["Account manager", 797]], "sep": 6911, "mix": 6911, "calcnote": "", "idx": 2}, {"name": "Sales Floor Run for You", "sub": "The SDR team, the Account Executive Desk and the Sales Leader Desk in one plan", "unit": "per month", "slots": true, "get": ["All three plans together, from the first email to the forecast.", "Each part is priced at 70% of its separate value, with no extra discount.", "A senior closer from our side runs the live calls and demos, in limited slots each month."], "time": "Sending starts after warm-up, the rest in week 1", "effort": "Everything the three plans ask for. One weekly review call.", "calcnote": "This plan is the three monthly plans it contains, each priced at 70% of its separate value, with no extra discount.", "price": 21980, "free": false, "price_txt": "$21,980", "parts": [], "sep": null, "mix": 31402, "mix_derived": true, "idx": 3}], "num": "03"}, "radar": {"id": "radar", "short": "Bid Radar", "chip": "BD", "color": "#7fd8e8", "name": "Bid Radar: the federal bids worth your time", "trigger": "You opened a proposal or capture role, or just won a federal contract", "who": "CEOs and business development leads at small and mid-size federal contractors.", "dream": "You know which solicitations to bid and which to skip, each with the reason, before anyone on your team reads a 90 page document.", "proof": "A free review of 3 real open SAM.gov solicitations for your NAICS codes. Every claim has a source.", "sending": "Nothing is sent in your name.", "nope": "Winning the bid. We use public solicitation documents and public company data only. We never handle classified information or controlled data such as CUI or ITAR. Your authorized person talks to the contracting officer and signs every registration and certification. We prepare the questions and the agenda (FAR 3.104).", "bonus": null, "steps": [{"name": "3 open solicitations with a bid / no-bid call", "get": ["Three open SAM.gov opportunities matched to your NAICS codes.", "Each with a bid or no-bid call and the reason."], "time": "3 business days", "effort": "Nothing. Public SAM.gov and USAspending data.", "price": null, "free": true, "price_txt": "Free", "parts": [], "sep": null, "mix": null, "unit": "", "slots": false, "calcnote": "", "idx": 0}, {"name": "Compliance Pack", "sub": "One solicitation you choose", "unit": "one-time", "get": ["We read the full solicitation with its attachments.", "You get the compliance matrix with an owner for every requirement.", "You also get a proposal outline and a bid / no-bid memo."], "time": "Agreed per solicitation, before its due date", "effort": "The solicitation link and your public capability statement.", "price": 1510, "free": false, "price_txt": "$1,510", "parts": [["Reading the solicitation", 374], ["Compliance matrix", 749], ["Proposal outline", 534], ["Bid / no-bid memo", 504]], "sep": 2161, "mix": 2161, "slots": false, "calcnote": "", "idx": 1}, {"name": "Contract Vehicle & Registration Pack", "sub": "SAM.gov plus one contract vehicle you choose", "unit": "one-time", "get": ["SAM.gov registration or renewal, prepared for your signature.", "Your NAICS and PSC codes and a set-aside strategy.", "The offer for GSA MAS or another contract vehicle. An application for one SBA small business program that fits you.", "A refreshed capability statement."], "time": "Agreed in the Order Form", "effort": "Your company records. Your authorized person confirms every certification and signs.", "price": 6420, "free": false, "price_txt": "$6,420", "parts": [["SAM.gov registration or renewal prepared", 749], ["NAICS, PSC and set-aside strategy", 348], ["Offer for GSA MAS or another contract vehicle", 4630], ["SBA program application prepared", 2138], ["Capability statement refresh", 534], ["Review of certifications", 368], ["Account manager", 399]], "sep": 9166, "mix": 9166, "slots": false, "calcnote": "", "idx": 2}, {"name": "Capture Plan Pack", "sub": "One opportunity you choose", "unit": "one-time", "get": ["The work of a capture manager. Research on the buyer agency and the incumbent, and on your competitors.", "Win themes and discriminators, a price to win estimate from public data and a solution sketch with a draft executive summary.", "A teaming partner search with a draft agreement. A plan for industry day and RFI comments.", "A bid / no-bid report for your leadership and an action plan with owners and dates."], "time": "Agreed in the Order Form, before the solicitation closes", "effort": "Your capability statement and our questions answered by the agreed dates. Your authorized person speaks to the agency.", "price": 7030, "free": false, "price_txt": "$7,030", "parts": [["Buyer agency and incumbent research", 696], ["Competitor analysis and black hat preparation", 1106], ["Win strategy, themes and discriminators", 1679], ["Teaming partner search and draft agreement", 1133], ["Price to win from public data", 638], ["Engagement plan: industry day, RFI and draft comments", 1336], ["Solution sketch and executive summary draft", 1603], ["Bid / no-bid report for leadership", 672], ["Action plan with owners and dates", 499], ["Compliance review (FAR 3.104, conflicts of interest)", 276], ["Account manager", 399]], "sep": 10037, "mix": 10037, "slots": false, "calcnote": "", "idx": 3}, {"name": "Bid Radar Desk", "unit": "per month", "get": ["About 5 matching opportunities a week are reviewed, so 20 a month. Each is scored bid or no-bid with the reason.", "Compliance matrices for 2 of them every month and an account manager."], "time": "Weekly, every month", "effort": "Your NAICS codes and set-asides, plus one named approver.", "price": 3160, "free": false, "price_txt": "$3,160", "parts": [["Review of 20 opportunities", 1872], ["Bid / no-bid scores", 840], ["Compliance matrices for 2", 1498], ["Opportunity search tool", 42], ["Account manager", 266]], "sep": 4518, "mix": 4518, "slots": false, "calcnote": "", "idx": 4}, {"name": "Capture & BD Desk", "sub": "The job of a capture manager and a federal business development director", "unit": "per month", "get": ["Opportunity finding with recompete forecasts and sources sought notices.", "Bid / no-bid scores for 10 opportunities and capture plans for 2 of them.", "Competitor and incumbent analysis with a price to win for 2 opportunities.", "A teaming partner search and draft agreements. Preparation for industry day and RFI comments.", "Capability briefings and one pagers for agencies, and a weekly pipeline report and review."], "time": "Weekly, every month", "effort": "Your NAICS codes and set-asides, plus one named approver. Your authorized person talks to agencies.", "price": 9450, "free": false, "price_txt": "$9,450", "parts": [["Opportunity finding, recompete forecasts, sources sought", 1160], ["Qualification and bid / no-bid scores, 10", 1679], ["Capture plans, 2 opportunities", 4030], ["Competitor and incumbent analysis, 2", 1106], ["Industry day, RFI and draft comment preparation", 1603], ["Teaming search and draft agreements", 832], ["Price to win, 2", 638], ["Capability briefings and agency one pagers", 1069], ["Pipeline report and weekly review", 998], ["Opportunity search tool", 42], ["Compliance oversight (FAR 3.104, conflicts of interest)", 276], ["Account manager", 532]], "sep": 13965, "mix": 13502, "slots": false, "calcnote": "", "idx": 5}], "num": "04"}, "bidready": {"id": "bidready", "short": "Bid-Ready", "chip": "BR", "color": "#5fb8ff", "name": "Bid-Ready: the whole proposal, ready 2 business days early", "trigger": "You have a federal solicitation to answer and no time to write it", "who": "CEOs and business development leads at federal contractors who want proposals written, not just reviewed.", "dream": "Every proposal is done two business days before the deadline. Your experts confirm facts instead of writing 30 pages at night.", "proof": "A free compliance matrix for one solicitation you choose. Every requirement sourced to the page.", "sending": "We prepare the files to submit. Your authorized officer signs and approves the upload (FAR 4.102).", "nope": "Winning the bid. Technical claims are confirmed by your experts. Public documents only. We never handle classified information or controlled data such as CUI or ITAR. We do not work for a fee that depends on winning, because FAR 3.4 restricts it. Legal advice and protests go to your lawyer.", "bonus": null, "steps": [{"name": "Free compliance matrix for one solicitation you choose", "get": ["The full compliance matrix for one open solicitation of your choice, with an owner for every shall and must."], "time": "3 business days", "effort": "The solicitation number or link.", "price": null, "free": true, "price_txt": "Free", "parts": [], "sep": null, "mix": null, "unit": "", "slots": false, "calcnote": "", "idx": 0}, {"name": "Capability Statement + Past Performance Pack", "unit": "one-time", "get": ["Your capability statement written and designed, ready to send.", "Your past performance written up the way evaluators read it."], "time": "Agreed in the Order Form", "effort": "Your public company information and non-sensitive past performance.", "price": 1060, "free": false, "price_txt": "$1,060", "parts": [["Capability statement", 802], ["Past performance write-ups", 534], ["Design", 182]], "sep": 1518, "mix": 1518, "slots": false, "calcnote": "", "idx": 1}, {"name": "Short Response Pack", "sub": "An RFI or a white paper, up to 10 pages", "unit": "one-time", "get": ["A compliance matrix and the technical answer.", "Your past performance write-up and, for an RFQ, the price.", "A review and the file to submit."], "time": "Agreed in the Order Form, before the due date", "effort": "The notice and answers from your experts by the agreed dates. Your authorized officer signs.", "price": 1700, "free": false, "price_txt": "$1,700", "parts": [["Compliance matrix", 374], ["Technical answer", 1069], ["Past performance volume", 267], ["RFQ price", 160], ["Review", 374], ["Submission", 53], ["Account manager", 133]], "sep": 2430, "mix": 2430, "slots": false, "calcnote": "", "idx": 2}, {"name": "Red Team Review of Your Own Draft", "unit": "one-time", "get": ["We score your draft like an evaluator would, a senior reviewer checks it, and you get a corrections report."], "time": "Agreed in the Order Form", "effort": "Your draft and the solicitation.", "price": 1890, "free": false, "price_txt": "$1,890", "parts": [["Reading and scoring", 1498], ["Senior review", 672], ["Corrections report", 534]], "sep": 2704, "mix": 2704, "slots": false, "calcnote": "", "idx": 3}, {"name": "Complete Proposal, Ready 2 Business Days Early", "sub": "Up to 30 pages", "unit": "one-time", "get": ["The bid decision and the compliance matrix come first. Then the technical and management volumes.", "Past performance and the price narrative, plus the graphics.", "Color team reviews. We also handle questions and amendments and prepare the submission package."], "time": "Draft 2 business days before the deadline", "effort": "Your experts answer our questions by the agreed dates. Tell us the due date first so we can confirm it is workable.", "guar": ["Two days early or it's free", "If the draft is not ready 2 business days before the deadline, that proposal is not charged. Condition: your experts answer by the agreed dates."], "price": 10050, "free": false, "price_txt": "$10,050", "parts": [["Capture decision", 1007], ["Compliance matrix", 749], ["Technical volume", 5344], ["Management volume", 2138], ["Past performance volume", 1069], ["Price narrative", 426], ["Graphics and accessibility (Section 508)", 484], ["Color team reviews", 1498], ["Questions and amendments", 499], ["Submission package", 210], ["Proposal management", 998]], "sep": 14422, "mix": 14363, "slots": false, "calcnote": "", "idx": 4}, {"name": "Complete Multi-Volume Proposal, Ready 2 Business Days Early", "sub": "Up to 60 pages, several volumes", "unit": "one-time", "get": ["Everything in the 30 page proposal, for up to 60 pages in several volumes.", "Deeper technical and management volumes. We add past performance and the price narrative, with graphics.", "Color team reviews. We also handle questions and amendments and prepare the submission package.", "Preparation for your oral presentation."], "time": "Draft 2 business days before the deadline", "effort": "Your experts answer our questions by the agreed dates. Tell us the due date first so we can confirm it is workable.", "price": 18550, "free": false, "price_txt": "$18,550", "parts": [["Capture decision", 1343], ["Compliance matrix", 1248], ["Technical volume", 10154], ["Management volume", 4008], ["Past performance volume", 1870], ["Price narrative", 745], ["Graphics and accessibility (Section 508)", 847], ["Color team reviews", 2496], ["Questions and amendments", 749], ["Submission package", 316], ["Proposal management", 1747], ["Oral presentation preparation", 1069]], "sep": 26592, "mix": 26500, "slots": false, "calcnote": "", "idx": 5}, {"name": "Bid Desk", "unit": "per month", "get": ["One complete proposal up to 30 pages every month.", "Bid / no-bid calls on every opportunity. Questions and amendments are handled too.", "Your capability statement is refreshed, and you get a monthly review."], "time": "Each draft 2 business days before its deadline", "effort": "Your experts answer our questions by the agreed dates.", "guar": ["Two days early or it's free", "Same guarantee on every proposal in the plan."], "price": 12000, "free": false, "price_txt": "$12,000", "parts": [["One complete proposal", 14422], ["Bid / no-bid on every opportunity", 1248], ["Opportunity search tool", 42], ["Amendments and questions", 499], ["Capability statement refresh", 401], ["Monthly review and account manager", 532]], "sep": 17144, "mix": 17144, "slots": false, "calcnote": "", "idx": 6}, {"name": "Bid Desk ×2", "sub": "Two complete proposals a month", "unit": "per month", "get": ["Everything in Bid Desk, with two complete proposals a month."], "time": "Each draft 2 business days before its deadline", "effort": "Same as Bid Desk.", "guar": ["Two days early or it's free", "Same guarantee on every proposal in the plan."], "price": 22050, "free": false, "price_txt": "$22,050", "parts": [], "sep": null, "mix": 31500, "mix_derived": true, "slots": false, "calcnote": "", "idx": 7}, {"name": "Proposal Department Run for You", "sub": "A whole proposal department in one monthly plan", "unit": "per month", "get": ["Two complete proposals of up to 30 pages every month, with the work around them.", "Four short responses a month, such as an RFI or a white paper.", "A maintained answer library and practice for oral presentations.", "A debrief after every award decision, and better templates over time."], "time": "Each draft 2 business days before its deadline", "effort": "Your experts answer our questions by the agreed dates. Your authorized officer signs.", "price": 31400, "free": false, "price_txt": "$31,400", "parts": [["Bid Desk x2 base, two complete proposals", 31500], ["Answer library upkeep", 1069], ["Oral presentation practice", 1069], ["Debrief and lessons after the award", 534], ["Process improvements and templates", 162], ["Short responses, 4 a month", 9720], ["Account manager", 797]], "sep": 44851, "mix": 44851, "slots": false, "calcnote": "", "idx": 8}], "num": "05"}, "postaward": {"id": "postaward", "short": "Post-Award Desk", "chip": "PA", "color": "#8fd36f", "name": "Post-Award Desk: keep every federal contract on track after you win", "trigger": "You just won a federal contract or opened a contracts manager role", "who": "Federal contractors with live awards and nobody tracking their options and deadlines.", "dream": "Every option date and report deadline is tracked, and so is every contract change. The drafts are ready before they are due.", "proof": "A free look at your last 3 awards, with the option dates and the recompete dates. Built from public USAspending data.", "sending": "Nothing is sent in your name. Your authorized person talks to the contracting officer and submits invoices and reports. We prepare the drafts.", "nope": "Legal advice. Your lawyer gives it. We never handle classified information or controlled data such as CUI or ITAR.", "bonus": null, "steps": [{"name": "Your last 3 awards: what is due next and what to prepare", "get": ["For each award: the option dates, the likely recompete date and what to prepare. All from public USAspending data."], "time": "3 business days", "effort": "The award numbers or your company name.", "price": null, "free": true, "price_txt": "Free", "parts": [], "sep": null, "mix": null, "unit": "", "slots": false, "calcnote": "", "idx": 0}, {"name": "Post-Award Contract Desk", "unit": "per month", "get": ["Tracking of deliverables and deadlines, with drafts of invoices and reports for you to submit.", "Tracking of contract changes and options, with alerts before option and recompete dates.", "A draft response to each CPARS rating and drafts for subcontractor administration.", "Compliance reports and a subcontracting plan."], "time": "Weekly, every month", "effort": "Your contracts and one person who submits. Legal questions go to your lawyer.", "price": 2110, "free": false, "price_txt": "$2,110", "parts": [["Deliverable and deadline tracking", 421], ["Invoice and report drafts for submission", 426], ["Contract change and option tracking", 368], ["CPARS response draft", 401], ["Subcontractor administration drafts", 460], ["Compliance reports and subcontracting plan", 368], ["Option and recompete alerts", 174], ["Account manager", 399]], "sep": 3017, "mix": 3017, "slots": false, "calcnote": "", "idx": 1}, {"name": "Federal BD Department Run for You", "sub": "Three monthly plans in one", "unit": "per month", "get": ["The whole federal cycle in one plan. We find the opportunity and write the bid. Then we keep the award on track.", "Each part is priced at 70% of its separate value, with no extra discount."], "time": "Weekly, each draft 2 business days before its deadline", "effort": "Everything the three plans ask for. One weekly review call.", "calcnote": "This plan is the three monthly plans it contains, each priced at 70% of its separate value, with no extra discount.", "price": 42960, "free": false, "price_txt": "$42,960", "parts": [], "sep": null, "mix": 61370, "mix_derived": true, "slots": false, "idx": 2}], "num": "06"}, "partner": {"id": "partner", "short": "Partner Engine", "chip": "PE", "color": "#b9a6ff", "name": "Partner Engine: from a ranked list to a channel run for you", "trigger": "You opened a partnerships or alliances role", "who": "CEOs and CROs who want the whole partner manager job done without hiring a partner team.", "dream": "Your partner manager starts with 25 ranked partners and 10 introductions ready. Later we build the program and send the introductions. Then we book the meetings and run the channel for you.", "proof": "A free map of 10 partners, each with the customer overlap that makes it a fit and its source.", "sending": "In Partner Desk and Partner Channel we send introductions from mailboxes set up for you. You sign the partner agreement.", "nope": "Signed partners or partner revenue. Those depend on the partner conversations.", "bonus": null, "steps": [{"name": "A map of 10 partners", "get": ["Ten partners ranked by shared customers and fit, each with its public source."], "time": "5 business days", "effort": "Nothing.", "price": null, "free": true, "price_txt": "Free", "parts": [], "sep": null, "mix": null, "unit": "", "slots": false, "calcnote": "", "idx": 0}, {"name": "25 Ranked Partners in 7 Days", "unit": "one-time", "get": ["25 partners ranked by customer overlap, each with the reason it fits and a source.", "10 introductions ready for one click approval."], "time": "7 business days", "effort": "A one page description of your best customers, and one person to approve the list.", "guar": ["25 in 7", "25 ranked partners in 7 business days, or you don't pay for the sprint."], "price": 2110, "free": false, "price_txt": "$2,110", "parts": [["Research on 25 partners", 1740], ["Customer overlap analysis", 418], ["10 introductions written", 560], ["Quality check", 157], ["Account manager", 266]], "sep": 3141, "mix": 3016, "slots": false, "calcnote": "", "idx": 1}, {"name": "Partner Desk", "unit": "per month", "get": ["We research partners and send introductions from mailboxes set up for you.", "We handle replies and book up to 12 partner meetings a month on your calendar. You get a weekly report."], "time": "Weekly, every month", "effort": "Approve the partner list and one person who answers partner questions.", "guar": ["Credit per missing meeting", "Each qualified partner meeting below 8 in a month is credited at $398 on your next invoice."], "price": 4770, "free": false, "price_txt": "$4,770", "parts": [["Partner research", 1160], ["Introductions and follow-ups", 1680], ["Sending setup", 352], ["Reply handling", 363], ["Meeting booking", 999], ["LinkedIn work", 864], ["Quality check and report", 418], ["Account manager", 797], ["Compliance review", 184]], "sep": 6817, "mix": 6817, "slots": false, "calcnote": "", "idx": 2}, {"name": "Partner Program in 30 Days", "unit": "one-time", "get": ["The program itself: partner tiers and commissions. Rules for who owns which customer.", "A partner agreement and a deal registration form, drafted for your signature.", "A 30-60-90 day onboarding guide and a partner deck with FAQ and battlecard. A 90 day joint marketing plan.", "Your partner portal and CRM fields set up, with a partner revenue report and templates for quarterly reviews."], "time": "30 days", "effort": "Your commission limits and one person who signs the agreement. A 30 minute kickoff call.", "price": 7940, "free": false, "price_txt": "$7,940", "parts": [["Program model, tiers and commissions", 2126], ["Partner agreement draft for your signature", 921], ["Deal registration process and form", 797], ["Channel conflict and account ownership rules", 532], ["30-60-90 day partner onboarding guide", 1120], ["Partner deck, FAQ and battlecard", 2240], ["Partner portal, CRM setup and revenue report", 1454], ["90 day joint marketing plan", 864], ["Review and pipeline templates", 313], ["Quality and compliance review", 485], ["Account manager", 532]], "sep": 11384, "mix": 11348, "slots": false, "calcnote": "", "idx": 3}, {"name": "Partner Channel, Run for You", "unit": "per month", "slots": true, "get": ["Everything a partner manager does, run for you. We find and rank partners and make first contact. We agree terms and keep the agreements and the program.", "We onboard and train partners and write their materials. We run joint webinars and campaigns.", "We map shared accounts and keep the joint pipeline. We prepare the partner meetings and quarterly reviews. A senior closer from our side leads the live ones, in limited slots each month.", "We report partner revenue and commissions, keep the partner portal and CRM records, and settle channel conflicts under your rules."], "time": "Weekly updates and a monthly report", "effort": "Your commission limits and one person who answers partner questions. A weekly 20 minute call.", "price": 13910, "free": false, "price_txt": "$13,910", "parts": [["Partner research and ranking", 1160], ["First contact, introductions and follow-ups", 1680], ["Partner replies", 363], ["Partner meeting booking", 999], ["LinkedIn work with partners", 864], ["Deal terms and negotiation with partners", 1595], ["Partner agreement and program upkeep", 1350], ["Deal registration handling", 368], ["Onboarding of new partners", 526], ["Partner training content", 1344], ["Joint marketing and webinars", 2160], ["Joint pipeline and account mapping", 731], ["Partner meetings and quarterly reviews", 1595], ["Partner revenue and commission report", 522], ["Partner portal and CRM records", 933], ["Channel conflict resolution", 532], ["Running the program", 2658], ["Sending setup", 352], ["Quality monitoring", 418], ["Compliance review of sending", 184]], "sep": 20334, "mix": 19865, "calcnote": "", "idx": 4}], "num": "07"}, "clean": {"id": "clean", "short": "Clean Pipeline", "chip": "CP", "color": "#ffbf5c", "name": "Clean Pipeline: a CRM leadership can trust", "trigger": "You opened a RevOps or sales ops role, or merged with another company", "who": "CEOs and CROs who need reports leadership can trust.", "dream": "Your RevOps hire does not spend the first month cleaning, and the numbers in the board deck match the CRM.", "proof": "A free duplicate and empty-field map from a plain accounts export. No contacts, no login.", "sending": "Nothing is sent in your name.", "nope": "Revenue or forecast accuracy. Until a contract and a data processing agreement are signed, we work only with exports that contain no personal data.", "bonus": null, "steps": [{"name": "Duplicate and empty-field map", "get": ["A map of duplicate accounts and empty fields by owner.", "Built from a plain accounts export with no contacts and no login. We delete the file within 7 days."], "time": "72 hours from your export", "effort": "One export and a short NDA before you send it.", "guar": ["72 hours", "The duplicate map comes within 72 hours of your export, or the first week of RevOps Desk is free if you buy it."], "price": null, "free": true, "price_txt": "Free", "parts": [], "sep": null, "mix": null, "unit": "", "slots": false, "calcnote": "", "idx": 0}, {"name": "CRM Cleanup in 14 Days", "unit": "one-time", "get": ["Duplicates mapped, then merged only with your written approval.", "Validation rules, fixed reports, a handbook for your team and a data processing agreement."], "time": "14 days", "effort": "A signed NDA and data processing agreement. A CRM admin and a backup or sandbox before any change.", "price": 2320, "free": false, "price_txt": "$2,320", "parts": [["Duplicate and empty-field map", 626], ["Merging duplicates", 1318], ["Validation rules", 659], ["Report fixes", 418], ["Documentation and training", 175], ["Quality check", 281], ["Data processing agreement review", 184], ["Project management", 162]], "sep": 3823, "mix": 3322, "slots": false, "calcnote": "", "idx": 1}, {"name": "Revenue Planning & Forecast Pack", "sub": "The planning work of a sales operations manager", "unit": "one-time", "get": ["A revenue data model and KPI framework. A forecast model and the forecast process.", "Quotas and territories. A commission model with a payout calculator.", "Lead routing and scoring rules and lifecycle stage definitions.", "Dashboards for your leaders. Documentation and training, with a change plan."], "time": "Agreed in the Order Form", "effort": "A sales data export and your goals. Commission payments stay with your finance team.", "price": 4330, "free": false, "price_txt": "$4,330", "parts": [["Revenue data model and KPI framework", 835], ["Forecast model and process", 1261], ["Quotas and territories", 638], ["Commission model and payout calculator", 914], ["Lead routing and scoring", 527], ["Lifecycle stage definitions", 262], ["Leadership dashboards", 522], ["Documentation and training", 350], ["Change plan", 162], ["Account manager", 532], ["Quality check", 187]], "sep": 6190, "mix": 6190, "slots": false, "calcnote": "", "idx": 2}, {"name": "RevOps Desk", "unit": "per month", "get": ["12 tickets a month, each solved in 1 business day.", "Reports and dashboards, plus data quality monitoring.", "Documentation and automations for your team."], "time": "Tickets in 1 business day", "effort": "A named CRM admin and a ticket channel.", "guar": ["1 business day", "A ticket not solved within 1 business day is not charged."], "price": 2390, "free": false, "price_txt": "$2,390", "parts": [["12 tickets solved", 1977], ["Reports and dashboards", 313], ["Data quality monitoring", 281], ["Documentation and training", 131], ["Automations", 561], ["Project management", 162]], "sep": 3425, "mix": 3421, "slots": false, "calcnote": "", "idx": 3}, {"name": "CRM Administrator Run for You", "sub": "The whole job of a CRM administrator", "unit": "per month", "get": ["Up to 40 tickets a month, from new users to flows. Reports and dashboards are covered too.", "Automations and tool integrations, for example with Gong.", "Your product catalog and pricing rules. SQL reports with clear data definitions.", "Documentation and user training. We also manage user permissions."], "time": "Weekly, every month", "effort": "A named CRM contact on your side. We get CRM access only after the contract and a data processing agreement.", "price": 8660, "free": false, "price_txt": "$8,660", "parts": [["RevOps Desk base, 12 tickets", 3421], ["28 more tickets", 4613], ["Configuration and flow automations", 1122], ["Tool integrations", 701], ["Product catalog and pricing rules", 659], ["SQL reports and data definitions", 626], ["Data and process documentation", 262], ["User training", 262], ["User and permission management", 264], ["Quality check", 281], ["Project management", 162]], "sep": 12373, "mix": 12373, "slots": false, "calcnote": "", "idx": 4}, {"name": "Revenue Operations Team Run for You", "sub": "The job of a RevOps director and the team around the role", "unit": "per month", "get": ["Everything in CRM Administrator Run for You.", "A monthly forecast cycle and review. Commission and bonus calculations for your finance team.", "Deal desk work: discount approvals and quote drafts. Marketing operations such as campaign tracking and lead routing.", "Analytics and a clean data layer. Tool selection and budget. Training and change management.", "A weekly review with your leaders."], "time": "Weekly, every month", "effort": "A named CRM contact on your side. We get CRM access only after the contract and a data processing agreement.", "price": 12970, "free": false, "price_txt": "$12,970", "parts": [["CRM Administrator base", 12373], ["Monthly forecast cycle and review", 626], ["Commission and bonus calculations for finance", 426], ["Deal desk: discount approvals and quote drafts", 1248], ["Marketing operations", 1054], ["Analytics and data layer", 626], ["Tool selection and budget", 313], ["Training and change management", 350], ["Weekly review with leaders", 797], ["Quality check", 187], ["Account manager", 532]], "sep": 18532, "mix": 18532, "slots": false, "calcnote": "", "idx": 5}], "num": "08"}, "rival": {"id": "rival", "short": "Rival Radar", "chip": "RR", "color": "#ff9b8a", "name": "Rival Radar: every competitor move within 72 hours", "trigger": "You opened a product marketing role", "who": "Marketing and sales leaders whose deals often involve a competitor.", "dream": "Your reps know what to say when a buyer names a competitor, and your product marketer is not buried in research.", "proof": "A free read on what your top 3 competitors are hiring for right now. Every point has its source.", "sending": "Nothing is sent in your name.", "nope": "Prices that competitors hide. We report what is public and mark the rest as not public with the date checked. We use public sources only for competitors. Case studies need your customer's written approval, and we never invent customers or quotes.", "bonus": null, "steps": [{"name": "What your top 3 competitors are hiring for", "get": ["What the open roles point to, plus 3 lines your reps can use on calls this month."], "time": "3 business days", "effort": "Nothing.", "price": null, "free": true, "price_txt": "Free", "parts": [], "sep": null, "mix": null, "unit": "", "slots": false, "calcnote": "", "idx": 0}, {"name": "Every Public Competitor Price in One Table", "unit": "one-time", "get": ["Up to 30 competitors you name or approve, every public price in one table.", "Hidden prices are marked not public. Each line carries the date and source."], "time": "5 business days", "effort": "Your competitor list and which plan is comparable to yours.", "price": 1140, "free": false, "price_txt": "$1,140", "parts": [["Research on 30 competitors", 1044], ["The table", 157], ["Quality check", 157], ["Account manager", 266]], "sep": 1624, "mix": 1624, "slots": false, "calcnote": "", "idx": 1}, {"name": "Positioning & Messaging Pack", "sub": "The positioning work of a product marketer", "unit": "one-time", "get": ["Positioning and a value statement. Personas and buyer needs.", "A messaging framework for each persona and copy for your key web pages.", "A launch narrative and a review of your prices and packages against competitors."], "time": "Agreed in the Order Form", "effort": "Your confirmation of every claim. Claims are yours to approve.", "price": 4970, "free": false, "price_txt": "$4,970", "parts": [["Positioning and value statement", 1512], ["Personas and buyer needs", 580], ["Messaging framework by persona", 1344], ["Copy for key web pages", 1792], ["Price and package review against competitors", 464], ["Launch narrative", 672], ["Quality check", 209], ["Account manager", 532]], "sep": 7105, "mix": 7105, "slots": false, "calcnote": "", "idx": 2}, {"name": "Competitor Watch", "sub": "3 competitors. Each extra competitor adds $410 a month", "unit": "per month", "get": ["Every change in price or product is reported weekly. So is every key hire.", "Battlecard, 3 lines for your reps and alerts in Slack or your CRM."], "time": "Each change within 72 hours", "effort": "Your competitor list and where alerts should go.", "guar": ["72 hours", "Each competitor change is in your report within 72 hours, or that week is not charged."], "price": 1380, "free": false, "price_txt": "$1,380", "parts": [["Change-tracking tool", 119], ["Hiring as a signal", 348], ["Weekly analysis of 3 competitors", 1044], ["Battlecard and 3 lines for reps", 448], ["Alerts in Slack or CRM", 140], ["Report", 157], ["Account manager", 399]], "sep": 2655, "mix": 1970, "slots": false, "calcnote": "", "idx": 3}, {"name": "Win-Loss Program", "sub": "The win-loss work of a product marketer", "unit": "per month", "slots": true, "get": ["4 won or lost deals analyzed every month, with an interview guide and a questionnaire.", "Loss reasons pulled from your CRM. Competitor reviews and forum posts are read too.", "A synthesis with recommendations for sales and product.", "Interviews are led by you, or by a senior closer from our side with the interviewee's consent."], "time": "Monthly report", "effort": "Names of the deals and people to interview. CRM access only after the contract and a data processing agreement.", "price": 2510, "free": false, "price_txt": "$2,510", "parts": [["Win-loss analyses, 4 a month", 1392], ["Questionnaire and interview guide", 448], ["Loss reasons pulled from the CRM", 313], ["Competitor reviews and forums", 464], ["Synthesis and recommendations", 418], ["Quality check", 157], ["Account manager", 399]], "sep": 3591, "mix": 3591, "calcnote": "", "idx": 4}, {"name": "Product Marketing Desk", "sub": "The whole job of a product marketing manager", "unit": "per month", "get": ["Competitor Watch and Win-Loss Program together.", "A battlecard refresh and training for your sellers.", "A launch kit every month and a draft case study.", "We track analyst reports and review sites, and prices too. Voice of customer notes go to your product team.", "We keep your website messages current. Alerts and a review go to your leaders."], "time": "Weekly, every month", "effort": "Your confirmation of every claim. Written approval from any customer named in a case study.", "price": 8270, "free": false, "price_txt": "$8,270", "parts": [["Competitor Watch base", 1970], ["Win-Loss Program base", 3591], ["Battlecard refresh and seller training", 1120], ["One launch kit a month", 1810], ["Case study draft", 896], ["Analyst, review site and price tracking", 464], ["Voice of customer notes for product", 313], ["Website message upkeep", 672], ["Alerts and review for leaders", 313], ["Account manager", 664]], "sep": 11813, "mix": 11813, "slots": false, "calcnote": "", "idx": 5}], "num": "09"}};
+var ORDER = Object.keys(P);
 function $(id){return document.getElementById(id)}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 function fmt(n){return "$"+Math.round(n).toLocaleString("en-US")}
+function stepKind(s){if(s.free)return"free";if(s.unit==="per month")return"month";if(s.unit==="per qualified meeting")return"meeting";return"once"}
+var KIND_LABEL={free:"Free result",once:"One time",month:"Monthly",meeting:"Per meeting"};
 
 /* ---------- NAV ---------- */
 var nav=document.querySelector("header.nav");
-function onScroll(){nav.classList.toggle("scrolled",window.scrollY>8)}
+var bar=$("progress");
+function onScroll(){
+  nav.classList.toggle("scrolled",window.scrollY>8);
+  var h=document.documentElement.scrollHeight-window.innerHeight;
+  bar.style.width=(h>0?Math.min(100,window.scrollY/h*100):0)+"%";
+}
 window.addEventListener("scroll",onScroll,{passive:true});onScroll();
 var mb=$("menubtn"),nl=$("navlinks");
 mb.addEventListener("click",function(){var o=nl.classList.toggle("open");mb.setAttribute("aria-expanded",o);mb.setAttribute("aria-label",o?"Close menu":"Open menu")});
@@ -806,34 +875,34 @@ document.addEventListener("keydown",function(e){if(e.key==="Escape"&&nl.classLis
 $("yr").textContent=new Date().getFullYear();
 
 /* ---------- STRIP ---------- */
-var principles=["Free result before any call","Every point with its link and date","No logins before you pay","Cancel monthly plans any week","We never send from your domains","Guarantees that say what happens if we miss","Public data only for free results"];
-var sHtml=principles.concat(principles).map(function(t){return "<span>"+esc(t)+"</span>"}).join("");
-$("strip").innerHTML=sHtml;
+var principles=["Free result before any call","Every point with its link and date","No logins before you pay","Priced at 70% of buying it piece by piece","Guarantees that say what happens if we miss","Cancel monthly plans with 7 days notice","Public data only for free results"];
+$("strip").innerHTML=principles.concat(principles).map(function(t){return "<span>"+esc(t)+"</span>"}).join("");
 
 /* ---------- FEED ---------- */
 var FEED=[
-  ["outbound","Opened a Director, Demand Generation role","B2B software · ~200 people"],
-  ["bid","Won a new federal contract","Federal IT services · ~150 people"],
-  ["partner","Opened a Head of Partnerships role","Data platform · ~90 people"],
-  ["clean","Announced a merger with a competitor","Logistics software · ~400 people"],
-  ["rival","Opened a Product Marketing Manager role","Security software · ~250 people"],
-  ["outbound","Opened an SDR Manager role","HR tech · ~120 people"],
-  ["bid","Opened a Proposal Manager role","Engineering services · ~300 people"],
-  ["clean","Opened a RevOps Manager role","Fintech · ~180 people"],
-  ["partner","Opened a Director of Cloud Alliances role","Cloud cost tools · ~70 people"],
-  ["outbound","Opened a VP of Sales role","Healthcare software · ~350 people"],
-  ["rival","Opened a Director, Product Marketing role","Developer tools · ~140 people"],
-  ["bid","Opened a Capture Manager role","Defense consulting · ~220 people"]
+  ["target","Opened a Director, Demand Generation role","B2B software, about 200 people"],
+  ["radar","Won a new federal contract","Federal IT services, about 150 people"],
+  ["partner","Opened a Head of Partnerships role","Data platform, about 90 people"],
+  ["clean","Announced a merger with a competitor","Logistics software, about 400 people"],
+  ["rival","Opened a Product Marketing Manager role","Security software, about 250 people"],
+  ["meetings","Opened an SDR Manager role","HR tech, about 120 people"],
+  ["bidready","Opened a Proposal Manager role","Engineering services, about 300 people"],
+  ["closing","Opened an Account Executive role","Revenue intelligence software, about 160 people"],
+  ["postaward","Won a new federal contract","Cybersecurity services, about 110 people"],
+  ["clean","Opened a RevOps Manager role","Fintech, about 180 people"],
+  ["partner","Opened a Director of Cloud Alliances role","Cloud cost tools, about 70 people"],
+  ["meetings","Opened a VP of Sales role","Healthcare software, about 350 people"],
+  ["rival","Opened a Director, Product Marketing role","Developer tools, about 140 people"],
+  ["radar","Opened a Capture Manager role","Defense consulting, about 220 people"]
 ];
 var fl=$("feedlist"),fi=0,ftimer=null,paused=false;
 function feedItem(f){
   var p=P[f[0]],li=document.createElement("li");li.className="feed-item";
   li.innerHTML='<span class="feed-dot" style="background:'+p.color+'1f;color:'+p.color+'" aria-hidden="true">'+p.chip+'</span>'+
    '<div class="feed-main"><strong>'+esc(f[1])+'</strong><span>'+esc(f[2])+'</span></div>'+
-   '<a class="feed-go" href="#packages" data-pk="'+f[0]+'">'+esc(p.short)+' →</a>';
+   '<a class="feed-go" href="#packages" data-pk="'+f[0]+'">'+esc(p.short)+' \u2192</a>';
   return li;
 }
-
 function pushFeed(){
   var li=feedItem(FEED[fi%FEED.length]);fi++;
   fl.insertBefore(li,fl.firstChild);
@@ -851,51 +920,91 @@ fp.addEventListener("click",function(){
 });
 if(!paused)startFeed();
 document.addEventListener("visibilitychange",function(){if(document.hidden)stopFeed();else if(!paused)startFeed()});
-fl.addEventListener("click",function(e){var a=e.target.closest("[data-pk]");if(a){selectPk(a.getAttribute("data-pk"))}});
+fl.addEventListener("click",function(e){var a=e.target.closest("[data-pk]");if(a){e.preventDefault();selectPk(a.getAttribute("data-pk"),false,true)}});
+
+/* ---------- GLANCE ---------- */
+$("glgrid").innerHTML=ORDER.map(function(id){
+  var p=P[id],fp=null,fm=null;
+  p.steps.forEach(function(s){if(!s.free&&!fp)fp=s;if(stepKind(s)==="month"&&!fm)fm=s});
+  return '<a class="gl-card rv" href="#packages" data-pk="'+id+'">'+
+    '<span class="gl-top"><span class="chip" style="background:'+p.color+'" aria-hidden="true">'+p.chip+'</span><b>'+esc(p.short)+'</b></span>'+
+    '<span class="gl-free"><i>Free</i> '+esc(p.steps[0].name)+'</span>'+
+    '<span class="gl-prices"><span>From <b>'+esc(fp.price_txt)+'</b> '+esc(fp.unit||"")+'</span>'+(fm&&fm!==fp?'<span><b>'+esc(fm.price_txt)+'</b> a month</span>':'')+'</span>'+
+    '</a>';
+}).join("")+'<a class="gl-card gl-quiz rv" href="#quiz"><span class="gl-top"><b>Not sure which one?</b></span><span class="gl-free">Answer three questions and we show the step that fits you. It takes about 20 seconds.</span><span class="gl-prices"><span><b>Take the quiz</b> \u2192</span></span></a>';
+$("glgrid").addEventListener("click",function(e){var a=e.target.closest("[data-pk]");if(a){e.preventDefault();selectPk(a.getAttribute("data-pk"),false,true)}});
 
 /* ---------- PACKAGES ---------- */
 var tabs=$("pktabs"),panels=$("pkpanels");
-var arrowSvg='<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
 ORDER.forEach(function(id,i){
   var p=P[id];
   var b=document.createElement("button");
   b.className="pk-tab";b.id="tab-"+id;b.setAttribute("role","tab");b.setAttribute("aria-controls","panel-"+id);
   b.setAttribute("aria-selected",i===0?"true":"false");b.tabIndex=i===0?0:-1;b.dataset.pk=id;
-  b.innerHTML='<span class="chip" style="background:'+p.color+'" aria-hidden="true">'+p.chip+'</span>'+esc(p.short);
+  var fpS=null;p.steps.forEach(function(s){if(!s.free&&!fpS)fpS=s});
+  b.innerHTML='<span class="pk-num" aria-hidden="true">'+(i+1)+'</span><span class="chip" style="background:'+p.color+'" aria-hidden="true">'+p.chip+'</span><span class="pk-tab-t"><b>'+esc(p.short)+'</b><small>From '+esc(fpS.price_txt)+'</small></span>';
   tabs.appendChild(b);
-  var labels=["Step 1 · Free result","Step 2 · Small first step","Step 3 · Monthly"];
-  var rungs=p.steps.map(function(s,j){
-    return '<div class="rung'+(j===0?' free':'')+'">'+
-      '<div class="rung-step"><span>'+labels[j]+'</span></div>'+
-      '<h4>'+esc(s.t)+'</h4>'+
-      '<div class="price">'+esc(s.price)+(s.unit?' <small>'+esc(s.unit)+'</small>':'')+'</div>'+
-      '<p>'+esc(s.d)+'</p>'+
+  function rungHtml(s,j){
+    var k=stepKind(s);
+    return '<div class="rung'+(s.free?' free':'')+'">'+
+      '<div class="rung-step"><span>Step '+(j+1)+' \u00b7 '+KIND_LABEL[k]+'</span></div>'+
+      '<h4>'+esc(s.name)+'</h4>'+
+      (s.sub?'<div class="sub">'+esc(s.sub)+'</div>':'')+
+      '<div class="price">'+esc(s.price_txt)+(s.unit?' <small>'+esc(s.unit)+'</small>':'')+'</div>'+
+      (s.slots?'<div class="slots-tag">Limited slots each month</div>':'')+
+      '<ul>'+s.get.map(function(x){return '<li>'+esc(x)+'</li>'}).join("")+'</ul>'+
       '<div class="when"><span><b>Time:</b> '+esc(s.time)+'</span><span><b>From you:</b> '+esc(s.effort)+'</span></div>'+
-      '<span class="rung-arrow" aria-hidden="true">'+arrowSvg+'</span></div>';
-  }).join("");
-  var lim='';
-  if(p.limit)lim+='<div><h4>Boundary</h4><p>'+esc(p.limit)+'</p></div>';
+      (s.guar?'<div class="gl"><b>'+esc(s.guar[0])+'.</b> '+esc(s.guar[1])+'</div>':'')+
+      (s.free?'':'<button type="button" class="mathlink" data-math="'+id+':'+j+'">See the math behind this price \u2192</button>')+
+      '</div>';
+  }
+  var rungs;
+  if(p.steps.length>4){
+    var sa=[],sb=[];
+    p.steps.forEach(function(s,j){var k=stepKind(s);(k==="month"||k==="meeting"?sb:sa).push(rungHtml(s,j))});
+    rungs='<div class="lad-group"><h5>Start here <small>Free result and one-time packages</small></h5><div class="ladder">'+sa.join("")+'</div></div>'+
+          '<div class="lad-group"><h5>Run it for you <small>Monthly plans and whole-role desks</small></h5><div class="ladder">'+sb.join("")+'</div></div>';
+  }else{
+    rungs='<div class="ladder">'+p.steps.map(rungHtml).join("")+'</div>';
+  }
+  var gl=p.steps.filter(function(s){return s.guar}).map(function(s){return '<p><b>'+esc(s.name)+':</b> '+esc(s.guar[0])+'. '+esc(s.guar[1])+'</p>'}).join("");
+  if(!gl)gl='<p>This package has no refund guarantee of its own. Every step shows what you get and when.</p>';
+  var lim='<div><h4>How it is sent</h4><p>'+esc(p.sending)+'</p></div>';
   if(p.bonus)lim+='<div><h4>Bonuses with the monthly plan</h4><ul>'+p.bonus.map(function(x){return '<li>'+esc(x)+'</li>'}).join("")+'</ul></div>';
-  if(p.nope)lim+='<div><h4>What we don\u2019t promise</h4><p>'+esc(p.nope)+'</p></div>';
-  if(!lim)lim='<div><h4>Why you can check us</h4><p>'+esc(p.proof)+'</p></div>';
+  lim+='<div><h4>What we don\u2019t promise</h4><p>'+esc(p.nope)+'</p></div>';
   var d=document.createElement("div");
   d.className="pk-panel"+(i===0?" on":"");d.id="panel-"+id;d.setAttribute("role","tabpanel");d.setAttribute("aria-labelledby","tab-"+id);d.tabIndex=0;
-  d.innerHTML='<div class="pk-top"><div><span class="pk-trigger">\u25CF '+esc(p.trigger)+'</span><h3>'+esc(p.name)+'</h3><p class="pk-dream">'+esc(p.dream)+'</p></div>'+
+  var prev=P[ORDER[(i+ORDER.length-1)%ORDER.length]],next=P[ORDER[(i+1)%ORDER.length]];
+  d.innerHTML='<div class="pk-pos"><span class="chip" style="background:'+p.color+'" aria-hidden="true">'+p.chip+'</span>Package '+(i+1)+' of '+ORDER.length+'</div><div class="pk-top"><div><span class="pk-trigger">\u25CF '+esc(p.trigger)+'</span><h3>'+esc(p.name)+'</h3><p class="pk-dream">'+esc(p.dream)+'</p></div>'+
     '<dl class="pk-meta"><div><dt>For</dt><dd>'+esc(p.who)+'</dd></div><div><dt>Why you can check us</dt><dd>'+esc(p.proof)+'</dd></div></dl></div>'+
-    '<div class="ladder">'+rungs+'</div>'+
-    '<div class="pk-bottom"><div class="guar"><div class="gname"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#c8f56a" stroke-width="2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>Guarantee: \u201c'+esc(p.gname)+'\u201d</div><p>'+esc(p.gtext)+'</p></div>'+
+    rungs+
+    '<div class="pk-bottom"><div class="guar"><div class="gname"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#c8f56a" stroke-width="2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>Guarantees in this package</div><div class="gl-list">'+gl+'</div></div>'+
     '<div class="limits">'+lim+'</div></div>'+
-    '<div class="pk-cta"><a class="btn btn-primary" href="#request" data-req="'+id+'">Get the free result <span class="arr" aria-hidden="true">\u2192</span></a><small>No card. No call required.</small></div>';
+    '<div class="pk-cta"><a class="btn btn-primary" href="#request" data-req="'+id+'">Get the free result <span class="arr" aria-hidden="true">\u2192</span></a><small>No card. No call required.</small></div>'+
+    '<nav class="pk-next" aria-label="Other packages"><button type="button" class="pk-nx prev" data-go="'+prev.id+'"><small>Previous package</small><b>\u2190 '+esc(prev.short)+'</b></button>'+
+    '<button type="button" class="pk-nx next" data-go="'+next.id+'"><small>Next package ('+(((i+1)%ORDER.length)+1)+' of '+ORDER.length+')</small><b>'+esc(next.short)+' \u2192</b></button></nav>';
   panels.appendChild(d);
 });
-function selectPk(id,focus){
+function stickyOffset(){var nv=document.querySelector("header.nav"),br=$("pkbar");return (nv?nv.offsetHeight:0)+(br?br.offsetHeight:0)}
+function selectPk(id,focus,scroll){
   ORDER.forEach(function(x){
     var on=x===id,t=$("tab-"+x),pn=$("panel-"+x);
     t.setAttribute("aria-selected",on);t.tabIndex=on?0:-1;pn.classList.toggle("on",on);
   });
-  if(focus)$("tab-"+id).focus();
+  $("pkcount").textContent="Showing "+(ORDER.indexOf(id)+1)+" of "+ORDER.length+": "+P[id].short;
+  var at=$("tab-"+id),sc=$("pkscroll");
+  if(sc.scrollWidth>sc.clientWidth){sc.scrollTo({left:at.offsetLeft-(sc.clientWidth-at.offsetWidth)/2,behavior:reduce?"auto":"smooth"})}
+  if(focus)at.focus({preventScroll:true});
+  if(scroll){
+    var top=$("panel-"+id).getBoundingClientRect().top+window.scrollY-stickyOffset()-14;
+    window.scrollTo({top:top,behavior:reduce?"auto":"smooth"});
+  }
 }
-tabs.addEventListener("click",function(e){var b=e.target.closest(".pk-tab");if(b)selectPk(b.dataset.pk)});
+function pkSwipeUpdate(){var sc=$("pkscroll"),w=$("pkbar");var more=sc.scrollWidth-sc.clientWidth-sc.scrollLeft>6;w.classList.toggle("has-more",more);w.classList.toggle("scrollable",sc.scrollWidth>sc.clientWidth+2)}
+$("pkscroll").addEventListener("scroll",pkSwipeUpdate,{passive:true});window.addEventListener("resize",pkSwipeUpdate);setTimeout(pkSwipeUpdate,0);
+(function(){var nv=document.querySelector("header.nav");function s(){document.documentElement.style.setProperty("--navh",nv.offsetHeight+"px")}s();window.addEventListener("resize",s)})();
+$("pkpanels").addEventListener("click",function(e){var g=e.target.closest("[data-go]");if(g)selectPk(g.getAttribute("data-go"),false,true)});
+tabs.addEventListener("click",function(e){var b=e.target.closest(".pk-tab");if(b)selectPk(b.dataset.pk,false,true)});
 tabs.addEventListener("keydown",function(e){
   var cur=ORDER.indexOf(document.activeElement.dataset.pk);if(cur<0)return;
   var n=null;
@@ -904,37 +1013,77 @@ tabs.addEventListener("keydown",function(e){
   else if(e.key==="Home")n=0;else if(e.key==="End")n=ORDER.length-1;
   if(n!==null){e.preventDefault();selectPk(ORDER[n],true)}
 });
-panels.addEventListener("click",function(e){var a=e.target.closest("[data-req]");if(a)$("f-pk").value=a.getAttribute("data-req")});
+panels.addEventListener("click",function(e){
+  var a=e.target.closest("[data-req]");if(a)$("f-pk").value=a.getAttribute("data-req");
+  var m=e.target.closest("[data-math]");
+  if(m){var v=m.getAttribute("data-math").split(":");setCalc(v[0],+v[1]);$("calc").scrollIntoView({behavior:reduce?"auto":"smooth",block:"start"})}
+});
 
-/* ---------- CALCULATOR ---------- */
-var cseg=$("calcseg"),cur="outbound",rc=$("rolecost"),mo=$("months");
+/* ---------- CALCULATOR (value logic: what you would pay buying it piece by piece, we charge 70%) ---------- */
+var cpk="target",cst=1,cseg=$("calcseg"),sseg=$("calcsteps"),own=$("owncost"),mo=$("months");
 ORDER.forEach(function(id){
   var b=document.createElement("button");b.type="button";b.textContent=P[id].short;b.dataset.pk=id;
-  b.setAttribute("aria-pressed",id===cur);cseg.appendChild(b);
+  b.setAttribute("aria-pressed",id===cpk);cseg.appendChild(b);
 });
-function setCalcPk(id){
-  cur=id;Array.prototype.forEach.call(cseg.children,function(b){b.setAttribute("aria-pressed",b.dataset.pk===id)});
-  rc.value=P[id].role.toLocaleString("en-US");calc();
+function paidSteps(id){var r=[];P[id].steps.forEach(function(s,j){if(!s.free)r.push(j)});return r}
+function setCalc(id,j){
+  cpk=id;
+  var ps=paidSteps(id);
+  cst=(j!==undefined&&ps.indexOf(j)>=0)?j:ps[0];
+  Array.prototype.forEach.call(cseg.children,function(b){b.setAttribute("aria-pressed",b.dataset.pk===id)});
+  sseg.innerHTML="";
+  ps.forEach(function(x){
+    var s=P[id].steps[x],b=document.createElement("button");b.type="button";b.dataset.st=x;
+    b.textContent=s.name.replace(/ in \d+ Days?$/,"").replace(", Ready 2 Business Days Early","").replace(/,? Run for You$/,"");
+    b.setAttribute("aria-pressed",x===cst);sseg.appendChild(b);
+  });
+  own.value="";
+  calc();
 }
-cseg.addEventListener("click",function(e){var b=e.target.closest("button");if(b)setCalcPk(b.dataset.pk)});
+cseg.addEventListener("click",function(e){var b=e.target.closest("button");if(b)setCalc(b.dataset.pk)});
+sseg.addEventListener("click",function(e){var b=e.target.closest("button");if(b){cst=+b.dataset.st;Array.prototype.forEach.call(sseg.children,function(x){x.setAttribute("aria-pressed",x===b)});own.value="";calc()}});
+var tweens={};
+function tween(el,to,prefix){
+  var key=el.id,from=+(el.getAttribute("data-v")||0);el.setAttribute("data-v",to);
+  if(reduce||from===to){el.textContent=prefix+fmt(Math.abs(to));return}
+  var t0=null;cancelAnimationFrame(tweens[key]);
+  function f(t){if(!t0)t0=t;var k=Math.min(1,(t-t0)/450),e=1-Math.pow(1-k,3),v=from+(to-from)*e;el.textContent=prefix+fmt(Math.abs(v));if(k<1)tweens[key]=requestAnimationFrame(f)}
+  tweens[key]=requestAnimationFrame(f);
+}
 function calc(){
-  var role=parseFloat(String(rc.value).replace(/[^0-9.]/g,""))||0,m=+mo.value,us=monthly[cur];
-  $("monthsv").textContent=m;$("o-m").textContent=m;
-  if(role<=0){$("o-role").textContent="—";$("o-us").textContent=fmt(us*m);$("o-diff").textContent="Enter the role's cost";$("b-role").style.width="0%";$("b-us").style.width="100%";return}
-  $("o-role").textContent=fmt(role*m);$("o-us").textContent=fmt(us*m);
-  var diff=(role-us)*m;
-  $("o-diff").textContent=(diff>=0?"":"\u2212")+fmt(Math.abs(diff))+(diff>=0?" saved":" more");
-  var mx=Math.max(role,us,1);
-  $("b-role").style.width=(role/mx*100)+"%";$("b-us").style.width=(us/mx*100)+"%";
-  var note="Our plan: "+fmt(us)+" per month for "+P[cur].short+". Default role cost ("+fmt(P[cur].role)+") is "+P[cur].roleSrc+". ";
-  if(cur==="partner")note+="The monthly plan is offered only after the $2,100 sprint. ";
-  note+="Every package still starts with a free result.";
+  var s=P[cpk].steps[cst],kind=stepKind(s),monthly=kind==="month";
+  $("monthsrow").hidden=!monthly;
+  var m=monthly?+mo.value:1;$("monthsv").textContent=m;
+  var ownv=parseFloat(String(own.value).replace(/[^0-9.]/g,""));
+  var sep=(ownv>0)?ownv:s.mix, us=s.price;
+  var unit=monthly?" a month":(kind==="meeting"?" per meeting":"");
+  $("o-k1").textContent=ownv>0?"What you pay today":"Piece by piece";
+  tween($("o-sep"),sep*m,"");tween($("o-us"),us*m,"");
+  var diff=(sep-us)*m;
+  $("o-k3").textContent=(diff>=0?"You keep":"You pay more")+(monthly&&m>1?" over "+m+" months":"");
+  tween($("o-diff"),diff,"");
+  var mx=Math.max(sep,us,1);
+  $("b-sep").style.width=(sep/mx*100)+"%";$("b-us").style.width=(us/mx*100)+"%";
+  var rows="";
+  if(s.parts.length){
+    var pm=Math.max.apply(null,s.parts.map(function(x){return x[1]}));
+    rows=s.parts.map(function(x){return '<li class="part"><span>'+esc(x[0])+'</span><span class="pt"><i style="width:'+(x[1]/pm*100)+'%"></i></span><span class="pv">'+fmt(x[1])+'</span></li>'}).join("");
+  }
+  $("parts").innerHTML=rows;
+  $("partshead").hidden=!s.parts.length;
+  var note="";
+  if(s.parts.length){
+    note="Each line is estimated hours times the median GSA CALC+ rate for that job (the US government price list). The hours are our estimate. All of it from contractors would be "+fmt(s.sep)+unit+". ";
+    if(s.mix<s.sep)note+="Tools and agencies cover part of the work, so the cheapest mix is "+fmt(s.mix)+". ";
+  }else{
+    note=(s.calcnote?s.calcnote+" ":"This price follows the same rule: 70% of what the same work costs when you buy it piece by piece"+(s.mix_derived?" (about "+fmt(s.mix)+")":" ("+fmt(s.mix)+")")+". ");
+  }
+  note+="Our price is 70% of that mix: "+fmt(us)+unit+". Enter your own number above to compare with what you pay today.";
   $("calcnote").textContent=note;
+  $("calctitle").textContent=P[cpk].short+": "+s.name;
 }
-rc.addEventListener("input",calc);
-rc.addEventListener("blur",function(){var v=parseFloat(String(rc.value).replace(/[^0-9.]/g,""));rc.value=isNaN(v)?"":Math.round(v).toLocaleString("en-US");calc()});
+own.addEventListener("input",calc);
 mo.addEventListener("input",calc);
-setCalcPk(cur);
 
 /* ---------- QUIZ ---------- */
 var qf=$("quizform"),qs=qf.querySelectorAll(".quiz-q"),qi=0,qerr=$("quizerr"),qback=$("quizback"),qnext=$("quiznext"),qres=$("quizres"),bars=document.querySelectorAll(".quiz-progress i");
@@ -944,24 +1093,28 @@ function showQ(i){
   qback.hidden=i===0;qnext.innerHTML=(i===2?"Show my package":"Next")+' <span class="arr" aria-hidden="true">\u2192</span>';qerr.textContent="";
 }
 function val(n){var c=qf.querySelector('input[name="'+n+'"]:checked');return c?c.value:null}
+function pickStep(p,start){
+  var want={free:null,once:"once",main:"month"}[start],i;
+  if(start==="free")return 0;
+  for(i=0;i<p.steps.length;i++){if(!p.steps[i].free&&stepKind(p.steps[i])===want)return i}
+  for(i=0;i<p.steps.length;i++){if(!p.steps[i].free)return i}
+  return 0;
+}
 qf.addEventListener("submit",function(e){
   e.preventDefault();
   if(!val("q"+qi)){qerr.textContent="Pick one option to continue.";return}
   if(qi<2){showQ(qi+1);var first=qs[qi].querySelector("input");if(first)first.focus();return}
   var pk=val("q0"),stage=val("q1"),start=val("q2"),p=P[pk];
-  var stepIdx={free:0,entry:1,main:2}[start];
-  if(pk==="partner"&&stepIdx===2)stepIdx=1;
-  var s=p.steps[stepIdx];
+  var si=pickStep(p,start),s=p.steps[si];
   var why={open:"While the seat is open, this keeps the work moving.",new:"Your new hire starts on day one with the work already in hand.",none:"No hire needed: we do the work and you approve it."}[stage];
-  var extra=stepIdx>0?" Every package can still start with the free result: "+p.steps[0].t.toLowerCase()+" in "+p.steps[0].time+".":"";
-  if(pk==="partner"&&start==="main")extra+=" The monthly partner plan is offered only after the sprint.";
+  var extra=si>0?" Every package can still start with the free result: "+p.steps[0].name.toLowerCase()+", in "+p.steps[0].time+".":"";
   qres.innerHTML='<span class="tag" style="justify-self:start;color:'+p.color+';border-color:'+p.color+'66">Your fit</span>'+
-    '<h4>'+esc(p.short)+': start with '+esc(s.t)+'</h4>'+
-    '<p><b style="color:var(--text)">'+esc(s.price)+(s.unit?' '+esc(s.unit):'')+'</b> \u00b7 '+esc(s.time)+'. '+esc(why)+esc(extra)+'</p>'+
+    '<h4>'+esc(p.short)+': start with '+esc(s.name)+'</h4>'+
+    '<p><b style="color:var(--text)">'+esc(s.price_txt)+(s.unit?' '+esc(s.unit):'')+'</b> \u00b7 '+esc(s.time)+'. '+esc(why)+esc(extra)+'</p>'+
     '<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:6px"><a class="btn btn-primary" href="#request" id="quizgo">Get the free result <span class="arr" aria-hidden="true">\u2192</span></a><a class="btn btn-ghost" href="#packages" id="quizsee">See the full package</a><button type="button" class="btn btn-ghost" id="quizagain">Start over</button></div>';
   qf.hidden=true;qres.hidden=false;qres.focus();
   $("quizgo").addEventListener("click",function(){$("f-pk").value=pk});
-  $("quizsee").addEventListener("click",function(){selectPk(pk)});
+  $("quizsee").addEventListener("click",function(ev){ev.preventDefault();selectPk(pk,false,true)});
   $("quizagain").addEventListener("click",function(){qf.reset();qres.hidden=true;qf.hidden=false;showQ(0);qs[0].querySelector("input").focus()});
 });
 qback.addEventListener("click",function(){if(qi>0)showQ(qi-1)});
@@ -982,7 +1135,7 @@ rf.addEventListener("submit",function(e){
   if(bad){$(bad).focus();return}
   var p=P[pk];
   var subject="Free result request: "+p.short+" for "+st;
-  var body="Name: "+n+"\nWork email: "+em+"\nCompany website: "+st+"\nPackage: "+p.name+"\nFree result: "+p.steps[0].t+" ("+p.steps[0].time+")\n"+(sg?"What changed: "+sg+"\n":"");
+  var body="Name: "+n+"\nWork email: "+em+"\nCompany website: "+st+"\nPackage: "+p.name+"\nFree result: "+p.steps[0].name+" ("+p.steps[0].time+")\n"+(sg?"What changed: "+sg+"\n":"");
   var href="mailto:danilo@xenluma.com?subject="+encodeURIComponent(subject)+"&body="+encodeURIComponent(body);
   ok.innerHTML='<strong>Almost done. Your email is ready.</strong><p>Your email app should open with the request filled in. Press send and we\u2019ll reply from danilo@xenluma.com. If nothing opened, <a href="'+esc(href)+'">click here</a> or write to <a href="mailto:danilo@xenluma.com">danilo@xenluma.com</a>.</p>';
   ok.hidden=false;ok.focus();
@@ -990,25 +1143,15 @@ rf.addEventListener("submit",function(e){
 });
 
 /* ---------- FAQ ---------- */
-var FAQ=[
-  ["Is the free result really free?","Yes. No card and no call required. You get the work, and if it isn't useful, you won't hear from us again."],
-  ["What do you need from me for the free result?","For four packages, nothing: we build it from public data and your website. Clean Pipeline needs one plain accounts export (name, domain, owner, created date, no contact data), deleted within 7 days, with a short NDA before you send it."],
-  ["Do you need access to our CRM, inbox or domain?","Not before you pay. We never send from your domains: we load messages into your own tool and you press start."],
-  ["We're already hiring for this role. Why you?","We don't replace the hire. Your new person starts on day one with a ready list, map or matrix, and the work keeps moving while the seat is open."],
-  ["How does billing work?","One-time packages are invoiced when delivered. Monthly plans are invoiced every week for what was delivered, due in 3 days. Work pauses if a payment is late. You can cancel any week."],
-  ["Do you guarantee meetings, won bids or signed partners?","No. Those depend on your conversations. We guarantee the work and its deadlines, and each package says what happens if we miss."],
-  ["Where does the data come from?","Public sources: job posts, SAM.gov and USAspending, company websites, public plan pages and news. Every point carries its link and date so you can check it."],
-  ["Do you work with sensitive government data?","No. For federal work we use public solicitation documents and public company data only. We don't handle CUI, ITAR-controlled or classified information, and you submit the proposal yourself."],
-  ["How many clients do you take?","In January, at most 4 new clients per package. That's our real capacity, not a sales tactic."],
-  ["Who is Xenluma?","A company registered in Podgorica, Montenegro, working with B2B teams in the US. Our research runs on our own software that reads public sources."]
-];
+var FAQ=[["Is the free result really free?", "Yes. No card and no call required. You get the work, and if it isn't useful, you won't hear from us again."], ["What do you need from me for the free result?", "For most packages, nothing: we build it from public data and your website. Closing Desk needs the name of the company you meet next. Clean Pipeline needs one plain accounts export with no contact data, deleted within 7 days, and a short NDA before you send it."], ["Do you send emails for us?", "In Meetings Booked and Partner Desk, yes. We set up domains and mailboxes in your name, you approve the profile and the first messages, and you keep the mailboxes if you leave. In Target Accounts we write and you send."], ["We're already hiring for this role. Why you?", "We don't replace the hire. Your new person starts on day one with a ready list or map. The work keeps moving while the seat is open."], ["How does billing work?", "One-time packages are paid in full in advance. Monthly plans are paid monthly in advance, with invoices due in 3 days. Pay Per Meeting is invoiced monthly after the meetings are held. You cancel monthly plans with 7 days notice."], ["Do you guarantee meetings or won bids?", "We guarantee meetings only where a package says so: a refund for the pilot or a credit for each missing meeting. We never promise a won bid or a signed partner. We also never promise revenue."], ["Where does the data come from?", "Public sources only, such as job posts and company websites. For federal work we also use SAM.gov and USAspending. Every point carries its link and date so you can check it."], ["Who submits the federal proposal?", "We prepare the whole proposal and the files to submit. Your authorized officer signs and approves the upload. Your experts confirm the claims. We use public solicitation documents and public company data only. We never handle classified information or controlled data such as CUI or ITAR."], ["How is the price set?", "We add up what the same work costs when you buy it piece by piece, with tools plus agencies or contractors. We charge 70% of that. The calculator above shows every line."], ["How soon can sending start?", "Mailboxes need 2 to 3 weeks of warm-up before full sending. We set up mailboxes for each new client, so the start date depends on warm-up."], ["Who runs the sales calls, and who signs?", "Your authorized person signs every contract and every proposal. In Closing Desk, a senior closer from our side runs the live calls and demos, in limited slots each month. Cold calls are made by your person, because AI voice calls need written consent. LinkedIn does not allow automated sending. We write the messages and you send them."], ["Who is Xenluma?", "A company registered in Podgorica, Montenegro, working with B2B teams in the US. Our research runs on our own software that reads public sources."]];
 $("faqlist").innerHTML=FAQ.map(function(f,i){return '<details class="rv'+(i%3?' d'+(i%3):'')+'"><summary>'+esc(f[0])+'<span class="pm" aria-hidden="true"></span></summary><div class="faq-a"><p>'+esc(f[1])+'</p></div></details>'}).join("");
 
-/* ---------- URL PARAM ?p=outbound ---------- */
+/* ---------- URL PARAM ?p=meetings ---------- */
 try{
   var qp=new URLSearchParams(location.search).get("p");
-  if(qp&&P[qp]){selectPk(qp);fpk.value=qp;setCalcPk(qp)}
-}catch(_){}
+  if(qp==="outbound")qp="target";if(qp==="bid")qp="radar";
+  if(qp&&P[qp]){selectPk(qp);fpk.value=qp;setCalc(qp)}else setCalc("target",1)
+}catch(_){setCalc("target",1)}
 
 /* ---------- REVEAL ---------- */
 var rvs=document.querySelectorAll(".rv");
