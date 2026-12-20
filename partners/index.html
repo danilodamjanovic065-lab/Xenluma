@@ -1,296 +1,210 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Referral partners: earn 10% | Xenluma</title>
-<meta name="description" content="Refer an agency to Xenluma and earn 10% of what we collect for as long as the client stays and pays.">
-<meta property="og:title" content="Referral partners: earn 10% | Xenluma">
-<meta property="og:description" content="Refer an agency, earn 10% of what we collect for as long as the client stays and pays.">
-<meta property="og:url" content="https://xenluma.com/partners">
-<link rel="canonical" href="https://xenluma.com/partners">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap">
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Xenluma referral partners: earn 10%</title>
+<meta name="claude:search" content="Referral program page for Xenluma. Recruiters and consultants introduce agencies and earn 10% of what Xenluma collects.">
+<meta name="description" content="We research your market from public sources and do the first piece of the work for free. It arrives in 2 to 3 business days. If it helps, you hire us for the rest.">
+<meta name="theme-color" content="#070708">
+<link rel="icon" href="data:image/svg+xml,&lt;svg width=&#x27;30&#x27; height=&#x27;30&#x27; viewBox=&#x27;0 0 32 32&#x27; aria-hidden=&#x27;true&#x27;&gt;&lt;rect width=&#x27;32&#x27; height=&#x27;32&#x27; rx=&#x27;8&#x27; fill=&#x27;%232f6bff&#x27;/&gt;&lt;g stroke=&#x27;%23ffffff&#x27; stroke-width=&#x27;3.2&#x27; stroke-linecap=&#x27;round&#x27;&gt;&lt;path d=&#x27;M8.5 8.5l4.6 4.6M23.5 8.5l-4.6 4.6M8.5 23.5l4.6-4.6M23.5 23.5l-4.6-4.6&#x27;/&gt;&lt;/g&gt;&lt;circle cx=&#x27;16&#x27; cy=&#x27;16&#x27; r=&#x27;2.1&#x27; fill=&#x27;%23ffffff&#x27;/&gt;&lt;/svg&gt;">
 <style>
-:root{
-  color-scheme:dark;
-  --obsidian:#000;--graphite:#0e0e0e;--carbon:#1d1d1f;--steel:#333336;--slate:#6e6e73;--ash:#86868b;
-  --porcelain:#f5f5f7;--white:#fff;--ink:#1d1d1f;--blue:#0071e3;--blue-hover:#0077ed;--link:#2997ff;--link-light:#0066cc;
-  --copper:#b64400;--nav-text:rgba(255,255,255,.8);--capsule:rgba(66,66,69,.72);
-  --font:"Inter","SF Pro Display","SF Pro Text",-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;
-  --max:1024px;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--obsidian);color:var(--porcelain);font-family:var(--font);font-size:17px;line-height:1.47;letter-spacing:-.022em;-webkit-font-smoothing:antialiased}
-a{color:var(--link);text-decoration:none}
-a:hover{text-decoration:underline}
-:focus-visible{outline:2px solid var(--blue);outline-offset:2px;border-radius:8px}
-.gut{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-@media (min-width:740px){.gut{padding-left:max(22px,env(safe-area-inset-left,0px));padding-right:max(22px,env(safe-area-inset-right,0px))}}
-.inner{max-width:var(--max);margin:0 auto}
-
-/* product nav (same as home) */
-.pnav-wrap{position:sticky;top:calc(env(safe-area-inset-top,0px) + 10px);z-index:20;margin-top:14px}
-.pnav{max-width:var(--max);margin:0 auto;height:52px;padding:0 10px 0 20px;display:flex;align-items:center;justify-content:space-between;gap:16px;
-  background:rgba(14,14,14,.82);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-radius:20px;box-shadow:0 0 0 1px rgb(40,40,40)}
-.pnav .name{font-size:19px;font-weight:600;letter-spacing:.012em;color:var(--porcelain)}
-.pnav .name:hover{text-decoration:none}
-.pnav .links{display:flex;align-items:center;gap:24px;font-size:12px}
-.pnav .links a{color:var(--nav-text)}
-.pnav .links a:hover{color:var(--white);text-decoration:none}
-@media (max-width:740px){.pnav .links a.l{display:none}}
-
-/* pills */
-.pill{display:inline-flex;align-items:center;justify-content:center;border-radius:980px;font-family:var(--font);font-weight:400;cursor:pointer;border:0;white-space:nowrap;transition:background .2s ease}
-.pill:hover{text-decoration:none}
-.pill-blue{background:var(--blue);color:var(--white);font-size:17px;padding:11px 22px}
-.pill-blue:hover{background:var(--blue-hover)}
-.pill-blue.sm{font-size:12px;line-height:16px;padding:7px 14px}
-.pill-ghost{background:transparent;color:var(--porcelain);box-shadow:inset 0 0 0 1px var(--slate);font-size:17px;padding:11px 22px}
-.pill-ghost:hover{background:rgba(255,255,255,.06)}
-.capsule{display:inline-flex;align-items:center;gap:4px;background:var(--capsule);color:var(--porcelain);border-radius:36px;padding:11px 22px;font-size:17px}
-.capsule b{font-weight:600}
-
-/* hero */
-.hero{text-align:center}
-.hero .inner{padding-block:96px 104px}
-.eyebrow{font-size:14px;font-weight:600;color:var(--copper);letter-spacing:.02em;text-transform:uppercase;margin:0}
-h1{font-size:clamp(38px,6.4vw,72px);font-weight:600;line-height:1.05;letter-spacing:-.02em;margin:14px auto 0;max-width:15em;text-wrap:balance;
-  background:linear-gradient(180deg,#fff 0%,#d9d9de 55%,#a1a1a6 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero .statement{font-size:clamp(19px,2.4vw,24px);font-weight:600;line-height:1.3;color:var(--ash);margin:22px auto 0;max-width:30em;text-wrap:balance}
-.hero .statement strong{color:var(--porcelain);font-weight:600}
-.buy{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:14px;margin:34px 0 0}
-.hero .foot{font-size:12px;color:var(--ash);margin:18px 0 0}
-.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:40px 0 0;padding:0;list-style:none}
-.chips li{font-size:14px;color:var(--porcelain);background:var(--carbon);border-radius:980px;padding:8px 16px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.06)}
-@media (max-width:740px){.hero .inner{padding-block:64px 72px}}
-
-/* sections */
-section{scroll-margin-top:80px}
-.sec{padding-block:112px}
-@media (max-width:740px){.sec{padding-block:76px}}
-.sec-head{margin-bottom:44px}
-h2{font-size:clamp(34px,5.4vw,64px);font-weight:600;line-height:1.06;letter-spacing:-.015em;margin:0;color:var(--porcelain);text-wrap:balance}
-.kicker{font-size:21px;line-height:1.38;color:var(--ash);font-weight:600;max-width:34em;margin:20px 0 0;letter-spacing:.011em}
-.kicker strong{color:var(--porcelain);font-weight:600}
-.carbon{background:linear-gradient(#1d1d1f,#000 288px)}
-
-/* tiles */
-.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;list-style:none;margin:0;padding:0}
-.tile{background:var(--carbon);border-radius:28px;padding:32px 28px;display:flex;flex-direction:column;gap:10px;min-width:0}
-.tile .num{font-size:56px;font-weight:600;line-height:1;letter-spacing:-.02em;color:var(--steel);padding-bottom:22px}
-.tile .stat{font-size:24px;font-weight:600;line-height:1.15;color:var(--porcelain);margin:0}
-.tile p{margin:0;font-size:14px;line-height:1.43;color:var(--ash);letter-spacing:-.016em}
-.tile.wide{grid-column:span 2}
-@media (max-width:900px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:560px){.tiles{grid-template-columns:minmax(0,1fr)}.tile.wide{grid-column:span 1}}
-
-/* sample table */
-.tbl-wrap{background:var(--carbon);border-radius:28px;padding:8px;overflow:hidden}
-table{width:100%;border-collapse:collapse;font-size:13px;line-height:1.4;letter-spacing:-.01em}
-th{text-align:left;font-size:11px;font-weight:600;color:var(--ash);letter-spacing:.03em;text-transform:uppercase;padding:14px 12px;border-bottom:1px solid var(--steel)}
-td{padding:14px 12px;border-bottom:1px solid #2a2a2c;vertical-align:top;color:var(--porcelain)}
-tr:last-child td{border-bottom:0}
-td .sub{display:block;color:var(--ash);font-size:12px;margin-top:2px}
-td.why{color:#d2d2d7;font-style:italic;min-width:16em}
-.tag{display:inline-block;font-size:11px;font-weight:600;color:var(--porcelain);background:var(--steel);border-radius:980px;padding:2px 9px;margin-bottom:4px;white-space:nowrap}
-.locked{display:inline-flex;flex-direction:column;gap:5px;min-width:9em}
-.locked i{display:block;height:8px;border-radius:8px;background:linear-gradient(90deg,#4a4a4e,#3a3a3e);filter:blur(2px)}
-.locked i:nth-child(2){width:70%}
-.locked span{font-size:11px;color:var(--ash);white-space:nowrap}
-.empty td{text-align:center;color:var(--ash);padding:40px 12px}
-.tbl-note{font-size:14px;color:var(--ash);text-align:center;margin:20px 0 0}
-@media (max-width:820px){
-  .tbl-wrap{background:transparent;padding:0;border-radius:0}
-  table,thead,tbody,tr,td{display:block}
-  thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-  tr{background:var(--carbon);border-radius:22px;padding:8px 6px;margin-bottom:12px}
-  td{border:0;padding:8px 14px;display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:10px}
-  td::before{content:attr(data-label);font-size:11px;font-weight:600;color:var(--ash);letter-spacing:.03em;text-transform:uppercase;padding-top:2px}
-  td.why{min-width:0}
-  .empty td{display:block}.empty td::before{content:none}
-}
-
-/* compare panel */
-.panel{background:var(--carbon);border-radius:28px;padding:clamp(28px,5vw,64px)}
-.panel h2{text-align:center;font-size:clamp(32px,4.6vw,52px)}
-.panel .sub{text-align:center;color:var(--ash);font-size:17px;margin:14px auto 0;max-width:36em}
-.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:44px}
-.col{background:var(--obsidian);border-radius:28px;padding:36px 28px;min-width:0}
-.col h3{font-size:24px;font-weight:600;line-height:1.15;margin:0;color:var(--porcelain)}
-.col .price{font-size:clamp(28px,3.4vw,36px);font-weight:600;line-height:1.1;margin:18px 0 0;letter-spacing:-.015em;font-variant-numeric:tabular-nums}
-.col .per{font-size:14px;color:var(--ash)}
-.col ul{list-style:none;margin:24px 0 0;padding:20px 0 0;border-top:1px solid var(--steel);display:grid;gap:12px}
-.col li{font-size:15px;line-height:1.4;color:var(--ash);padding-left:22px;position:relative}
-.col li::before{content:"\2013";position:absolute;left:0;color:var(--slate)}
-.col.us li{color:var(--porcelain)}
-.col.us li::before{content:"\2713";color:var(--link)}
-.col.us{box-shadow:inset 0 0 0 1px var(--steel)}
-@media (max-width:820px){.cols{grid-template-columns:minmax(0,1fr)}}
-
-/* price card */
-.price-card{max-width:520px;margin:0 auto;background:var(--carbon);border-radius:28px;padding:44px 32px;text-align:center}
-.price-card .new{font-size:12px;font-weight:600;color:var(--copper);margin:0 0 8px}
-.price-card h3{font-size:28px;font-weight:600;margin:0}
-.price-card .big{font-size:clamp(56px,8vw,80px);font-weight:600;line-height:1;margin:28px 0 6px;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
-.price-card .per{font-size:14px;color:var(--ash)}
-.price-card dl{margin:28px 0 0;border-top:1px solid var(--steel);padding-top:20px;display:grid;gap:14px;text-align:center}
-.price-card dt{font-size:12px;color:var(--ash)}
-.price-card dd{margin:2px 0 0;font-size:15px;color:var(--porcelain)}
-.price-card .pill{margin-top:32px}
-
-/* taste */
-.taste{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;background:var(--carbon);border-radius:28px;padding:clamp(28px,4vw,44px);margin-top:16px}
-.taste h3{font-size:clamp(24px,3vw,32px);font-weight:600;line-height:1.12;margin:0}
-.taste p{margin:8px 0 0;color:var(--ash);font-size:17px;max-width:30em}
-
-/* white card */
-.pale{background:var(--white);color:var(--ink);border-radius:28px;padding:clamp(32px,6vw,72px);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:center}
-.pale .eyebrow{color:var(--copper)}
-.pale h2{color:var(--ink);font-size:clamp(32px,4.4vw,52px);margin-top:10px}
-.pale p{margin:16px 0 0;font-size:17px;color:#424245}
-.pale .row{margin-top:28px}
-.flow{display:grid;gap:10px}
-.plan{border-radius:18px;background:#f5f5f7;padding:22px 22px 20px;color:var(--ink)}
-.plan .tagline{font-size:12px;font-weight:600;color:var(--copper);margin:0}
-.plan h3{font-size:24px;font-weight:600;margin:4px 0 0;color:var(--ink)}
-.plan .amt{font-size:28px;font-weight:600;line-height:1.1;margin:12px 0 0;letter-spacing:-.015em;font-variant-numeric:tabular-nums}
-.plan .amt small{font-size:15px;font-weight:400;color:#6e6e73;letter-spacing:-.01em}
-.plan ul{list-style:none;margin:14px 0 0;padding:14px 0 0;border-top:1px solid #d2d2d7;display:grid;gap:8px}
-.plan li{font-size:14px;line-height:1.4;color:#424245;padding-left:20px;position:relative}
-.plan li::before{content:"\2713";position:absolute;left:0;color:var(--link-light)}
-.flow .start{display:flex;justify-content:space-between;gap:12px;border-radius:14px;background:#f5f5f7;padding:16px 18px;font-size:14px;color:var(--ink)}
-.flow .start span:last-child{color:#6e6e73;text-align:right}
-@media (max-width:900px){.pale{grid-template-columns:minmax(0,1fr)}}
-
-/* access */
-.access{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
-.access .tile{padding:40px}
-.access h3{font-size:clamp(28px,3.6vw,40px);font-weight:600;line-height:1.1;margin:10px 0 0}
-.when{font-size:12px;font-weight:600;color:var(--ash);letter-spacing:.02em;text-transform:uppercase}
-.mail{font-size:clamp(22px,3vw,32px);font-weight:600;letter-spacing:-.01em;color:var(--porcelain);margin:12px 0 0;word-break:break-all}
-.tile p.mail{font-size:clamp(22px,3vw,32px);color:var(--porcelain)}
-form{display:grid;gap:14px}
-label{display:grid;gap:6px;font-size:13px;color:var(--ash)}
-input{font:inherit;font-size:16px;color:var(--porcelain);background:var(--graphite);border:0;border-radius:12px;padding:12px 14px;box-shadow:inset 0 0 0 1px var(--steel);width:100%}
-input:focus{outline:2px solid var(--blue);outline-offset:0}
-form .pill{justify-self:start;margin-top:6px}
-.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
-.small{font-size:12px;color:var(--ash);margin:0}
-@media (max-width:900px){.access{grid-template-columns:minmax(0,1fr)}.access .tile{padding:32px 26px}}
-
+@font-face{font-family:"Instrument Sans";src:url(../assets/fonts/is-latin.woff2) format("woff2");font-weight:400 700;font-stretch:75% 100%;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Instrument Sans";src:url(../assets/fonts/is-latin-ext.woff2) format("woff2");font-weight:400 700;font-stretch:75% 100%;font-display:swap;unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+:root{--bg:#070708;--s1:#0e0e10;--s2:#151518;--ln:rgba(255,255,255,.09);--ln2:rgba(255,255,255,.17);--tx:#f4f4f5;--mu:#a1a1aa;--mu2:#71717a;
+--blue:#2f6bff;--blue2:#5b8cff;--paper:#ffffff;--ink:#0a0a0b;--pmu:#5c5c66;--pln:#e4e4e7;--r:14px}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--tx);font:17px/1.6 "Instrument Sans",system-ui,sans-serif;overflow-x:clip;font-synthesis:none}
+h1,h2,h3{font-weight:560;line-height:1.06;margin:0 0 .45em;letter-spacing:-.025em;font-stretch:92%}
+h1{font-size:clamp(42px,6.4vw,84px);letter-spacing:-.04em;line-height:.98;font-weight:580}
+h2{font-size:clamp(32px,4.2vw,56px);letter-spacing:-.035em}h3{font-size:21px;letter-spacing:-.012em;line-height:1.2}
+p{margin:0 0 1em}a{color:inherit}
+.w{max-width:1240px;margin:0 auto;padding:0 32px}
+.sec{padding:120px 0;border-top:1px solid var(--ln)}
+.mu{color:var(--mu)}
+.head{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:48px;align-items:end;margin-bottom:64px}
+.head h2{margin:0}.head p{font-size:18.5px;margin:0;max-width:32em;color:var(--mu)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 24px;border-radius:10px;font:inherit;font-weight:600;font-size:16px;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:background .2s,border-color .2s}
+.b1{background:var(--blue);color:#fff}.b1:hover{background:var(--blue2)}
+.b2{border-color:var(--ln2);color:var(--tx)}.b2:hover{border-color:var(--tx)}
+.btn svg{transition:transform .2s}.btn:hover svg{transform:translateX(3px)}
+:focus-visible{outline:2px solid var(--blue2);outline-offset:3px;border-radius:6px}
+.tl{text-decoration:none;font-weight:600;color:var(--tx);border-bottom:1px solid var(--blue);padding-bottom:2px;display:inline-flex;gap:8px;align-items:center}
+.tl:hover{color:var(--blue2)}
+/* nav */
+.nav{position:sticky;top:0;z-index:20;background:rgba(7,7,8,.84);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--ln)}
+.nav .w{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:70px}
+.logo{display:inline-flex;align-items:center;gap:11px;text-decoration:none;color:var(--tx);font-weight:620;font-size:21px;letter-spacing:-.03em;font-stretch:92%}
+.logo svg{flex:none}
+.nav nav{display:flex;align-items:center;gap:26px;font-size:15px}
+.nav nav a:not(.btn){text-decoration:none;color:#c4c4cc}.nav nav a:not(.btn):hover,.nav nav a[aria-current]{color:#fff}
+.nav .btn{min-height:42px;padding:0 18px;font-size:14.5px}
+.nav nav > a.hl{color:#fff;border:1px solid var(--blue);border-radius:10px;padding:9px 14px;font-weight:600}.nav nav > a.hl:hover{background:rgba(47,107,255,.16)}
+/* mobilni meni: pravi panel preko cijele širine (panel je absolute u odnosu na sticky .nav) */
+.mm{display:none}
+.mm summary{list-style:none;cursor:pointer;min-height:44px;padding:0 14px;border:1px solid var(--ln2);border-radius:10px;display:flex;align-items:center;gap:8px;font-size:15px;font-weight:600;user-select:none}
+.mm summary::-webkit-details-marker{display:none}
+.mm summary .x{display:none}.mm[open] summary .o{display:none}.mm[open] summary .x{display:inline}.mm[open] summary{border-color:var(--tx)}
+.mp{position:absolute;left:0;right:0;top:100%;background:#0b0b0d;border-bottom:1px solid var(--ln2);max-height:calc(100vh - 70px);max-height:calc(100dvh - 70px);overflow-y:auto;padding:12px 0 28px;box-shadow:0 30px 60px -20px rgba(0,0,0,.9)}
+.mp .w{display:grid;gap:4px}
+.mp a{display:flex;align-items:center;min-height:50px;padding:0 4px;text-decoration:none;font-size:19px;font-weight:560;color:var(--tx);border-bottom:1px solid var(--ln)}
+.mp a:hover{color:var(--blue2)}
+.mp .mpk{display:block;border:1px solid var(--blue);border-radius:14px;padding:14px 16px 8px;margin:6px 0 10px;background:rgba(47,107,255,.08)}
+.mp .mpk > a{border:0;font-size:20px;min-height:40px;color:#fff;padding:0}
+.mp .mpk small{display:block;color:var(--mu);font-size:14px;margin:0 0 6px}
+.mp .mpl{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+.mp .mpl a{font-size:15.5px;font-weight:500;min-height:44px;border-bottom:1px solid var(--ln);color:#d4d4d8;gap:8px}
+.mp .mpl .ic{width:17px;height:17px;color:var(--blue2);flex:none}
+.mp a.btn{justify-content:center;margin-top:14px;border:0;color:#fff;font-size:16px}
+@media(max-width:420px){.mp .mpl{grid-template-columns:1fr}}
 /* footer */
-footer{background:#1d1d1f;color:var(--ash);font-size:12px;line-height:1.33;letter-spacing:-.01em}
-footer .inner{padding-block:20px 28px}
-footer .base{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
-footer a{color:#d2d2d7}
-footer nav{display:flex;flex-wrap:wrap}
-footer nav a{padding:0 10px;border-left:1px solid #424245}
-footer nav a:first-child{border-left:0;padding-left:0}
+footer{border-top:1px solid var(--ln);padding:64px 0 72px;color:var(--mu);font-size:15px}
+footer .w{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:32px}
+footer a{color:var(--mu);text-decoration:none}footer a:hover{color:var(--tx)}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:9px;align-content:start}
+footer .logo{font-size:19px;margin-bottom:14px}
+/* avatar */
+.av{flex:none;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;position:relative;overflow:hidden;background:#1b1b1f;color:#fff;font-weight:600;font-size:16px;letter-spacing:.02em;box-shadow:inset 0 0 0 1px var(--ln2)}
+.av img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+/* paper: uzorak dokumenta */
+.paper{background:var(--paper);color:var(--ink);border-radius:14px;padding:26px 26px 20px;box-shadow:0 40px 90px -30px rgba(0,0,0,.8),0 0 0 1px rgba(255,255,255,.08)}
+.pp-top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--pmu);margin-bottom:16px}
+.pp-tag{display:inline-flex;gap:8px;align-items:center;font-weight:600;color:var(--ink)}.pp-for i{font-style:normal;color:#8b8b95}
+.pp-h{font-size:21px;font-weight:600;letter-spacing:-.02em;line-height:1.22;margin:0 0 14px;font-stretch:94%}
+.pp-ans{background:var(--ink);color:#f4f4f5;border-radius:8px;padding:13px 15px;font-size:15px;line-height:1.45;margin:0 0 6px;border-left:3px solid var(--blue)}
+.pp-t{width:100%;border-collapse:collapse;font-size:13.5px;line-height:1.4}
+.pp-t th{text-align:left;font-weight:600;font-size:12px;color:var(--pmu);padding:12px 10px 6px 0;border-bottom:1px solid var(--ink)}
+.pp-t td{padding:10px 12px 10px 0;border-bottom:1px solid var(--pln);vertical-align:top}
+.pp-t td:first-child{font-weight:600}
+.pp-t .bid{display:inline-block;background:var(--blue);color:#fff;border-radius:999px;padding:2px 9px;font-weight:600;font-size:12px;white-space:nowrap}
+.pp-t .skip{display:inline-block;background:#efeff1;color:var(--pmu);border-radius:999px;padding:2px 9px;font-weight:600;font-size:12px;white-space:nowrap}
+.pp-src{font-size:12.5px;color:var(--pmu);margin:12px 0 0}
+@media(max-width:900px){.head{grid-template-columns:1fr;gap:16px;margin-bottom:44px}footer .w{grid-template-columns:1fr 1fr}}
+@media(max-width:1060px){.nav nav > a:not(.btn){display:none}.mm{display:block}}
+@media(max-width:760px){.w{padding:0 20px}.sec{padding:84px 0}.nav .btn{padding:0 14px;font-size:14px}.logo{font-size:19px}.paper{padding:20px 16px 16px}}
+@media(max-width:520px){footer .w{grid-template-columns:1fr}.nav nav > .b1{display:none}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 
-/* partners */
-.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
-.ctrl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;list-style:none;margin:0;padding:0}
-.ctrl li{background:var(--carbon);border-radius:28px;padding:28px}
-.ctrl b{display:block;font-size:21px;font-weight:600;color:var(--porcelain);line-height:1.2}
-.ctrl span{display:block;font-size:14px;color:var(--ash);margin-top:8px;line-height:1.43}
-.fine{font-size:14px;color:var(--ash);text-align:center;margin:20px auto 0;max-width:44em}
-.fine b{color:var(--porcelain);font-weight:600}
-@media (max-width:900px){.ctrl{grid-template-columns:minmax(0,1fr)}.duo{grid-template-columns:minmax(0,1fr)}}
-</style>
-</head>
-<body>
+.hero{padding:96px 0 112px;position:relative;overflow:hidden}
+.hero .w{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:64px;align-items:center;position:relative}
+.hero h1{max-width:11em}
+.lede{font-size:20px;line-height:1.55;color:#c8c8cf;max-width:30em;margin:28px 0 38px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.by{display:flex;gap:14px;align-items:center;margin-top:48px;padding-top:26px;border-top:1px solid var(--ln);color:var(--mu);font-size:15.5px;max-width:31em}
+.hero .paper{transform:rotate(1deg)}
+.hwrap{position:relative}.hwrap::before{content:"";position:absolute;inset:16px -12px -16px 16px;border-radius:14px;background:var(--s2);border:1px solid var(--ln);transform:rotate(-2deg)}
+.hwrap::after{content:"";position:absolute;left:-40px;right:-40px;top:50%;height:1px;background:linear-gradient(90deg,transparent,var(--blue) 30%,var(--blue) 70%,transparent);opacity:.5;z-index:-1}
+@media(max-width:980px){.hero .w{grid-template-columns:1fr;gap:56px}.hero .paper{transform:none;max-width:600px}}
+@media(max-width:560px){.hero{padding:56px 0 76px}.lede{font-size:18px}.hwrap::before{display:none}.pp-t th:nth-child(2),.pp-t td:nth-child(2){display:none}}
 
-<div class="pnav-wrap gut">
-  <div class="pnav">
-    <a class="name" href="/">Xenluma</a>
-    <div class="links">
-      <a class="l" href="/">Home</a>
-      <a class="l" href="#how">How it works</a>
-      <a class="l" href="/#pricing">Pricing</a>
-      <a class="pill pill-blue sm" href="https://calendly.com/danilo-xenluma/xenluma-15-min-call">Book a 15-minute call</a>
-    </div>
-  </div>
-</div>
+.stats{padding:76px 0;border-top:1px solid var(--ln)}
+.stats .w{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:64px;align-items:center}
+.dots{width:100%;height:auto;display:block}
+.sg{display:grid;grid-template-columns:1fr 1fr}
+.st{padding:22px 24px 22px 0;border-top:1px solid var(--ln)}.st:nth-child(even){padding-left:24px;border-left:1px solid var(--ln)}
+.st b{display:block;font-size:clamp(36px,4vw,54px);font-weight:560;letter-spacing:-.04em;line-height:1;margin-bottom:10px;font-variant-numeric:tabular-nums;font-stretch:90%}
+.st span{color:var(--mu);font-size:15.5px;line-height:1.45;display:block;max-width:19em}
+.src{grid-column:1/-1;font-size:13.5px;color:var(--mu2);margin:16px 0 0;padding-top:14px;border-top:1px solid var(--ln)}
+.legend{display:flex;gap:18px;flex-wrap:wrap;font-size:13.5px;color:var(--mu);margin-top:14px}.legend i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px}
+@media(max-width:900px){.stats .w{grid-template-columns:1fr;gap:36px}}
+@media(max-width:520px){.sg{grid-template-columns:1fr}.st:nth-child(even){padding-left:0;border-left:0}}
 
-<main id="top">
-  <section class="hero gut" aria-labelledby="hero-title">
-    <div class="inner">
-      <p class="eyebrow">Partners</p>
-      <h1 id="hero-title">Refer an agency, earn 10%.</h1>
-      <p class="statement">For recruiters and consultants who know agencies that need more deals. <strong>Earn 10% of what we collect for as long as the client stays and pays.</strong></p>
-      <div class="buy">
-        <span class="capsule"><b>10%</b>&nbsp;of what we collect</span>
-        <a class="pill pill-blue" href="mailto:danilo@xenluma.com?subject=Referral%20partner">Email us</a>
-      </div>
-    </div>
-  </section>
+/* who */
+.wg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--ln2)}
+.wc{padding:34px 34px 8px 0;display:flex;flex-direction:column}.wc+.wc{padding-left:34px;border-left:1px solid var(--ln)}
+.wc h3{font-size:15px;font-weight:600;color:var(--mu);letter-spacing:0;font-stretch:100%;margin-bottom:22px}
+.wc blockquote{margin:0 0 26px;font-size:clamp(21px,1.9vw,25px);line-height:1.32;letter-spacing:-.018em;font-weight:500;color:#fff;font-stretch:96%}
+.wc blockquote::before{content:"";display:block;width:28px;height:3px;background:var(--blue);margin-bottom:20px}
+.wc .do{color:#c8c8cf;font-size:16px}
+.wc .seat{font-size:14px;color:var(--mu2);margin:0 0 18px}
+.pl{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-bottom:26px}
+.pl a{font-size:14px;font-weight:550;text-decoration:none;border:1px solid var(--ln2);border-radius:999px;padding:7px 13px;display:inline-flex;gap:7px;align-items:center}
+.pl a:hover{border-color:var(--blue2);color:#fff}.pl .ic{width:16px;height:16px;color:var(--mu)}
+.wnote{margin:34px 0 0;font-size:14.5px;color:var(--mu2);max-width:62em}
+.mkt{margin-top:28px;padding-top:22px;border-top:1px solid var(--ln)}.mkt p{color:#c8c8cf;font-size:15.5px;margin:0 0 12px}
+.mkt ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}.mkt li{font-size:14px;border:1px solid var(--ln2);border-radius:999px;padding:5px 12px;color:#e4e4e7}
+.mkt li:first-child{border-color:var(--blue);background:rgba(47,107,255,.14);color:#fff}
+.hx{margin:18px 0 0}
+@media(max-width:960px){.wg{grid-template-columns:1fr}.wc,.wc+.wc{padding:30px 0 6px;border-left:0}.wc+.wc{border-top:1px solid var(--ln)}}
 
-  <section class="carbon sec gut" id="how" aria-labelledby="how-title">
-    <div class="inner">
-      <div class="sec-head">
-        <h2 id="how-title">How it works.</h2>
-        <p class="kicker">You make the introduction. <strong>We do the rest.</strong></p>
-      </div>
-      <ol class="tiles">
-        <li class="tile"><span class="num">1</span><p class="stat">You introduce us</p><p>Email us the agency and the person to talk to.</p></li>
-        <li class="tile"><span class="num">2</span><p class="stat">We talk to them</p><p>We take the call and show them what a BD department from Xenluma would do for them.</p></li>
-        <li class="tile"><span class="num">3</span><p class="stat">You earn 10%</p><p>10% of what we collect for as long as the client stays and pays.</p></li>
-      </ol>
-    </div>
-  </section>
+/* how: tok */
+.flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;position:relative}
+.flow li{position:relative;background:var(--s1);border:1px solid var(--ln);border-radius:var(--r);padding:24px 22px 22px}
+.flow li:not(:last-child)::after{content:"";position:absolute;right:-17px;top:42px;width:18px;height:2px;background:var(--blue);z-index:1}
+.flow .nm{display:flex;align-items:center;gap:12px;margin-bottom:6px}
+.flow .n{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--blue);color:#fff;font-weight:600;font-size:14.5px;flex:none}
+.flow h3{margin:0;font-size:23px}
+.flow .role{font-size:14px;color:var(--blue2);margin:0 0 14px;font-weight:550}
+.flow p.d{font-size:15.5px;color:#c8c8cf;margin:0 0 16px}
+.flow ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.flow ul li{all:unset;font-size:13px;color:var(--mu);border:1px solid var(--ln);border-radius:6px;padding:3px 8px}
+@media(max-width:1000px){.flow{grid-template-columns:1fr 1fr}.flow li:nth-child(2)::after{display:none}}
+@media(max-width:620px){.flow{grid-template-columns:1fr}.flow li:not(:last-child)::after{right:auto;left:38px;top:auto;bottom:-17px;width:2px;height:18px;display:block}}
+.sys{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:16px}
+.box{background:var(--s1);border:1px solid var(--ln);border-radius:var(--r);padding:30px}
+.box h3{font-size:22px;margin-bottom:12px}
+.box p{color:var(--mu);font-size:15.5px}
+.run{display:grid;grid-template-columns:1fr;gap:10px;align-items:start;border-top:1px solid var(--ln);padding-top:22px;margin-top:22px}
+.run b{font-size:58px;font-weight:560;letter-spacing:-.04em;line-height:1;color:#fff;white-space:nowrap}
+.run span{font-size:15px;color:#c8c8cf}.run small{display:block;color:var(--mu2);font-size:13px;margin-top:4px}
+.srcs{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}.srcs li{font-size:13px;color:#d4d4d8;border:1px solid var(--ln);border-radius:6px;padding:3px 8px}
+.tm{display:grid;gap:0;margin-top:6px}
+.tm div{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:14px;padding:12px 0;border-top:1px solid var(--ln);font-size:14.5px}
+.tm dt{font-weight:600;display:flex;gap:8px;align-items:center}.tm dt .ic{width:17px;height:17px;color:var(--blue2)}
+.tm dd{margin:0;display:flex;flex-wrap:wrap;gap:6px}.tm dd span{font-size:13px;color:#d4d4d8;border:1px solid var(--ln);border-radius:6px;padding:3px 8px}
+@media(max-width:900px){.sys{grid-template-columns:1fr}.tm div{grid-template-columns:1fr;gap:4px}}
+.wk{margin-top:72px}
+.wk h3{font-size:26px;margin-bottom:22px}
+.days{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:2px solid var(--tx)}
+.days div{padding:20px 26px 6px 0;position:relative}.days div+div{padding-left:26px;border-left:1px solid var(--ln)}
+.days div::before{content:"";position:absolute;top:-7px;left:0;width:12px;height:12px;border-radius:50%;background:var(--blue)}
+.days div+div::before{left:26px}
+.days b{display:block;font-size:14px;color:var(--mu);font-weight:600}
+.days h4{font-size:19px;font-weight:600;margin:6px 0 8px;letter-spacing:-.01em}
+.days p{color:var(--mu);font-size:15px;margin:0}
+@media(max-width:860px){.days{grid-template-columns:1fr;border-top:0;border-left:2px solid var(--tx)}.days div,.days div+div{padding:0 0 26px 24px;border-left:0}.days div::before,.days div+div::before{top:6px;left:-7px}}
 
-  <section class="sec gut" id="refer" aria-labelledby="refer-title" style="padding-top:0">
-    <div class="inner">
-      <div class="taste">
-        <div>
-          <p class="when">For recruiters and consultants</p>
-          <h3 id="refer-title" style="margin-top:8px">Refer an agency, earn 10%.</h3>
-          <p>Refer an agency, earn 10% of what we collect for as long as the client stays and pays.</p>
-        </div>
-        <a class="pill pill-ghost" href="mailto:danilo@xenluma.com?subject=Referral%20partner">Email us</a>
-      </div>
-    </div>
-  </section>
-
-  <section class="carbon sec gut" id="contact" aria-labelledby="contact-title">
-    <div class="inner">
-      <div class="sec-head">
-        <h2 id="contact-title">Talk to us.</h2>
-        <p class="kicker">A 15-minute call about the agencies you know. <strong>We reply personally.</strong></p>
-      </div>
-      <div class="access">
-        <div class="tile">
-          <span class="when">Book a call</span>
-          <h3>Become a referral partner.</h3>
-          <div class="row" style="margin-top:auto;padding-top:28px">
-            <a class="pill pill-blue" href="https://calendly.com/danilo-xenluma/xenluma-15-min-call">Book a 15-minute call</a>
-          </div>
-        </div>
-        <div class="tile">
-          <div>
-            <span class="when">Contact</span>
-            <p class="mail">danilo@xenluma.com</p>
-          </div>
-          <div class="row" style="margin-top:auto;padding-top:28px">
-            <a class="pill pill-ghost" href="mailto:danilo@xenluma.com?subject=Referral%20partner">Write an email</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+.flow{grid-template-columns:repeat(3,minmax(0,1fr))}@media(max-width:860px){.flow{grid-template-columns:1fr}}</style>
+</head><body>
+<header class="nav"><div class="w">
+  <a class="logo" href="../index.html" aria-label="Xenluma home"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#2f6bff"/>
+<g stroke="#ffffff" stroke-width="3.2" stroke-linecap="round"><path d="M8.5 8.5l4.6 4.6M23.5 8.5l-4.6 4.6M8.5 23.5l4.6-4.6M23.5 23.5l-4.6-4.6"/></g><circle cx="16" cy="16" r="2.1" fill="#ffffff"/></svg><span>Xenluma</span></a>
+  <nav aria-label="Main">
+    <a href="../packages/index.html" class=hl>Packages</a><a href="../index.html#who">Who we help</a><a href="../index.html#how">How it works</a><a href="../index.html#work">Work</a><a href="../insights/index.html">Insights</a><a href="../index.html#about">About</a>
+    <a class="btn b1" href="../index.html#start">Get your free result</a>
+    <details class="mm"><summary aria-label="Menu"><span class="o">&#9776; Menu</span><span class="x">&#10005; Close</span></summary>
+      <div class="mp"><div class="w">
+        <div class="mpk"><a href="../packages/index.html">See all 9 packages and prices</a><small>Or open one to see how it runs, step by step</small><div class="mpl"><a href="../packages/target/index.html"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1" fill="currentColor"/></svg>Target Accounts</a><a href="../packages/meetings/index.html"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 9.5h17M8 3v4M16 3v4M9 14.5l2 2 4-4"/></svg>Meetings Booked</a><a href="../packages/closing/index.html"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="7.5" width="17" height="12" rx="2.5"/><path d="M9 7.5V5.8c0-.7.6-1.3 1.3-1.3h3.4c.7 0 1.3.6 1.3 1.3v1.7M3.5 12.5h17"/></svg>Closing Desk</a><a href="../packages/radar/index.html"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 12l6-4.5"/><path d="M12 7a5 5 0 1 0 5 5"/><circle cx="12" cy="12" r="1" fill="currentColor"/></svg>Bid Radar</a><a href="../packages/bidready/index.html"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3.5h7l4 4V19a1.5 1.5 0 0 1-1.5 1.5h-9.5A1.5 1.5 0 0 1 5.5 19V5A1.5 1.5 0 0 1 7 3.5z"/><path d="M14 3.5V8h4M9 14l2 2 4-4"/></svg>Bid-Ready</a><a href="../packages/postaward/index.html"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4.5" width="14" height="16" rx="2"/><path d="M9 4.5V3.5h6v1M8.5 10h7M8.5 13.5h7M8.5 17h4"/></svg>Post-Award Desk</a><a href="../packages/partner/index.html"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8.5" cy="12" r="4.5"/><circle cx="15.5" cy="12" r="4.5"/></svg>Partner Engine</a><a href="../packages/clean/index.html"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="6" rx="7" ry="2.5"/><path d="M5 6v12c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5V6M5 12c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5"/></svg>Clean Pipeline</a><a href="../packages/rival/index.html"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 12s3.5-6.5 9.5-6.5 9.5 6.5 9.5 6.5-3.5 6.5-9.5 6.5S2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></svg>Rival Radar</a></div></div>
+        <a href="../index.html#who">Who we help</a><a href="../index.html#how">How it works</a><a href="../index.html#work">Work</a><a href="../insights/index.html">Insights</a><a href="../index.html#about">About</a>
+        <a class="btn b1" href="../index.html#start">Get your free result</a>
+      </div></div>
+    </details>
+  </nav>
+</div></header>
+<main>
+<section class="hero"><div class="w" style="display:block;max-width:1040px">
+  <h1 style="font-size:clamp(40px,5.4vw,72px)">Refer an agency and earn 10%</h1>
+  <p class="lede">For recruiters and consultants who know agencies that need more deals. You earn 10% of what we collect for as long as the client stays and pays.</p>
+  <div class="cta"><a class="btn b1" href="mailto:danilo@xenluma.com?subject=Referral%20partner">Email us <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+</div></section>
+<section class="sec"><div class="w"><ol class="flow"><li><div class="nm"><span class="n">1</span><h3>You introduce us</h3></div><p class="d">Email us the agency and the person to talk to.</p></li><li><div class="nm"><span class="n">2</span><h3>We talk to them</h3></div><p class="d">We take the call and show them what Xenluma would do for them.</p></li><li><div class="nm"><span class="n">3</span><h3>You earn 10%</h3></div><p class="d">10% of what we collect for as long as the client stays and pays.</p></li></ol></div></section>
 </main>
-
-<footer class="gut">
-  <div class="inner">
-    <div class="base">
-      <span>Copyright &copy; 2026 Xenluma. All rights reserved.</span>
-      <nav aria-label="Footer"><a href="/">Home</a><a href="/#pricing">Pricing</a><a href="/partners/">Partners</a><a href="#contact">Contact</a><a href="mailto:danilo@xenluma.com">danilo@xenluma.com</a></nav>
-      <span>Podgorica, Montenegro</span>
-    </div>
-  </div>
-</footer>
-</body>
-</html>
+<footer><div class="w">
+  <div><a class="logo" href="../index.html" aria-label="Xenluma home"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#2f6bff"/>
+<g stroke="#ffffff" stroke-width="3.2" stroke-linecap="round"><path d="M8.5 8.5l4.6 4.6M23.5 8.5l-4.6 4.6M8.5 23.5l4.6-4.6M23.5 23.5l-4.6-4.6"/></g><circle cx="16" cy="16" r="2.1" fill="#ffffff"/></svg><span>Xenluma</span></a><p>XENLUMA DOO, Podgorica, Montenegro<br>Prices in US dollars. Bank transfer.</p></div>
+  <ul><li><a href="../index.html#who">Who we help</a></li><li><a href="../index.html#how">How it works</a></li><li><a href="../index.html#work">Sample work</a></li><li><a href="../index.html#about">About</a></li></ul>
+  <ul><li><a href="../packages/index.html">Packages and prices</a></li><li><a href="../packages/index.html#guarantees">Guarantees</a></li><li><a href="../insights/index.html">Insights</a></li><li><a href="../partners/index.html">Referral partners</a></li></ul>
+  <ul><li><a href="mailto:danilo@xenluma.com">danilo@xenluma.com</a></li><li><a href="../index.html#start">Get your free result</a></li></ul>
+</div></footer>
+<script>
+document.querySelectorAll("[role=tablist]").forEach(tl=>{
+  const tabs=[...tl.querySelectorAll("[role=tab]")];
+  const show=t=>{tabs.forEach(x=>{const on=x===t;x.setAttribute("aria-selected",on);x.tabIndex=on?0:-1;document.getElementById(x.getAttribute("aria-controls")).hidden=!on})};
+  tl.addEventListener("click",e=>{const t=e.target.closest("[role=tab]");if(t)show(t)});
+  tl.addEventListener("keydown",e=>{const i=tabs.indexOf(document.activeElement);if(i<0)return;
+    if(e.key==="ArrowRight"||e.key==="ArrowLeft"){e.preventDefault();const n=tabs[(i+(e.key==="ArrowRight"?1:tabs.length-1))%tabs.length];n.focus();show(n)}});
+});
+document.querySelectorAll(".mm a").forEach(a=>a.addEventListener("click",()=>a.closest("details").open=false));
+document.addEventListener("keydown",e=>{if(e.key==="Escape")document.querySelectorAll(".mm[open]").forEach(d=>{d.open=false;d.querySelector("summary").focus()})});
+document.addEventListener("click",e=>{document.querySelectorAll(".mm[open]").forEach(d=>{if(!d.contains(e.target))d.open=false})});
+</script>
+</body></html>
