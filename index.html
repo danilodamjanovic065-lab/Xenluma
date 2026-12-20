@@ -1,777 +1,995 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}.metrics .tile p.stat{font-size:24px;line-height:1.15;font-weight:600;color:var(--porcelain);margin:4px 0 0}
-.metrics .tile{justify-content:flex-start;min-height:0}
-.pale .flow div span:first-child{text-align:left}
-.pale sup{font-size:11px}
-</style>
-<title>Xenluma: a whole BD department for less than one hire</title>
-<meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="More money, less work. Xenluma is a BD department you hire instead of building one: BD Department $6,000 a month, BD Team $3,000 a month + $250 per held meeting, BD Analysis $1,500 once.">
-<meta property="og:title" content="Xenluma: a whole BD department for less than one hire">
-<meta property="og:description" content="Our system does the BDR work every day, and we run your calls and proposals. BD Department $6,000 a month, BD Team $3,000 a month + $250 per held qualified meeting, BD Analysis $1,500 once, credited in full.">
-<meta property="og:url" content="https://xenluma.com">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Xenluma, See the work before you pay for it</title>
+<meta name="description" content="You just opened a role for outbound, proposals, partnerships, RevOps or product marketing. Xenluma delivers a free, sourced piece of that work in 3–5 business days. You pay only after you've seen it.">
+<meta name="theme-color" content="#0b0d0c">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/inter@5/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/instrument-serif@5/400-italic.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/jetbrains-mono@5/400.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b0d0c'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%23c8f56a'/%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%23c8f56a' stroke-opacity='.45' stroke-width='2'/%3E%3C/svg%3E">
 <style>
-/* Layout: midnight gallery. Black stages, charcoal bands, 28px plinths, one white reset card */
 :root{
-  color-scheme: dark;
-  --obsidian:#000000;
-  --graphite:#0e0e0e;
-  --carbon:#1d1d1f;
-  --steel:#333336;
-  --slate:#6e6e73;
-  --ash:#86868b;
-  --porcelain:#f5f5f7;
-  --white:#ffffff;
-  --ink:#1d1d1f;
-  --blue:#0071e3;
-  --blue-hover:#0077ed;
-  --link:#2997ff;
-  --link-light:#0066cc;
-  --yellow:#ffd500;
-  --copper:#b64400;
-  --nav-text:rgba(255,255,255,.8);
-  --capsule:rgba(66,66,69,.72);
-  --font:"Inter","SF Pro Display","SF Pro Text",-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;
-  --max:1024px;
-  --wide:1260px;
+  --bg:#0b0d0c; --bg2:#101311; --surface:#151916; --surface2:#1b201c; --line:#262c27; --line2:#323a33;
+  --text:#eef1ec; --muted:#a6afa8; --dim:#7f8981;
+  --accent:#c8f56a; --accent-ink:#0b0d0c; --amber:#ffbf5c; --cyan:#7fd8e8; --rose:#ff9b8a; --violet:#b9a6ff;
+  --radius:18px; --radius-s:12px;
+  --sans:"Inter Variable",Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --serif:"Instrument Serif",Georgia,"Times New Roman",serif;
+  --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --max:1180px;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--obsidian);color:var(--porcelain);font-family:var(--font);font-size:17px;line-height:1.47;letter-spacing:-.022em;-webkit-font-smoothing:antialiased;font-feature-settings:"numr" 0}
-a{color:var(--link);text-decoration:none}
-a:hover{text-decoration:underline}
-:focus-visible{outline:2px solid var(--blue);outline-offset:2px;border-radius:8px}
-.gut{padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px))}
-@media (min-width:740px){.gut{padding-left:max(22px, env(safe-area-inset-left, 0px));padding-right:max(22px, env(safe-area-inset-right, 0px))}}
-.inner{max-width:var(--max);margin:0 auto}
-.inner-wide{max-width:var(--wide);margin:0 auto}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:12px;top:-60px;z-index:100;background:var(--accent);color:var(--accent-ink);padding:10px 16px;border-radius:10px;font-weight:600;text-decoration:none}
+.skip:focus{top:12px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+em.s{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:0;color:var(--accent)}
+.eyebrow{font-family:var(--mono);font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);display:inline-flex;align-items:center;gap:10px;margin:0 0 18px}
+.eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(200,245,106,.15)}
+h1,h2,h3{line-height:1.08;letter-spacing:-.025em;margin:0;font-weight:650}
+h2{font-size:clamp(32px,4.6vw,54px)}
+h3{font-size:21px;letter-spacing:-.01em;line-height:1.25}
+p{margin:0}
+.lead{font-size:clamp(17px,1.6vw,20px);color:var(--muted);max-width:640px}
+section{position:relative}
+[id]{scroll-margin-top:84px}
+.sec{padding:120px 0}
+.sec-head{display:grid;gap:18px;margin-bottom:56px;max-width:780px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 22px;border-radius:999px;font-weight:600;font-size:16px;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform .2s ease,background .2s ease,border-color .2s ease,box-shadow .2s ease}
+.btn-primary{background:var(--accent);color:var(--accent-ink);box-shadow:0 10px 30px -10px rgba(200,245,106,.55)}
+.btn-primary:hover{transform:translateY(-1px);box-shadow:0 14px 36px -10px rgba(200,245,106,.7)}
+.btn-ghost{border-color:var(--line2);background:rgba(255,255,255,.02)}
+.btn-ghost:hover{border-color:var(--dim);background:rgba(255,255,255,.05)}
+.btn .arr{transition:transform .2s ease}
+.btn:hover .arr{transform:translateX(3px)}
+.tag{display:inline-flex;align-items:center;gap:6px;font-family:var(--mono);font-size:12px;padding:4px 10px;border-radius:999px;border:1px solid var(--line2);color:var(--muted);white-space:nowrap}
 
-/* global bar */
-.gbar{background:var(--obsidian);height:44px}
-.gbar .inner{height:44px;display:flex;align-items:center;justify-content:space-between;gap:16px;font-size:12px;letter-spacing:-.01em}
-.gbar a{color:var(--nav-text)}
-.gbar a:hover{color:var(--white);text-decoration:none}
-.gbar nav{display:flex;gap:36px}
-.gbar .mark{display:flex;align-items:center}
-@media (max-width:740px){.gbar nav{display:none}}
+/* NAV */
+header.nav{position:sticky;top:0;z-index:50;background:rgba(11,13,12,.72);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid transparent;transition:border-color .3s}
+header.nav.scrolled{border-bottom-color:var(--line)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;height:68px;gap:20px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;font-size:19px;letter-spacing:-.02em}
+.logo-mark{width:26px;height:26px;position:relative}
+.logo-mark i{position:absolute;inset:0;border-radius:50%;border:2px solid rgba(200,245,106,.45)}
+.logo-mark b{position:absolute;inset:8px;border-radius:50%;background:var(--accent)}
+.nav-links{display:flex;gap:4px;list-style:none;margin:0;padding:0}
+.nav-links a{display:block;padding:8px 13px;border-radius:999px;text-decoration:none;color:var(--muted);font-size:15px;transition:color .2s,background .2s}
+.nav-links a:hover{color:var(--text);background:rgba(255,255,255,.05)}
+.nav .btn{min-height:42px;padding:9px 18px;font-size:15px}
+.menu-btn{display:none;background:none;border:1px solid var(--line2);border-radius:12px;width:44px;height:44px;cursor:pointer;align-items:center;justify-content:center}
+.menu-btn span{display:block;width:18px;height:2px;background:var(--text);position:relative}
+.menu-btn span::before,.menu-btn span::after{content:"";position:absolute;left:0;width:18px;height:2px;background:var(--text)}
+.menu-btn span::before{top:-6px}.menu-btn span::after{top:6px}
 
-/* announcement */
-.announce{background:var(--carbon)}
-.announce .inner{padding-block:22px;text-align:center;font-size:14px;line-height:1.43;color:var(--porcelain)}
+/* HERO */
+.hero{padding:72px 0 96px;overflow:hidden}
+.hero-bg{position:absolute;inset:0;pointer-events:none;z-index:0}
+.hero-bg .grid{position:absolute;inset:-1px;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:64px 64px;opacity:.35;mask-image:radial-gradient(ellipse 70% 60% at 60% 35%,#000 20%,transparent 75%);-webkit-mask-image:radial-gradient(ellipse 70% 60% at 60% 35%,#000 20%,transparent 75%)}
+.hero-bg .glow{position:absolute;width:780px;height:780px;right:-200px;top:-260px;background:radial-gradient(circle,rgba(200,245,106,.16),transparent 62%);filter:blur(10px)}
+.hero-in{position:relative;z-index:1;display:grid;grid-template-columns:1.08fr .92fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(40px,5.2vw,68px);font-weight:680;letter-spacing:-.04em;line-height:1}
+.hero h1 em.s{font-size:1.06em}
+.hero .lead{margin-top:26px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+.hero-facts{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:40px;padding:0;list-style:none;color:var(--muted);font-size:15px}
+.hero-facts li{display:flex;align-items:center;gap:9px}
+.hero-facts svg{flex:none;color:var(--accent)}
 
-/* product nav */
-.pnav-wrap{position:sticky;top:calc(env(safe-area-inset-top, 0px) + 10px);z-index:20;margin-top:14px}
-.pnav{max-width:var(--max);margin:0 auto;height:52px;padding:0 10px 0 20px;display:flex;align-items:center;justify-content:space-between;gap:16px;
-  background:rgba(14,14,14,.82);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);
-  border-radius:20px;box-shadow:0 0 0 1px rgb(40,40,40)}
-.pnav .name{font-size:19px;font-weight:600;letter-spacing:.012em;color:var(--porcelain)}
-.pnav .name:hover{text-decoration:none}
-.pnav .links{display:flex;align-items:center;gap:24px;font-size:12px}
-.pnav .links a{color:var(--nav-text)}
-.pnav .links a:hover{color:var(--white);text-decoration:none}
-@media (max-width:740px){.pnav .links a.l{display:none}}
+/* FEED */
+.feed{background:linear-gradient(180deg,var(--surface),var(--bg2));border:1px solid var(--line);border-radius:22px;padding:18px;box-shadow:0 40px 80px -40px rgba(0,0,0,.8),inset 0 1px 0 rgba(255,255,255,.04);position:relative}
+.feed-top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:4px 6px 14px;border-bottom:1px solid var(--line)}
+.feed-title{display:flex;align-items:center;gap:10px;font-family:var(--mono);font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.radar{width:22px;height:22px;border-radius:50%;border:1.5px solid rgba(200,245,106,.5);position:relative;overflow:hidden}
+.radar::after{content:"";position:absolute;inset:0;background:conic-gradient(from 0deg,rgba(200,245,106,.7),transparent 30%);animation:spin 2.6s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.feed-pause{background:none;border:1px solid var(--line2);border-radius:999px;color:var(--muted);font-family:var(--mono);font-size:12px;padding:6px 12px;cursor:pointer;min-height:32px}
+.feed-pause:hover{color:var(--text);border-color:var(--dim)}
+.feed-note{font-size:12.5px;color:var(--dim);padding:10px 6px 4px;font-family:var(--mono)}
+.feed-list{list-style:none;margin:0;padding:8px 0 0;display:flex;flex-direction:column;gap:8px;height:452px;overflow:hidden;position:relative;-webkit-mask-image:linear-gradient(#000 82%,transparent);mask-image:linear-gradient(#000 82%,transparent)}
+.feed-list>li{flex:none}
+.feed-item{display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;padding:12px 12px;border-radius:14px;background:rgba(255,255,255,.025);border:1px solid var(--line);transition:border-color .2s,background .2s;animation:feedIn .55s cubic-bezier(.2,.8,.2,1)}
+.feed-item:hover{border-color:var(--line2);background:rgba(255,255,255,.045)}
+.feed-item a{text-decoration:none}
+.feed-dot{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;font-family:var(--mono);font-size:13px;font-weight:600}
+.feed-main{min-width:0}
+.feed-main strong{display:block;font-size:14.5px;font-weight:600;line-height:1.35}
+.feed-main span{display:block;font-size:12.5px;color:var(--dim);font-family:var(--mono);margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.feed-go{font-size:12px;font-family:var(--mono);color:var(--muted);white-space:nowrap;border:1px solid var(--line2);border-radius:999px;padding:4px 12px;min-height:36px;display:inline-flex;align-items:center;text-decoration:none;transition:color .2s,border-color .2s}
+.feed-go:hover{color:var(--accent);border-color:var(--accent)}
+@keyframes feedIn{from{opacity:0;transform:translateY(-10px) scale(.98)}to{opacity:1;transform:none}}
 
-/* pills */
-.pill{display:inline-flex;align-items:center;justify-content:center;border-radius:980px;font-family:var(--font);font-weight:400;cursor:pointer;border:0;white-space:nowrap;transition:background .2s ease}
-.pill:hover{text-decoration:none}
-.pill-blue{background:var(--blue);color:var(--white);font-size:17px;padding:11px 22px}
-.pill-blue:hover{background:var(--blue-hover)}
-.pill-blue.sm{font-size:12px;line-height:16px;padding:7px 14px}
-.pill-ghost{background:transparent;color:var(--porcelain);box-shadow:inset 0 0 0 1px var(--slate);font-size:17px;padding:11px 22px}
-.pill-ghost:hover{background:rgba(255,255,255,.06)}
-.capsule{display:inline-flex;align-items:center;gap:4px;background:var(--capsule);color:var(--porcelain);border-radius:36px;padding:11px 22px;font-size:17px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
-.capsule b{font-weight:600}
+/* MARQUEE of principles */
+.strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg2);overflow:hidden}
+.strip-track{display:flex;gap:48px;padding:18px 0;width:max-content;animation:marquee 40s linear infinite}
+.strip:hover .strip-track{animation-play-state:paused}
+.strip-track span{font-family:var(--mono);font-size:13px;color:var(--muted);white-space:nowrap;display:flex;align-items:center;gap:48px}
+.strip-track span::after{content:"◆";color:var(--accent);font-size:9px}
+@keyframes marquee{to{transform:translateX(-50%)}}
 
-/* hero */
-.hero{position:relative;text-align:center;overflow:hidden}
-.hero .stage{position:relative;margin:0 auto;width:min(100%, 860px);height:min(52vh, 520px);min-height:300px}
-.stage canvas{position:absolute;inset:0;width:100%!important;height:100%!important;cursor:grab}
-.stage-fallback{position:absolute;inset:0;display:grid;place-items:center}
-.glow{position:absolute;left:50%;top:44%;width:70%;aspect-ratio:1/1;transform:translate(-50%,-50%);border-radius:50%;
-  background:radial-gradient(closest-side, rgba(70,40,30,.55), rgba(40,22,20,.25) 55%, rgba(0,0,0,0) 100%);pointer-events:none}
-.wordmark{
-  margin:-28px 0 0;font-weight:600;letter-spacing:-.045em;line-height:.92;
-  font-size:clamp(76px, 17vw, 210px);
-  background:linear-gradient(180deg,#ffffff 0%,#d9d9de 38%,#86868b 100%);
-  -webkit-background-clip:text;background-clip:text;color:transparent;
-  padding-bottom:.06em;
+/* HOW */
+.how-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;counter-reset:step}
+.how-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:30px 28px 32px;position:relative;overflow:hidden}
+.how-card .num{font-family:var(--mono);font-size:13px;color:var(--accent);margin-bottom:46px;padding-right:64px;display:flex;align-items:center;gap:10px}
+.how-card .num::after{content:"";height:1px;flex:1;background:linear-gradient(90deg,var(--line2),transparent)}
+.how-card h3{margin-bottom:12px}
+.how-card p{color:var(--muted);font-size:16px}
+.how-card .ico{position:absolute;right:22px;top:22px;width:44px;height:44px;border-radius:12px;background:rgba(200,245,106,.08);display:grid;place-items:center;color:var(--accent)}
+.versus{margin-top:18px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.vs-card{border:1px solid var(--line);border-radius:var(--radius);padding:28px;background:var(--bg2)}
+.vs-card h3{font-size:18px;margin-bottom:14px;display:flex;align-items:center;gap:10px}
+.vs-card ul{margin:0;padding:0;list-style:none;display:grid;gap:10px;color:var(--muted);font-size:15.5px}
+.vs-card li{display:flex;gap:10px;align-items:flex-start}
+.vs-card li::before{content:"";flex:none;width:6px;height:6px;border-radius:50%;margin-top:10px;background:var(--dim)}
+.vs-card.us{border-color:rgba(200,245,106,.35);background:linear-gradient(180deg,rgba(200,245,106,.06),transparent 70%)}
+.vs-card.us li::before{background:var(--accent)}
+
+/* PACKAGES */
+.pk-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:28px}
+.pk-tab{display:flex;align-items:center;gap:10px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:10px 18px 10px 12px;cursor:pointer;font-weight:600;font-size:15px;color:var(--muted);transition:all .2s;min-height:46px}
+.pk-tab:hover{color:var(--text);border-color:var(--line2)}
+.pk-tab[aria-selected="true"]{color:var(--accent-ink);background:var(--text);border-color:var(--text)}
+.pk-tab .chip{width:26px;height:26px;border-radius:8px;display:grid;place-items:center;font-family:var(--mono);font-size:11.5px;font-weight:700;color:var(--accent-ink)}
+.pk-panel{background:var(--surface);border:1px solid var(--line);border-radius:26px;padding:40px;display:none}
+.pk-panel.on{display:block;animation:fadeUp .45s cubic-bezier(.2,.8,.2,1)}
+@keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.pk-top{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;margin-bottom:36px}
+.pk-top h3{font-size:clamp(26px,3vw,36px);letter-spacing:-.025em;line-height:1.1;margin:12px 0 16px}
+.pk-trigger{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:12.5px;color:var(--amber);border:1px solid rgba(255,191,92,.35);background:rgba(255,191,92,.06);padding:6px 12px;border-radius:999px}
+.pk-dream{color:var(--muted);font-size:17px}
+.pk-meta{display:grid;gap:14px;align-content:start;background:var(--bg2);border:1px solid var(--line);border-radius:var(--radius-s);padding:20px 22px;font-size:15px}
+.pk-meta dt{font-family:var(--mono);font-size:11.5px;text-transform:uppercase;letter-spacing:.08em;color:var(--dim);margin-bottom:3px}
+.pk-meta dd{margin:0;color:var(--text)}
+.ladder{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:end}
+.rung{border:1px solid var(--line2);border-radius:var(--radius);padding:24px 22px;background:var(--bg2);display:flex;flex-direction:column;gap:12px;position:relative;transition:transform .3s ease,border-color .3s}
+.rung:hover{transform:translateY(-4px);border-color:var(--dim)}
+.rung:nth-child(1){min-height:330px}
+.rung:nth-child(2){min-height:370px}
+.rung:nth-child(3){min-height:410px}
+.rung.free{border-color:rgba(200,245,106,.5);background:linear-gradient(180deg,rgba(200,245,106,.09),var(--bg2) 60%)}
+.rung-step{font-family:var(--mono);font-size:12px;color:var(--dim);text-transform:uppercase;letter-spacing:.08em;display:flex;justify-content:space-between;gap:8px}
+.rung.free .rung-step{color:var(--accent)}
+.rung h4{margin:0;font-size:18px;line-height:1.3;letter-spacing:-.01em}
+.rung .price{font-size:30px;font-weight:700;letter-spacing:-.03em;line-height:1}
+.rung .price small{font-size:15px;font-weight:500;color:var(--muted);letter-spacing:0}
+.rung p{color:var(--muted);font-size:15px}
+.rung .when{margin-top:auto;display:grid;gap:6px;font-size:14px;color:var(--muted);border-top:1px dashed var(--line2);padding-top:12px}
+.rung .when b{color:var(--text);font-weight:600}
+.rung-arrow{position:absolute;right:-13px;top:50%;width:24px;height:24px;border-radius:50%;background:var(--surface);border:1px solid var(--line2);display:grid;place-items:center;z-index:2;color:var(--muted)}
+.rung:last-child .rung-arrow{display:none}
+.pk-bottom{display:grid;grid-template-columns:1.1fr .9fr;gap:16px;margin-top:16px}
+.guar{border-radius:var(--radius);padding:24px;background:radial-gradient(120% 140% at 0% 0%,rgba(200,245,106,.12),transparent 55%),var(--bg2);border:1px solid rgba(200,245,106,.3);display:grid;gap:10px}
+.guar .gname{display:flex;align-items:center;gap:10px;font-weight:700;font-size:19px}
+.guar p{color:var(--muted);font-size:15.5px}
+.limits{border-radius:var(--radius);padding:24px;background:var(--bg2);border:1px solid var(--line);display:grid;gap:14px;font-size:15px}
+.limits h4{margin:0 0 4px;font-family:var(--mono);font-size:11.5px;text-transform:uppercase;letter-spacing:.08em;color:var(--dim);font-weight:500}
+.limits p,.limits li{color:var(--muted)}
+.limits ul{margin:0;padding-left:18px}
+.pk-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px;align-items:center}
+.pk-cta small{color:var(--dim);font-size:14px}
+.terms{margin-top:22px;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.term{border:1px solid var(--line);border-radius:var(--radius-s);padding:18px;background:var(--bg2);font-size:14.5px;color:var(--muted)}
+.term b{display:block;color:var(--text);font-size:15px;margin-bottom:6px}
+
+/* TOOLS */
+.tools{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.tools-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.tool{background:var(--surface);border:1px solid var(--line);border-radius:26px;padding:34px;display:flex;flex-direction:column;gap:22px}
+.tool-head{display:flex;align-items:center;gap:14px}
+.tool-head .ico{width:46px;height:46px;border-radius:13px;display:grid;place-items:center;background:rgba(200,245,106,.1);color:var(--accent);flex:none}
+.tool-head h3{font-size:22px}
+.tool-head p{color:var(--muted);font-size:14.5px;margin-top:2px}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg button{background:var(--bg2);border:1px solid var(--line2);border-radius:999px;padding:8px 14px;font-size:14px;cursor:pointer;color:var(--muted);min-height:40px;transition:all .15s}
+.seg button:hover{color:var(--text);border-color:var(--dim)}
+.seg button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent);font-weight:600}
+.field{display:grid;gap:8px}
+.field label,.field .lbl{font-size:14px;font-weight:600}
+.field .hint{font-size:13px;color:var(--dim)}
+.money-in{display:flex;align-items:center;background:var(--bg2);border:1px solid var(--line2);border-radius:12px;padding:0 14px;min-height:50px}
+.money-in span{color:var(--dim);font-family:var(--mono)}
+.money-in input{background:none;border:0;outline:none;width:100%;padding:12px 8px;font-size:18px;font-weight:600;font-family:var(--mono)}
+.money-in:focus-within{border-color:var(--accent);box-shadow:0 0 0 3px rgba(200,245,106,.2)}
+input[type=range]{width:100%;accent-color:var(--accent);height:28px;cursor:pointer}
+.calc-out{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.stat{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.stat .k{font-size:12.5px;color:var(--dim);font-family:var(--mono);text-transform:uppercase;letter-spacing:.06em}
+.stat .v{font-size:26px;font-weight:700;letter-spacing:-.02em;font-family:var(--mono);margin-top:6px;line-height:1.1}
+.stat.win{grid-column:1/-1;border-color:rgba(200,245,106,.4);background:linear-gradient(90deg,rgba(200,245,106,.1),transparent)}
+.stat.win .v{color:var(--accent);font-size:34px}
+.bars{display:grid;gap:10px}
+.bar{display:grid;grid-template-columns:110px 1fr;gap:12px;align-items:center;font-size:13.5px;color:var(--muted)}
+.bar-track{height:12px;border-radius:999px;background:var(--bg2);border:1px solid var(--line);overflow:hidden}
+.bar-fill{height:100%;border-radius:999px;transition:width .6s cubic-bezier(.2,.8,.2,1)}
+.fine{font-size:13px;color:var(--dim);line-height:1.5}
+.quiz-q{display:grid;gap:12px}
+.quiz-q legend{font-weight:600;font-size:16px;margin-bottom:10px;padding:0}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+.opts{display:grid;gap:8px}
+.opt{display:flex;align-items:center;gap:12px;padding:12px 14px;border:1px solid var(--line2);border-radius:12px;background:var(--bg2);cursor:pointer;font-size:15px;transition:border-color .15s,background .15s}
+.opt:hover{border-color:var(--dim)}
+.opt input{accent-color:var(--accent);width:18px;height:18px;flex:none;margin:0}
+.opt:has(input:checked){border-color:var(--accent);background:rgba(200,245,106,.07)}
+.quiz-progress{display:flex;gap:6px}
+.quiz-progress i{height:4px;flex:1;border-radius:4px;background:var(--line2);transition:background .3s}
+.quiz-progress i.on{background:var(--accent)}
+.quiz-nav{display:flex;gap:10px;justify-content:space-between;align-items:center}
+.quiz-result{border:1px solid rgba(200,245,106,.4);border-radius:18px;padding:22px;background:linear-gradient(180deg,rgba(200,245,106,.08),transparent);display:grid;gap:10px}
+.quiz-result h4{margin:0;font-size:22px;letter-spacing:-.02em}
+.quiz-result p{color:var(--muted);font-size:15.5px}
+[hidden]{display:none!important}
+
+/* PRINCIPLES */
+.prin-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.prin{border:1px solid var(--line);border-radius:var(--radius);padding:26px;background:var(--surface)}
+.prin .ico{color:var(--accent);margin-bottom:18px}
+.prin h3{font-size:18px;margin-bottom:8px}
+.prin p{color:var(--muted);font-size:15.5px}
+.cap{margin-top:18px;border:1px dashed var(--line2);border-radius:var(--radius);padding:22px 26px;display:flex;align-items:center;gap:18px;flex-wrap:wrap;justify-content:space-between}
+.cap p{color:var(--muted)}
+.cap strong{color:var(--text)}
+.slots{display:flex;gap:6px}
+.slots i{width:30px;height:30px;border-radius:8px;border:1px solid rgba(200,245,106,.5);background:rgba(200,245,106,.08)}
+
+/* FORM */
+.req{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:start}
+.req-side ul{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:14px}
+.req-side li{display:flex;gap:12px;color:var(--muted)}
+.req-side li svg{flex:none;color:var(--accent);margin-top:4px}
+form.card{background:var(--surface);border:1px solid var(--line);border-radius:26px;padding:34px;display:grid;gap:18px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.inp{width:100%;background:var(--bg2);border:1px solid var(--line2);border-radius:12px;padding:13px 14px;min-height:50px;font-size:16px;transition:border-color .15s,box-shadow .15s}
+.inp:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(200,245,106,.2)}
+.inp[aria-invalid="true"]{border-color:var(--rose)}
+select.inp{appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--muted) 50%),linear-gradient(135deg,var(--muted) 50%,transparent 50%);background-position:calc(100% - 20px) 22px,calc(100% - 15px) 22px;background-size:5px 5px;background-repeat:no-repeat;padding-right:40px}
+textarea.inp{min-height:96px;resize:vertical}
+.err{color:var(--rose);font-size:13.5px;min-height:0}
+.ok-box{border:1px solid rgba(200,245,106,.45);background:rgba(200,245,106,.08);border-radius:14px;padding:18px;display:grid;gap:6px}
+.ok-box strong{font-size:17px}
+.ok-box p{color:var(--muted);font-size:15px}
+.ok-box a{color:var(--accent)}
+
+/* FAQ */
+.faq{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px}
+.faq-list{display:grid;gap:10px}
+details{border:1px solid var(--line);border-radius:16px;background:var(--surface);transition:border-color .2s}
+details[open]{border-color:var(--line2)}
+summary{list-style:none;cursor:pointer;padding:20px 22px;font-weight:600;font-size:16.5px;display:flex;justify-content:space-between;gap:16px;align-items:center;border-radius:16px}
+summary::-webkit-details-marker{display:none}
+summary .pm{flex:none;width:26px;height:26px;border-radius:50%;border:1px solid var(--line2);position:relative;transition:transform .25s}
+summary .pm::before,summary .pm::after{content:"";position:absolute;left:50%;top:50%;width:10px;height:1.5px;background:var(--text);transform:translate(-50%,-50%)}
+summary .pm::after{transform:translate(-50%,-50%) rotate(90deg);transition:transform .25s}
+details[open] summary .pm::after{transform:translate(-50%,-50%) rotate(0)}
+.faq-a{padding:0 22px 22px;color:var(--muted);font-size:15.5px;display:grid;gap:10px}
+
+/* CTA band + footer */
+.band{padding:110px 0;text-align:center;overflow:hidden}
+.band .rings{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:900px;height:900px;pointer-events:none}
+.band .rings i{position:absolute;inset:0;border-radius:50%;border:1px solid rgba(200,245,106,.13);animation:ring 6s ease-out infinite}
+.band .rings i:nth-child(2){animation-delay:2s}
+.band .rings i:nth-child(3){animation-delay:4s}
+@keyframes ring{from{transform:scale(.25);opacity:1}to{transform:scale(1);opacity:0}}
+.band h2{position:relative;font-size:clamp(36px,5.4vw,66px);max-width:860px;margin:0 auto}
+.band p{position:relative;margin:22px auto 0;color:var(--muted);max-width:560px;font-size:18px}
+.band .hero-cta{justify-content:center;position:relative}
+footer{border-top:1px solid var(--line);padding:44px 0 56px;color:var(--dim);font-size:14px}
+.foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
+.foot a{color:var(--muted)}
+.foot nav{display:flex;gap:20px;flex-wrap:wrap}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .8s cubic-bezier(.2,.8,.2,1),transform .8s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+.rv.d1{transition-delay:.08s}.rv.d2{transition-delay:.16s}.rv.d3{transition-delay:.24s}
+
+/* RESPONSIVE */
+@media (max-width:1020px){
+  .hero-in{grid-template-columns:1fr;gap:48px}
+  .pk-top{grid-template-columns:1fr;gap:24px}
+  .tools-grid{grid-template-columns:1fr}
+  .req,.faq{grid-template-columns:1fr;gap:36px}
+  .terms{grid-template-columns:1fr 1fr}
+  .prin-grid{grid-template-columns:1fr 1fr}
 }
-.hero .eyebrow-name{font-size:32px;font-weight:600;line-height:1.13;letter-spacing:.004em;margin:0}
-.hero .statement{font-size:clamp(28px, 4.4vw, 48px);font-weight:600;line-height:1.08;letter-spacing:-.005em;color:var(--porcelain);margin:18px auto 0;max-width:15em;text-wrap:balance}
-.hero .statement span{color:var(--ash)}
-.hero .buy{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:14px;margin:34px 0 0}
-.hero .foot{font-size:12px;color:var(--ash);margin:18px 0 0}
-.hero .inner{padding-block:24px 110px}
-@media (max-width:740px){.wordmark{margin-top:-14px}.hero .inner{padding-block:12px 72px}}
-@media (prefers-reduced-motion:no-preference){
-  .fade{animation:fade 1.1s cubic-bezier(.2,.7,.2,1) both}
-  .fade.d1{animation-delay:.15s}.fade.d2{animation-delay:.3s}.fade.d3{animation-delay:.45s}
-  @keyframes fade{from{opacity:.001;transform:translateY(24px)}to{opacity:1;transform:none}}
+@media (max-width:860px){
+  .nav-links{display:none}
+  .menu-btn{display:inline-flex}
+  .nav-links.open{display:flex;flex-direction:column;position:absolute;top:68px;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 16px 18px}
+  .nav-links.open a{padding:13px 12px;font-size:17px}
+  .how-grid,.versus{grid-template-columns:1fr}
+  .ladder{grid-template-columns:1fr}
+  .rung:nth-child(n){min-height:0}
+  .rung-arrow{right:auto;left:50%;top:auto;bottom:-13px;transform:translateX(-50%) rotate(90deg)}
+  .pk-bottom{grid-template-columns:1fr}
 }
-
-/* section headers */
-section{scroll-margin-top:80px}
-.sec{padding-block:120px}
-@media (max-width:740px){.sec{padding-block:80px}}
-.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:48px}
-h2{font-size:clamp(40px, 6.2vw, 80px);font-weight:600;line-height:1.05;letter-spacing:-.015em;margin:0;color:var(--porcelain);text-wrap:balance}
-.sec-head a{font-size:17px}
-.kicker{font-size:21px;line-height:1.38;color:var(--ash);font-weight:600;max-width:34em;margin:20px 0 0;letter-spacing:.011em}
-.kicker strong{color:var(--porcelain);font-weight:600}
-
-/* highlights gallery */
-.gallery{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:4px;
-  padding-left:max(16px, calc((100vw - var(--max))/2));padding-right:max(16px, calc((100vw - var(--max))/2));scroll-padding-left:max(16px, calc((100vw - var(--max))/2))}
-.gallery::-webkit-scrollbar{display:none}
-.frame{flex:0 0 min(86vw, 980px);scroll-snap-align:start;position:relative;border-radius:28px;overflow:hidden;background:radial-gradient(120% 90% at 50% 105%, #2b1814 0%, #120d0c 45%, #0e0e0e 75%);aspect-ratio:16/10;min-height:420px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.06)}
-.frame .cap{position:absolute;left:clamp(24px,4vw,48px);top:clamp(24px,4vw,44px);right:clamp(24px,4vw,48px);font-size:clamp(21px, 2.4vw, 28px);font-weight:600;line-height:1.14;letter-spacing:.007em;color:var(--porcelain);max-width:22em;margin:0;text-wrap:balance}
-.frame .cap span{color:var(--ash)}
-.frame .art{position:absolute;inset:0}
-.pager{display:flex;justify-content:center;align-items:center;gap:14px;margin-top:28px}
-.dots{display:flex;gap:12px;align-items:center;background:rgba(51,51,54,.72);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-radius:980px;padding:0 20px;height:56px}
-.dot{width:8px;height:8px;border-radius:999px;background:var(--slate);border:0;padding:0;cursor:pointer;transition:width .4s ease,background .4s ease}
-.dot[aria-current="true"]{width:48px;background:var(--porcelain)}
-.play{width:56px;height:56px;border-radius:50%;border:0;background:rgba(51,51,54,.72);color:var(--porcelain);display:grid;place-items:center;cursor:pointer;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
-
-/* art: find */
-.art-find{display:grid;place-items:end center;padding-bottom:7%}
-.grid-dots{display:grid;grid-template-columns:repeat(22, 1fr);gap:clamp(6px,1vw,12px);width:78%}
-.grid-dots i{aspect-ratio:1/1;border-radius:3px;background:#232325;display:block}
-.grid-dots i.on{background:var(--porcelain);box-shadow:0 0 18px rgba(255,255,255,.45)}
-.grid-dots i.mid{background:#3a3a3e}
-/* art: reach */
-.art-reach{display:flex;align-items:flex-end;justify-content:center;gap:4%;padding:0 6% 8%}
-.msg{flex:1;max-width:340px;background:#232325;border-radius:22px;padding:22px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.06)}
-.msg .ch{font-size:12px;font-weight:600;color:var(--ash);letter-spacing:.02em;text-transform:uppercase;display:flex;align-items:center;gap:8px}
-.msg .ch i{width:8px;height:8px;border-radius:50%;background:var(--link);display:block}
-.msg .ln{height:9px;border-radius:9px;background:#333336;margin-top:12px}
-.msg .ln.s{width:62%}.msg .ln.m{width:84%}
-.msg.b{transform:translateY(-18%)}
-/* art: follow-up */
-.art-follow{display:flex;align-items:flex-end;padding:0 8% 12%}
-.track{position:relative;width:100%;height:2px;background:linear-gradient(90deg,#333336,#6e6e73,#333336)}
-.track b{position:absolute;top:50%;width:18px;height:18px;margin:-9px 0 0 -9px;border-radius:50%;background:var(--obsidian);box-shadow:inset 0 0 0 2px var(--porcelain)}
-.track b.f{background:var(--porcelain)}
-.track em{position:absolute;top:26px;transform:translateX(-50%);font-style:normal;font-size:13px;color:var(--ash);white-space:nowrap}
-/* art: close */
-.art-close{display:flex;align-items:flex-end;justify-content:center;padding-bottom:0}
-.doc{width:min(58%,460px);background:linear-gradient(#f5f5f7,#e8e8ed);border-radius:18px 18px 0 0;padding:28px 30px 34px;color:var(--ink);transform:translateY(8%)}
-.doc .t{font-size:13px;font-weight:600;color:var(--ink);letter-spacing:.02em;text-transform:uppercase}
-.doc .ln{height:8px;border-radius:8px;background:#d2d2d7;margin-top:12px}
-.doc .ln.s{width:70%}
-.doc .sig{display:flex;justify-content:space-between;align-items:flex-end;margin-top:34px;gap:16px}
-.doc .sig div{flex:1;border-top:1px solid #86868b;padding-top:8px;font-size:11px;color:#6e6e73}
-.doc svg{display:block;margin-bottom:-4px}
-@media (max-width:740px){.frame{min-height:380px;aspect-ratio:auto}.art-reach .msg.c{display:none}.doc{width:80%}}
-
-/* carbon band */
-.carbon{background:linear-gradient(#1d1d1f, #000000 288px)}
-.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;list-style:none;margin:0;padding:0}
-.tile{background:var(--carbon);border-radius:28px;padding:32px 28px;display:flex;flex-direction:column;gap:10px;min-width:0}
-.tile .when{font-size:12px;font-weight:600;color:var(--ash);letter-spacing:.02em;text-transform:uppercase}
-.tile .stat{font-size:28px;font-weight:600;line-height:1.1;letter-spacing:.007em;color:var(--porcelain);margin:6px 0 0}
-.tile p{margin:0;font-size:14px;line-height:1.43;color:var(--ash);letter-spacing:-.016em}
-.tile .num{font-size:64px;font-weight:600;line-height:1;letter-spacing:-.02em;color:var(--steel);margin-bottom:auto;padding-bottom:28px}
-@media (max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:520px){.steps{grid-template-columns:minmax(0,1fr)}}
-
-/* commitments */
-.metrics{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
-.metrics .tile{grid-column:span 2;min-height:240px;justify-content:space-between}
-.metrics .tile.w3{grid-column:span 3}
-.metrics .tile p.big{font-size:clamp(40px,5vw,56px);font-weight:600;line-height:1.02;letter-spacing:-.015em;color:var(--porcelain);margin:0}
-.metrics .tile p.big.y{color:var(--yellow)}
-.metrics .tile p{font-size:17px;line-height:1.35;color:var(--ash);letter-spacing:-.022em}
-.metrics .tile p strong{color:var(--porcelain);font-weight:600}
-.note{margin:28px 0 0;font-size:14px;color:var(--ash);text-align:center}
-.note strong{color:var(--porcelain);font-weight:600}
-@media (max-width:900px){.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.metrics .tile,.metrics .tile.w3{grid-column:span 1;min-height:200px}}
-@media (max-width:520px){.metrics{grid-template-columns:minmax(0,1fr)}}
-
-/* compare panel */
-.panel{background:var(--carbon);border-radius:28px;padding:clamp(28px,5vw,64px)}
-.panel h2{text-align:center;font-size:clamp(36px,5vw,56px)}
-.panel .sub{text-align:center;color:var(--ash);font-size:17px;margin:14px auto 0;max-width:36em}
-.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:48px}
-.col{background:var(--obsidian);border-radius:28px;padding:36px 28px;text-align:center;display:flex;flex-direction:column;align-items:center;min-width:0}
-.col-rec{box-shadow:inset 0 0 0 2px var(--copper)}
-.col .rec-badge{display:inline-block;font-size:12px;font-weight:600;color:var(--white);background:var(--copper);border-radius:36px;padding:3px 12px;margin:0 0 10px}
-.col .new{font-size:12px;font-weight:600;color:var(--copper);height:16px;margin:0 0 8px}
-.col h3{font-size:28px;font-weight:600;line-height:1.1;margin:0;color:var(--porcelain);letter-spacing:.007em}
-.col .when{font-size:14px;color:var(--ash);margin:6px 0 0}
-.col .price{font-size:clamp(44px,5vw,56px);font-weight:600;line-height:1;margin:32px 0 6px;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
-.col .per{font-size:14px;color:var(--ash)}
-.col .pct{margin-top:28px;padding-top:28px;border-top:1px solid var(--steel);width:100%}
-.col .pct b{display:block;font-size:40px;font-weight:600;line-height:1;color:var(--porcelain);letter-spacing:-.01em}
-.col .pct span{display:block;font-size:14px;color:var(--ash);margin-top:8px}
-.col dl{margin:28px 0 0;width:100%;border-top:1px solid var(--steel);padding-top:20px;display:grid;gap:14px}
-.col dl div{display:grid;gap:2px}
-.col dt{font-size:12px;color:var(--ash)}
-.col dd{margin:0;font-size:14px;color:var(--porcelain)}
-.col .pill{margin-top:32px}
-.col .more{margin-top:14px;font-size:14px}
-@media (max-width:900px){.cols{grid-template-columns:minmax(0,1fr)}}
-
-/* white reset card */
-.pale{background:var(--white);color:var(--ink);border-radius:28px;padding:clamp(32px,6vw,72px);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:center;margin-top:16px}
-.pale h3{font-size:clamp(32px,4.2vw,48px);line-height:1.08;font-weight:600;letter-spacing:-.01em;margin:0;color:var(--ink);text-wrap:balance}
-.pale p{margin:0;font-size:17px;color:#424245}
-.pale a{color:var(--link-light)}
-.flow{display:grid;gap:10px}
-.flow div{display:flex;justify-content:space-between;gap:12px;border-radius:14px;background:#f5f5f7;padding:16px 18px;font-size:14px;color:var(--ink)}
-.flow div span:last-child{color:#6e6e73;text-align:right}
-@media (max-width:900px){.pale{grid-template-columns:minmax(0,1fr)}}
-
-/* contact */
-.talkgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
-.talkgrid .tile{min-height:340px;justify-content:space-between;padding:40px}
-.talkgrid h3{font-size:clamp(32px,4vw,48px);font-weight:600;line-height:1.08;margin:0;letter-spacing:-.01em}
-.talkgrid .facts{display:grid;gap:12px;margin-top:28px}
-.talkgrid .facts div{display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--steel);padding-top:12px;font-size:14px}
-.talkgrid .facts span:first-child{color:var(--ash)}
-.tile p.mail{font-size:clamp(26px,3.6vw,40px);font-weight:600;letter-spacing:-.01em;color:var(--porcelain);margin:12px 0 28px;word-break:break-all;user-select:all}
-.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
-.copied{font-size:12px;color:var(--ash)}
-@media (max-width:900px){.talkgrid{grid-template-columns:minmax(0,1fr)}.talkgrid .tile{min-height:0;padding:32px 28px;gap:24px}}
-
-.faq{display:grid;gap:12px}
-.qa{background:var(--carbon);border-radius:20px;padding:0 24px}
-.qa summary{cursor:pointer;list-style:none;padding:20px 0;font-size:19px;font-weight:600;color:var(--porcelain);display:flex;justify-content:space-between;gap:16px}
-.qa summary::-webkit-details-marker{display:none}
-.qa summary::after{content:"+";color:var(--ash);font-weight:400}
-.qa[open] summary::after{content:"\2212"}
-.qa p{margin:0 0 22px;color:var(--ash);font-size:17px;line-height:1.5;max-width:46em}
-/* footer */
-footer{background:#1d1d1f;color:var(--ash);font-size:12px;line-height:1.33;letter-spacing:-.01em}
-footer .inner{padding-block:20px 28px}
-footer ol{margin:0 0 16px;padding-left:16px;display:grid;gap:8px}
-footer .rule{border-top:1px solid #424245;margin:16px 0}
-footer .base{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
-footer a{color:#d2d2d7}
-footer nav{display:flex;flex-wrap:wrap;gap:0}
-footer nav a{padding:0 10px;border-left:1px solid #424245}
-footer nav a:first-child{border-left:0;padding-left:0}
-
-.roi{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
-.roi-card{background:var(--carbon);border-radius:28px;padding:clamp(24px,4vw,44px)}
-.roi-card h3{margin:0 0 6px;font-size:21px;font-weight:600;color:var(--porcelain)}
-.roi-card .note{text-align:left;margin:0 0 22px;color:var(--ash);font-size:14px;line-height:1.45}
-.plans{display:grid;grid-template-columns:repeat(2,1fr);gap:6px;background:var(--graphite);border-radius:14px;padding:4px;margin-bottom:22px}
-.plans button{font:inherit;font-size:14px;border:0;border-radius:11px;padding:10px 4px;background:transparent;color:var(--ash);cursor:pointer}
-.plans button[aria-pressed=true]{background:var(--steel);color:var(--white)}
-.fld{margin-bottom:20px}
-.fld label{display:flex;justify-content:space-between;gap:12px;font-size:15px;color:var(--porcelain);margin-bottom:8px}
-.fld label output{font-variant-numeric:tabular-nums;font-weight:600}
-.fld small{display:block;color:var(--ash);font-size:12.5px;margin-top:6px;line-height:1.4}
-.fld input[type=range]{width:100%;accent-color:var(--blue)}
-.res{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:18px}
-.res div{background:var(--graphite);border-radius:16px;padding:14px 16px}
-.res span{display:block;font-size:12.5px;color:var(--ash);margin-bottom:4px}
-.res b{font-size:22px;color:var(--porcelain);font-variant-numeric:tabular-nums;font-weight:600}
-.res .big{grid-column:1/-1}
-.res .big b{font-size:clamp(32px,5vw,44px);color:var(--white)}
-.be{background:var(--white);color:var(--ink);border-radius:16px;padding:16px 18px;font-size:15px;line-height:1.45}
-.be b{font-weight:600}
-.roi-cta{white-space:normal;text-align:center;max-width:100%}
-.roi-foot{color:var(--ash);font-size:12.5px;line-height:1.45;margin:16px 0 0}
-@media (max-width:900px){.roi{grid-template-columns:minmax(0,1fr)}}
-
-.more-q>summary{list-style:none;cursor:pointer;color:var(--link);font-size:17px;padding:14px 0 0;text-align:center}
-.more-q>summary::-webkit-details-marker{display:none}
-.more-q[open]>summary{display:none}
+@media (max-width:640px){
+  body{font-size:16px}
+  .wrap{padding:0 18px}
+  .sec{padding:84px 0}
+  .hero{padding:40px 0 72px}
+  .nav .btn.hide-s{display:none}
+  .pk-panel{padding:24px 18px;border-radius:20px}
+  .tool,form.card{padding:24px 18px;border-radius:20px}
+  .two,.calc-out,.terms,.prin-grid{grid-template-columns:1fr}
+  .feed-list{height:372px}
+  .feed-item{grid-template-columns:auto 1fr}
+  .feed-go{grid-column:2;justify-self:start}
+  .bar{grid-template-columns:86px 1fr}
+  .pk-tab{padding:8px 14px 8px 10px;font-size:14px}
+  .hero-cta .btn{flex:1 1 100%}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
+  .rv{opacity:1;transform:none}
+  .strip-track{animation:none;flex-wrap:wrap;width:auto;justify-content:center;gap:14px 36px;padding:18px 24px}
+  .band .rings,.radar::after{display:none}
+}
+@media print{header.nav,.hero-bg,.band .rings{display:none}}
 </style>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
-<div class="pnav-wrap gut">
-  <div class="pnav">
-    <a class="name" href="#top">Xenluma</a>
-    <div class="links">
-      <a class="l" href="#how">What you get</a>
-      <a class="l" href="#pricing">Pricing</a>
-      <a class="l" href="#faq">FAQ</a>
-      <a class="l" href="/partners/">Partners</a>
-      <a class="pill pill-blue sm" href="https://calendly.com/danilo-xenluma/xenluma-15-min-call">Book a 15-minute call</a>
+<header class="nav" id="top">
+  <div class="wrap nav-in">
+    <a class="logo" href="#top" aria-label="Xenluma, back to top"><span class="logo-mark" aria-hidden="true"><i></i><b></b></span>Xenluma</a>
+    <nav aria-label="Main">
+      <ul class="nav-links" id="navlinks">
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#packages">Packages</a></li>
+        <li><a href="#tools">Tools</a></li>
+        <li><a href="#principles">Principles</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </nav>
+    <div style="display:flex;gap:10px;align-items:center">
+      <a class="btn btn-primary hide-s" href="#request">Get a free result</a>
+      <button class="menu-btn" id="menubtn" aria-expanded="false" aria-controls="navlinks" aria-label="Open menu"><span></span></button>
     </div>
   </div>
+</header>
+
+<main id="main">
+<!-- HERO -->
+<section class="hero" aria-labelledby="h1">
+  <div class="hero-bg" aria-hidden="true"><div class="grid"></div><div class="glow"></div></div>
+  <div class="wrap hero-in">
+    <div>
+      <p class="eyebrow rv">Signal-based work for B2B teams</p>
+      <h1 id="h1" class="rv d1">You just opened the role. <em class="s">The work</em> can start this week.</h1>
+      <p class="lead rv d2">We spot fresh signals, a new role, a new contract, a merger, and hand you a free, sourced piece of that work in 3–5 business days. You pay only after you've seen it.</p>
+      <div class="hero-cta rv d3">
+        <a class="btn btn-primary" href="#request">Request your free result <span class="arr" aria-hidden="true">→</span></a>
+        <a class="btn btn-ghost" href="#packages">See the 5 packages</a>
+      </div>
+      <ul class="hero-facts rv d3">
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>No logins or data access before you pay</li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Every point with its link and date</li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Cancel monthly plans any week</li>
+      </ul>
+    </div>
+
+    <div class="feed rv d2" aria-labelledby="feedlabel">
+      <div class="feed-top">
+        <div class="feed-title"><span class="radar" aria-hidden="true"></span><span id="feedlabel">Signal feed · simulated</span></div>
+        <button class="feed-pause" id="feedpause" aria-pressed="false">Pause</button>
+      </div>
+      <p class="feed-note">Example signal types, illustrative only, not real companies or clients.</p>
+      <ul class="feed-list" id="feedlist" aria-live="off"></ul>
+    </div>
+  </div>
+</section>
+
+<div class="strip" aria-hidden="true">
+  <div class="strip-track" id="strip"></div>
 </div>
 
-<main id="top">
-  <section class="hero gut" aria-labelledby="hero-title">
-    <div class="stage" id="stage" role="img" aria-label="An X built from small metal cubes that breaks apart and reassembles">
-      <div class="glow"></div>
+<!-- HOW -->
+<section class="sec" id="how" aria-labelledby="how-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow rv">How it works</p>
+      <h2 id="how-h" class="rv d1">Result first. <em class="s">Call after.</em></h2>
+      <p class="lead rv d2">Most firms pitch, then ask for a call, then start. We flip it: you judge us on real work for your company, before any money or meeting.</p>
     </div>
-    <div class="inner">
-      <h1 class="wordmark fade" id="hero-title">Xenluma</h1>
-      <p class="statement fade d1">More money. Less work. <span>A whole BD department for less than one hire. Our system does the BDR work every day, and we run your calls and proposals.</span></p>
-      <div class="buy fade d2">
-        <span class="capsule"><b>From $3,000</b>&nbsp;a month</span>
-        <a class="pill pill-blue" href="https://calendly.com/danilo-xenluma/xenluma-15-min-call">Book a 15-minute call</a>
-      </div>
-      <p class="foot fade d3">Want to see our work first? Start with the BD Analysis, credited in full.<br>Prices in USD. We promise the work, not made-up numbers.</p>
+    <div class="how-grid">
+      <article class="how-card rv">
+        <div class="ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="2.5"/><path d="M16.2 7.8a6 6 0 0 1 0 8.4M7.8 16.2a6 6 0 0 1 0-8.4M19 5a10 10 0 0 1 0 14M5 19A10 10 0 0 1 5 5"/></svg></div>
+        <p class="num">01 · Signal</p>
+        <h3>We notice what just changed</h3>
+        <p>A new role posted, a federal contract won, a merger announced. A fresh signal means the work behind it is about to start, or is already late.</p>
+      </article>
+      <article class="how-card rv d1">
+        <div class="ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 12v8H4v-8M2 7h20v5H2zM12 22V7M12 7H7.5a2.5 2.5 0 1 1 0-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 1 0 0-5C13 2 12 7 12 7z"/></svg></div>
+        <p class="num">02 · Free result</p>
+        <h3>You get real work, free</h3>
+        <p>Target accounts, open solicitations, a partner map, a duplicate map or a competitor read, built for your company in 3–5 business days, every point sourced.</p>
+      </article>
+      <article class="how-card rv d2">
+        <div class="ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 20h4v-5h5v-5h5V5h4"/></svg></div>
+        <p class="num">03 · Small step, then monthly</p>
+        <h3>Climb only if it's useful</h3>
+        <p>Next is one small paid package with a clear deadline. The monthly plan comes only after that. If the free result isn't useful, you won't hear from us again.</p>
+      </article>
     </div>
-  </section>
 
-  <section class="carbon sec gut" id="how" aria-labelledby="how-title">
-    <div class="inner">
-      <div class="sec-head" style="display:block">
-        <h2 id="how-title">More money.<br>Less work.</h2>
-        <p class="kicker">We cut your costs and grow your market. <strong>You get a whole BD department instead of one hire.</strong></p>
+    <div class="versus">
+      <div class="vs-card rv">
+        <h3><span class="tag">Today</span> While the seat is open</h3>
+        <ul>
+          <li>The new hire spends the first weeks building a list or a map before doing the actual job.</li>
+          <li>Deadlines, partners and competitors don't wait for the hiring process.</li>
+          <li>Research piles up on the people who are already busy.</li>
+        </ul>
       </div>
-      <div class="metrics">
-        <div class="tile"><span class="when">More deals</span><p class="stat">Buyers with a reason to buy now</p><p>Every week, companies with a reason to buy now, picked by the problem you solve, with the person who decides.</p></div>
-        <div class="tile"><span class="when">No lead waiting</span><p class="stat">Every reply answered the same day</p><p>Warm replies get an answer the same business day, until the meeting is on your calendar.</p></div>
-        <div class="tile"><span class="when">New market</span><p class="stat">A second market next to yours</p><p>Opened only with offers you confirm you can deliver.</p></div>
-        <div class="tile"><span class="when">Lower costs</span><p class="stat">Your team doing more</p><p>Where delivery can cost less and the same team can do more, without new hires.</p></div>
-        <div class="tile"><span class="when">Money you already have</span><p class="stat">What you own but don&rsquo;t charge for</p><p>With a dollar estimate and the first step.</p></div>
-        <div class="tile"><span class="when">Less of your time</span><p class="stat">About 15 minutes a week</p><p>To approve messages. You see every email and every reply, and the numbers come every Friday.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="sec gut" id="pricing" aria-labelledby="p-title" style="padding-top:0">
-    <div class="inner">
-      <div class="panel">
-        <h2 id="p-title">Which plan is right for you?</h2>
-        <p class="sub">Three ways to work together. All invoiced in USD, paid by bank transfer. No commission on any plan.</p>
-        <div class="cols">
-          <article class="col col-rec">
-            <p class="rec-badge">Recommended</p>
-            <p class="new">Your full BD department</p>
-            <h3>BD Department</h3>
-            <p class="when">First 3 months, then month to month</p>
-            <p class="price">$6,000</p><span class="per">per month</span>
-            <div class="pct"><b>+ closing</b><span>Signed deals while you run your business. No per-meeting fee, no commission.</span></div>
-            <dl><div><dt>Includes</dt><dd>Everything in BD Team</dd></div><div><dt>Your time back</dt><dd>We run the first call with your buyer, send you a summary within 2 hours, draft the proposal within 2 business days and follow up to the signed deal</dd></div><div><dt>Day-60 exit</dt><dd>Under 4 held qualified meetings by day 60, month 3 is free</dd></div></dl>
-            <a class="pill pill-blue" href="https://calendly.com/danilo-xenluma/xenluma-15-min-call">Book a 15-minute call</a>
-          </article>
-          <article class="col">
-            <p class="new">Your team closes</p>
-            <h3>BD Team</h3>
-            <p class="when">Month to month</p>
-            <p class="price">$3,000</p><span class="per">per month</span>
-            <div class="pct"><b>+ $250</b><span>per held qualified meeting, up to a monthly cap you pick. No-shows are free.</span></div>
-            <dl><div><dt>Starts with</dt><dd>The full BD Analysis</dd></div><div><dt>Every week</dt><dd>Qualified buyers on your calendar, every reply answered the same day, and new income found in what you already have</dd></div><div><dt>Also</dt><dd>A second market next to yours, lower delivery costs, a weekly brief for your marketing team, public tenders in your field and a Friday report</dd></div></dl>
-            <a class="pill pill-blue" href="https://calendly.com/danilo-xenluma/xenluma-15-min-call">Book a 15-minute call</a>
-          </article>
-          <article class="col">
-            <p class="new">Start here</p>
-            <h3>BD Analysis</h3>
-            <p class="when">One time &middot; done in 10 business days</p>
-            <p class="price">$1,500</p><span class="per">once</span>
-            <div class="pct"><b>100%</b><span>credited to your first month if you start a plan within 14 days</span></div>
-            <dl><div><dt>You see</dt><dd>Where you lose deals and why, where your next customers are, and new income from what you already own and deliver</dd></div><div><dt>Costs</dt><dd>Where delivery can cost less and the same team can do more</dd></div><div><dt>You get</dt><dd>A 90-day plan to make it real, with a 60-minute walkthrough</dd></div></dl>
-            <a class="pill pill-blue" href="https://calendly.com/danilo-xenluma/xenluma-15-min-call">Book a 15-minute call</a>
-          </article>
-        </div>
-        <p class="sub" style="margin-top:20px"><b>What counts as a qualified meeting:</b> a decision-maker at a company that fits the profile we agree on in week one, who shows up. No-shows don&rsquo;t count.</p>
-        <p class="sub"><b>No guaranteed numbers.</b> We promise the work, not a number of meetings or deals. You see every email, every reply and the numbers every Friday.</p>
-      </div>
-
-      <div class="pale">
-        <div>
-          <h3>What it costs next to hiring.</h3>
-          <p style="margin-top:16px">No recruiting and no months of ramp. If we were in your place, we&rsquo;d take BD Department: on deals your size, the first call and the proposal decide the outcome. Want to see our work first? Start with the BD Analysis.<sup>1</sup></p>
-        </div>
-        <div class="flow">
-          <div><span>Your own BD team<br><small style="color:#6e6e73">SDR, account executive, ops and tools</small></span><span>$24k&ndash;30k a month</span></div>
-          <div><span><b>BD Department</b><br><small style="color:#6e6e73">the same cycle, run by us</small></span><span><b style="color:#1d1d1f">$6,000 a month</b></span></div>
-          <div><span>One in-house SDR<br><small style="color:#6e6e73">plus 3&ndash;6 months of ramp</small></span><span>$9k&ndash;14k a month</span></div>
-          <div><span><b>BD Team</b><br><small style="color:#6e6e73">we book, your team closes</small></span><span><b style="color:#1d1d1f">$3,000 + $250 per held meeting</b></span></div>
-        </div>
+      <div class="vs-card us rv d1">
+        <h3><span class="tag" style="color:var(--accent);border-color:rgba(200,245,106,.4)">With Xenluma</span> We don't replace the hire</h3>
+        <ul>
+          <li>Your new person starts on day one with a ready list, map or matrix.</li>
+          <li>The work keeps moving while the role is still open.</li>
+          <li>Monthly plans are priced below what the same role costs you.</li>
+        </ul>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="sec gut" id="roi" aria-labelledby="roi-title" style="padding-top:0">
-    <div class="inner">
-      <div class="sec-head" style="display:block"><h2 id="roi-title">Does it pay for itself?</h2>
-        <p class="kicker">Put in your own numbers.</p></div>
-      <div class="roi">
-        <div class="roi-card">
-          <h3>Your numbers</h3>
-          <p class="note">Change anything. Nothing is sent anywhere.</p>
-          <div class="plans" role="group" aria-label="Plan">
-            <button type="button" data-plan="0" aria-pressed="false">BD Department</button>
-            <button type="button" data-plan="1" aria-pressed="true">BD Team</button>
-          </div>
-          <div class="fld"><label for="r-meet">Held qualified meetings in a month <output id="o-meet"></output></label>
-            <input type="range" id="r-meet" min="0" max="20" step="1" value="5">
-            <small id="s-meet"></small></div>
-          <div class="fld" id="f-cap"><label for="r-cap">Your monthly meeting cap <output id="o-cap"></output></label>
-            <input type="range" id="r-cap" min="1" max="20" step="1" value="10">
-            <small>Meetings above the cap are free.</small></div>
-          <div class="fld"><label for="r-close">Your close rate from a qualified meeting <output id="o-close"></output></label>
-            <input type="range" id="r-close" min="5" max="50" step="1" value="20"></div>
-          <div class="fld"><label for="r-val">What a new client pays you in the first 12 months <output id="o-val"></output></label>
-            <input type="range" id="r-val" min="5000" max="200000" step="5000" value="25000"></div>
-          <div class="fld"><label for="r-mar">Your gross margin <output id="o-mar"></output></label>
-            <input type="range" id="r-mar" min="10" max="80" step="5" value="40">
-            <small>What is left of each dollar after paying the people who build it.</small></div>
+<!-- PACKAGES -->
+<section class="sec" id="packages" aria-labelledby="pk-h" style="padding-top:40px">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow rv">Packages</p>
+      <h2 id="pk-h" class="rv d1">Five packages. <em class="s">Three steps each.</em></h2>
+      <p class="lead rv d2">Pick the one that matches what you just opened. Every package starts with a free result, then a small one-time package, then a monthly plan.</p>
+    </div>
+
+    <div class="pk-tabs rv" role="tablist" aria-label="Packages" id="pktabs"></div>
+    <div id="pkpanels"></div>
+
+    <div class="terms">
+      <div class="term rv"><b>One-time packages</b>Invoiced when delivered.</div>
+      <div class="term rv d1"><b>Monthly plans</b>Invoiced every week for what was delivered. Due in 3 days; work pauses if payment is late.</div>
+      <div class="term rv d2"><b>Cancel any week</b>No long contracts on monthly plans.</div>
+      <div class="term rv d3"><b>Your domain stays yours</b>We never send from your domains. We load messages into your tool and you press start.</div>
+    </div>
+  </div>
+</section>
+
+<!-- TOOLS -->
+<section class="sec tools" id="tools" aria-labelledby="tools-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow rv">Tools</p>
+      <h2 id="tools-h" class="rv d1">Do the math. <em class="s">Find your fit.</em></h2>
+      <p class="lead rv d2">Two quick tools. Nothing you enter leaves this page.</p>
+    </div>
+    <div class="tools-grid">
+      <!-- calculator -->
+      <div class="tool rv" id="calc">
+        <div class="tool-head">
+          <div class="ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 10h2M12 10h2M16 10h0M8 14h2M12 14h2M8 18h2M12 18h4"/></svg></div>
+          <div><h3>Role cost vs. our monthly plan</h3><p>What the same work costs you in-house.</p></div>
         </div>
-        <div class="roi-card" aria-live="polite">
-          <h3 id="res-title">BD Team, one month</h3>
-          <p class="note">Deals counted on their first 12 months of payments.</p>
-          <div class="res">
-            <div class="big"><span>Your gross profit after everything you pay us</span><b id="v-net"></b></div>
-            <div><span>Expected new clients</span><b id="v-deals"></b></div>
-            <div><span>Collected from them in 12 months</span><b id="v-rev"></b></div>
-            <div><span>You pay us this month</span><b id="v-cost"></b></div>
-            <div><span>Return on what you pay us</span><b id="v-roi"></b></div>
+        <div class="field">
+          <span class="lbl" id="calc-pk-l">Package</span>
+          <div class="seg" id="calcseg" role="group" aria-labelledby="calc-pk-l"></div>
+        </div>
+        <div class="field">
+          <label for="rolecost">Monthly cost of the role to you (salary, taxes, benefits, tools)</label>
+          <div class="money-in"><span>$</span><input id="rolecost" inputmode="numeric" autocomplete="off" aria-describedby="rolecost-h"></div>
+          <span class="hint" id="rolecost-h">Pre-filled with our estimate. Replace it with your own number.</span>
+        </div>
+        <div class="field">
+          <label for="months">Months: <b id="monthsv">6</b></label>
+          <input type="range" id="months" min="1" max="12" value="6">
+        </div>
+        <div class="calc-out" aria-live="polite">
+          <div class="stat"><div class="k">The role</div><div class="v" id="o-role">—</div></div>
+          <div class="stat"><div class="k">Our monthly plan</div><div class="v" id="o-us">—</div></div>
+          <div class="stat win"><div class="k">Difference over <span id="o-m">6</span> months</div><div class="v" id="o-diff">—</div></div>
+        </div>
+        <div class="bars" aria-hidden="true">
+          <div class="bar"><span>The role</span><div class="bar-track"><div class="bar-fill" id="b-role" style="background:var(--dim)"></div></div></div>
+          <div class="bar"><span>Xenluma</span><div class="bar-track"><div class="bar-fill" id="b-us" style="background:var(--accent)"></div></div></div>
+        </div>
+        <p class="fine" id="calcnote"></p>
+      </div>
+
+      <!-- quiz -->
+      <div class="tool rv d1" id="quiz">
+        <div class="tool-head">
+          <div class="ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m16.2 7.8-2.1 6.3-6.3 2.1 2.1-6.3z"/></svg></div>
+          <div><h3>Which package fits you?</h3><p>Three questions, about 20 seconds.</p></div>
+        </div>
+        <div class="quiz-progress" aria-hidden="true"><i class="on"></i><i></i><i></i></div>
+        <form id="quizform" novalidate>
+          <fieldset class="quiz-q" data-q="0">
+            <legend>1. What just changed at your company?</legend>
+            <div class="opts">
+              <label class="opt"><input type="radio" name="q0" value="outbound">We opened an SDR, BDR, AE, demand gen or head of sales role</label>
+              <label class="opt"><input type="radio" name="q0" value="bid">We opened a proposal or capture role, or won a federal contract</label>
+              <label class="opt"><input type="radio" name="q0" value="partner">We opened a partnerships, channel or alliances role</label>
+              <label class="opt"><input type="radio" name="q0" value="clean">We opened a RevOps or sales ops role, or merged with another company</label>
+              <label class="opt"><input type="radio" name="q0" value="rival">We opened a product marketing role</label>
+            </div>
+          </fieldset>
+          <fieldset class="quiz-q" data-q="1" hidden>
+            <legend>2. Where is that role right now?</legend>
+            <div class="opts">
+              <label class="opt"><input type="radio" name="q1" value="open">Still open, nobody in the seat yet</label>
+              <label class="opt"><input type="radio" name="q1" value="new">Just filled, the person is starting soon</label>
+              <label class="opt"><input type="radio" name="q1" value="none">We're not hiring; we want the work done</label>
+            </div>
+          </fieldset>
+          <fieldset class="quiz-q" data-q="2" hidden>
+            <legend>3. How do you want to start?</legend>
+            <div class="opts">
+              <label class="opt"><input type="radio" name="q2" value="free">See a free result first</label>
+              <label class="opt"><input type="radio" name="q2" value="entry">A small paid package with a clear deadline</label>
+              <label class="opt"><input type="radio" name="q2" value="main">Ongoing work every week</label>
+            </div>
+          </fieldset>
+          <p class="err" id="quizerr" role="alert"></p>
+          <div class="quiz-nav">
+            <button type="button" class="btn btn-ghost" id="quizback" hidden>Back</button>
+            <button type="submit" class="btn btn-primary" id="quiznext" style="margin-left:auto">Next <span class="arr" aria-hidden="true">→</span></button>
           </div>
-          <p class="be" id="v-be"></p>
-          <p class="roi-foot">An estimate from your inputs, not a promise. We don&rsquo;t guarantee meetings or deals. On BD Team the $250 fee is only for qualified meetings that are held, up to your cap. BD Department is a flat $6,000 a month with no per-meeting fee and no commission.</p>
+        </form>
+        <div class="quiz-result" id="quizres" hidden tabindex="-1" aria-live="polite"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRINCIPLES -->
+<section class="sec" id="principles" aria-labelledby="pr-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow rv">Principles</p>
+      <h2 id="pr-h" class="rv d1">No made-up numbers. <em class="s">Just the work.</em></h2>
+      <p class="lead rv d2">We don't show logos, testimonials or results we can't back up. Here is what you can hold us to instead.</p>
+    </div>
+    <div class="prin-grid">
+      <div class="prin rv"><div class="ico" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg></div><h3>Every point is sourced</h3><p>Each account, partner, solicitation or competitor move comes with its public link and date, so you can check it yourself.</p></div>
+      <div class="prin rv d1"><div class="ico" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div><h3>No access before you pay</h3><p>Free results use public data and your website. No CRM logins, no inbox access. Clean Pipeline needs only a plain export without contact data.</p></div>
+      <div class="prin rv d2"><div class="ico" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><h3>Guarantees with names</h3><p>"On time or that week is free." "Two days early or it's free." "25 in 7." Each one says exactly what happens if we miss.</p></div>
+      <div class="prin rv"><div class="ico" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M4.9 4.9l14.2 14.2"/></svg></div><h3>We say what we don't promise</h3><p>Meetings, won bids, signed partners: those depend on your conversations. We promise the work and its deadlines.</p></div>
+      <div class="prin rv d1"><div class="ico" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4z"/></svg></div><h3>Your tool, your start button</h3><p>We never send from your domains. Messages go into your own tool and you decide when they go out.</p></div>
+      <div class="prin rv d2"><div class="ico" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 15l2 2 4-4"/></svg></div><h3>Public documents only</h3><p>For federal work we use public solicitation documents and public company data only, no CUI, ITAR-controlled or classified information.</p></div>
+    </div>
+    <div class="cap rv">
+      <p><strong>Real capacity, stated plainly:</strong> in January we take at most 4 new clients per package.</p>
+      <div class="slots" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    </div>
+  </div>
+</section>
+
+<!-- REQUEST -->
+<section class="sec tools" id="request" aria-labelledby="rq-h">
+  <div class="wrap req">
+    <div class="req-side">
+      <p class="eyebrow rv">Free result</p>
+      <h2 id="rq-h" class="rv d1">Ask for the work. <em class="s">Judge it yourself.</em></h2>
+      <p class="lead rv d2" style="margin-top:18px">Tell us who you are and which package fits. We'll reply from danilo@xenluma.com and deliver within the time listed for that package.</p>
+      <ul class="rv d3">
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>No card, no call required.</li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>If it isn't useful, you won't hear from us again.</li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>This form doesn't store anything. It opens an email to us, ready to send.</li>
+      </ul>
+    </div>
+    <form class="card rv d1" id="reqform" novalidate>
+      <div class="two">
+        <div class="field">
+          <label for="f-name">Your name</label>
+          <input class="inp" id="f-name" name="name" autocomplete="name" required>
+          <span class="err" id="f-name-e"></span>
+        </div>
+        <div class="field">
+          <label for="f-email">Work email</label>
+          <input class="inp" id="f-email" name="email" type="email" autocomplete="email" required>
+          <span class="err" id="f-email-e"></span>
         </div>
       </div>
-      <p style="text-align:center;margin-top:28px"><a class="pill pill-blue roi-cta" href="https://calendly.com/danilo-xenluma/xenluma-15-min-call">Book a 15-minute call</a></p>
-    </div>
-  </section>
-
-  <section class="sec gut" id="faq" aria-labelledby="faq-title" style="padding-top:0">
-    <div class="inner">
-      <div class="sec-head" style="display:block"><h2 id="faq-title">How it works, in plain words.</h2>
-        <p class="kicker">Read this before our call. It answers what most agencies ask.</p></div>
-      <div class="faq"><details class="qa"><summary>What exactly do I pay?</summary><p>BD Department: $6,000 a month, with no per-meeting fee and no commission. BD Team: $3,000 a month plus $250 for every qualified meeting that is held, up to a monthly cap you pick. Meetings above the cap and no-shows are free. BD Analysis: $1,500 once, paid upfront. All in USD, with no commission on any plan.</p></details><details class="qa"><summary>What do I get with BD Department?</summary><p>Everything in BD Team, plus closing. We run the first call with your buyer and send you a summary within 2 hours. You get a proposal draft within 2 business days of your scoping call and price list, then we follow up to the signed deal.</p></details><details class="qa"><summary>What do I get with BD Team?</summary><p>It starts with the full BD Analysis. Then every week: companies with a reason to buy now, with the person who decides; messages in your name, with same-day answers until the meeting is on your calendar; and new room to grow in markets, offers and costs. You also get a second market next to yours (only with offers you confirm you can deliver), a weekly brief for your marketing team, public tenders in your field and a Friday report. Your team runs the calls and closes.</p></details><details class="qa"><summary>What counts as a held meeting on BD Team?</summary><p>A decision-maker at a company that fits the profile we agree on in week one, who shows up. No-shows don&rsquo;t count and are not billed. Meetings above the monthly cap you pick are free.</p></details><details class="qa"><summary>How does the BD Analysis work?</summary><p>It is done in 10 business days and paid upfront. You see where you lose deals and why, live opportunities in your market and in one you don&rsquo;t sell to yet, new offers from what you already deliver, where delivery can cost less, and what you already own but don&rsquo;t charge for. You get a 90-day plan and a 60-minute walkthrough. If you start BD Team or BD Department within 14 days, the $1,500 is 100% credited to your first month.</p></details><details class="qa"><summary>Is there a commitment? How do I cancel?</summary><p>BD Team is month to month. BD Department is the first 3 months, then month to month. To stop a month-to-month plan, send one email at least 7 days before the next billing date.</p></details><details class="qa"><summary>What is the day-60 exit on BD Department?</summary><p>Day 60 is counted from the first email we send for you. If fewer than 4 qualified meetings were held by then, you can cancel the third month at no charge. We invoice month 3 only after this check.</p></details><details class="qa"><summary>Do you guarantee meetings?</summary><p>No. We promise the work, not made-up numbers. You see every email we send in your name, every reply, and the numbers every Friday. On BD Department, the day-60 exit limits your risk to two months.</p></details><details class="more-q"><summary>Show all questions (4 more)</summary><div class="faq" style="margin-top:12px"><details class="qa"><summary>Which plan should I start with?</summary><p>If we were in your place, we&rsquo;d take BD Department: on deals your size, the first call and the proposal decide the outcome. If your own team runs the calls, BD Team. If you want to see our work first, start with the BD Analysis. It is credited in full.</p></details><details class="qa"><summary>When do you start?</summary><p>Kickoff within 2 business days of signing. New sending domains warm up for 2 to 3 weeks so your emails land in the inbox, and you approve the first messages. The day the first email goes out is day 1 of the 60-day count.</p></details><details class="qa"><summary>What do you need from me?</summary><p>About 15 minutes a week to approve messages, approval of the sending domain names, and your business postal address for the email footer. LinkedIn is optional: we write the messages and you send them from your own profile in about 10 minutes a week.</p></details><details class="qa"><summary>How do I pay?</summary><p>Invoiced in USD and paid by SWIFT bank transfer, due 7 days from the invoice date. The sender pays transfer fees. Prices exclude any sales or use tax your state may charge.</p></details></div></details></div>
-    </div>
-  </section>
-
-  <section class="carbon sec gut" id="talk" aria-labelledby="f-title">
-    <div class="inner">
-      <div class="sec-head" style="display:block">
-        <h2 id="f-title">Talk to us.</h2>
-      </div>
-      <div class="talkgrid">
-        <div class="tile">
-          <div>
-            <span class="when">Xenluma</span>
-            <h3 style="margin-top:10px">Pick a plan. We start fast.</h3>
-            <p style="margin-top:12px;font-size:17px">Agreement and first invoice the same day you pick a plan. Kickoff within 2 business days.</p>
-          </div>
-          <div class="facts">
-            <div><span>Based in</span><span>Podgorica, Montenegro</span></div>
-            <div><span>Calls</span><span>Every business day until 5:00 p.m. ET</span></div>
-            <div><span>Language</span><span>English</span></div>
-          </div>
+      <div class="two">
+        <div class="field">
+          <label for="f-site">Company website</label>
+          <input class="inp" id="f-site" name="site" autocomplete="url" inputmode="url" required>
+          <span class="err" id="f-site-e"></span>
         </div>
-        <div class="tile" id="contact">
-          <div>
-            <span class="when">Contact</span>
-            <p class="mail" id="mail">danilo@xenluma.com</p>
-          </div>
-          <div class="row">
-            <a class="pill pill-blue" href="https://calendly.com/danilo-xenluma/xenluma-15-min-call">Book a 15-minute call</a>
-            <a class="pill pill-ghost" href="mailto:danilo@xenluma.com">Write an email</a>
-          </div>
+        <div class="field">
+          <label for="f-pk">Package</label>
+          <select class="inp" id="f-pk" name="pk"></select>
         </div>
       </div>
+      <div class="field">
+        <label for="f-sig">What changed? <span class="hint" style="font-weight:400">(optional)</span></label>
+        <textarea class="inp" id="f-sig" name="sig" aria-describedby="f-sig-h"></textarea>
+        <span class="hint" id="f-sig-h">For example: the role you opened, the contract you won, or the merger.</span>
+      </div>
+      <button class="btn btn-primary" type="submit">Request my free result <span class="arr" aria-hidden="true">→</span></button>
+      <div class="ok-box" id="reqok" hidden tabindex="-1" role="status"></div>
+    </form>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec" id="faq" aria-labelledby="faq-h">
+  <div class="wrap faq">
+    <div>
+      <p class="eyebrow rv">FAQ</p>
+      <h2 id="faq-h" class="rv d1">Straight <em class="s">answers.</em></h2>
+      <p class="lead rv d2" style="margin-top:18px">Anything else? Write to <a href="mailto:danilo@xenluma.com" style="color:var(--accent)">danilo@xenluma.com</a>.</p>
     </div>
-  </section>
+    <div class="faq-list" id="faqlist"></div>
+  </div>
+</section>
+
+<!-- BAND -->
+<section class="band" aria-labelledby="band-h">
+  <div class="rings" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="wrap">
+    <h2 id="band-h">The fastest way to judge us is <em class="s">our work.</em></h2>
+    <p>Free, sourced and built for your company, in 3 to 5 business days.</p>
+    <div class="hero-cta" style="margin-top:34px">
+      <a class="btn btn-primary" href="#request">Request your free result <span class="arr" aria-hidden="true">→</span></a>
+      <a class="btn btn-ghost" href="mailto:danilo@xenluma.com">danilo@xenluma.com</a>
+    </div>
+  </div>
+</section>
 </main>
 
-<footer class="gut">
-  <div class="inner">
-    <ol>
-      <li>Cost of hiring: Glencoco, 2026 State of Sales Development (May 2026): $110k to $173k a year per US SDR seat, 3 to 6 months to full output. Stealth Agents, Cost of Hiring an SDR (June 2026): $7,500 to $11,000 a month. Stealth Agents, Cost of Hiring an Account Executive (June 2026): about $180k a year. Ops and tools: our estimate.</li>
-      <li>A qualified meeting is a decision-maker at a company that fits the profile we agree on in week one, who shows up. No-shows don&rsquo;t count. No guaranteed number of meetings or deals. Prices in USD, excluding sales tax, for agreements signed by 31 January 2027. XENLUMA DOO, Podgorica, Montenegro.</li>
-    </ol>
-    <div class="rule"></div>
-    <div class="base">
-      <span>Copyright &copy; 2026 Xenluma. All rights reserved.</span>
-      <nav aria-label="Footer"><a href="#pricing">Pricing</a><a href="/partners/">Partners</a><a href="#contact">Contact</a><a href="mailto:danilo@xenluma.com">danilo@xenluma.com</a></nav>
-      <span>Podgorica, Montenegro</span>
-    </div>
+<footer>
+  <div class="wrap foot">
+    <a class="logo" href="#top" aria-label="Xenluma, back to top"><span class="logo-mark" aria-hidden="true"><i></i><b></b></span>Xenluma</a>
+    <nav aria-label="Footer">
+      <a href="#how">How it works</a><a href="#packages">Packages</a><a href="#tools">Tools</a><a href="#faq">FAQ</a><a href="mailto:danilo@xenluma.com">danilo@xenluma.com</a>
+    </nav>
+    <p>© <span id="yr">2026</span> Xenluma · Podgorica, Montenegro</p>
   </div>
 </footer>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
 (function(){
-  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+"use strict";
+var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-
-  // cube X: instanced bevelled cubes with studio reflections
-  var stage=document.getElementById('stage');
-  if(!window.THREE){ fallback(); return; }
-  var renderer;
-  try{ renderer=new THREE.WebGLRenderer({antialias:true,alpha:true,powerPreference:'high-performance'}); }catch(e){ fallback(); return; }
-  renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,2));
-  renderer.setClearColor(0x000000,0);
-  renderer.outputEncoding=THREE.sRGBEncoding;
-  renderer.toneMapping=THREE.ACESFilmicToneMapping;
-  renderer.toneMappingExposure=1.2;
-  stage.appendChild(renderer.domElement);
-
-  var scene=new THREE.Scene();
-  var camera=new THREE.PerspectiveCamera(30,4/3,0.1,100);
-  camera.position.set(0,0,31);
-
-  // procedural studio: dark room with softboxes, baked into a reflection map
-  (function(){
-    var env=new THREE.Scene();
-    env.add(new THREE.Mesh(new THREE.BoxGeometry(40,40,40),new THREE.MeshBasicMaterial({color:0x050506,side:THREE.BackSide})));
-    function box(w,h,x,y,z,c,ry,rx){var m=new THREE.Mesh(new THREE.PlaneGeometry(w,h),new THREE.MeshBasicMaterial({color:c,side:THREE.DoubleSide}));m.position.set(x,y,z);m.lookAt(0,0,0);return m;}
-    env.add(box(26,7,0,18,4,0xffffff));          // top strip
-    env.add(box(8,22,-18,2,8,0xd8dce6));        // left softbox
-    env.add(box(6,18,18,-2,-6,0xff9a62));       // warm rim
-    env.add(box(10,4,6,-16,10,0x8fb4ff));       // cool floor bounce
-    env.add(box(4,14,10,6,16,0xffffff));        // front kicker
-    env.add(box(16,12,-9,5,17,0x7a7f88));       // large front fill
-    env.add(box(6,6,11,11,13,0xffffff));        // front top-right spot
-    var pm=new THREE.PMREMGenerator(renderer);
-    scene.environment=pm.fromScene(env,0.02).texture;
-    pm.dispose();
-  })();
-  var key=new THREE.DirectionalLight(0xffffff,0.9); key.position.set(-7,9,10); scene.add(key);
-  var warm=new THREE.DirectionalLight(0xffb48a,0.6); warm.position.set(9,-3,-4); scene.add(warm);
-
-  var root=new THREE.Group(); scene.add(root);
-  var group=new THREE.Group(); root.add(group);
-
-  // bevelled cube geometry
-  function bevelCube(size,r,seg){
-    var h=size/2-r, sh=new THREE.Shape();
-    sh.moveTo(-h,-h-r);sh.lineTo(h,-h-r);sh.quadraticCurveTo(h+r,-h-r,h+r,-h);
-    sh.lineTo(h+r,h);sh.quadraticCurveTo(h+r,h+r,h,h+r);
-    sh.lineTo(-h,h+r);sh.quadraticCurveTo(-h-r,h+r,-h-r,h);
-    sh.lineTo(-h-r,-h);sh.quadraticCurveTo(-h-r,-h-r,-h,-h-r);
-    var g=new THREE.ExtrudeGeometry(sh,{depth:size-2*r,bevelEnabled:true,bevelThickness:r,bevelSize:0,bevelSegments:seg,curveSegments:seg});
-    g.translate(0,0,-(size-2*r)/2);
-    g.computeVertexNormals();
-    return g;
+/* ---------- DATA (from PAKETI_KONACNI.md) ---------- */
+var P = {
+  outbound:{
+    short:"Outbound Engine", chip:"OE", color:"#c8f56a",
+    name:"Your Outbound Engine in 15 Days",
+    trigger:"You opened an SDR, BDR, AE, demand gen or head of sales role",
+    who:"Founders, CEOs and sales leaders at B2B companies up to ~1,000 people",
+    dream:"Every Monday your reps get accounts with a dated reason to reach out now, and messages ready to go. Your new hire sells from day one instead of building a list for a month.",
+    proof:"Every data point has a link and a date. A second AI model checks the list.",
+    steps:[
+      {t:"50 target accounts with a \u201cwhy now\u201d reason", price:"Free", unit:"", d:"Each account comes with the signal, the date and the public source behind it.", time:"5 business days", effort:"Nothing, built from public data and your website."},
+      {t:"50 Target-Account Dossiers in 10 Days", price:"$1,750", unit:"one-time", d:"A full dossier on each of 50 accounts you would actually want to reach. If fewer than 40 of the 50 fit your buyer profile, you get your money back.", time:"10 days", effort:"A 20-minute questionnaire and a confirmed buyer profile."},
+      {t:"Your Outbound Engine in 15 Days", price:"$6,710", unit:"/ month", d:"A fresh account list every Monday, ready messages, and a report every Friday.", time:"Engine live in 15 business days", effort:"Questionnaire, buyer profile, and you press start in your own tool."}
+    ],
+    gname:"On time or that week is free",
+    gtext:"A new list every Monday and a report every Friday. If either is late, that week isn't billed.",
+    bonus:["Sales stage rules: when a lead counts as qualified","One-page positioning for the US market"],
+    nope:"A number of meetings. That depends on your sending.",
+    limit:null,
+    role:9582, roleSrc:"our estimate of what this role costs per month"
+  },
+  bid:{
+    short:"Bid-Ready", chip:"BR", color:"#7fd8e8",
+    name:"Bid-Ready: a federal proposal ready 2 business days before the deadline",
+    trigger:"You opened a proposal or capture role, or just won a federal contract",
+    who:"CEOs and business development leads at small and mid-size federal contractors",
+    dream:"Every proposal done 2 business days before the deadline, with no late nights, and a clear call on which solicitations to bid and which to skip.",
+    proof:"A free review of 3 real open SAM.gov solicitations for your NAICS codes, with the reasons. Every claim has a source.",
+    steps:[
+      {t:"3 open solicitations with a bid / no-bid call", price:"Free", unit:"", d:"Matched to your NAICS codes, each with the reason. Then a free compliance matrix for one solicitation of your choice.", time:"3 business days", effort:"Nothing, public SAM.gov and USAspending data."},
+      {t:"One More Proposal, Ready 2 Days Before the Deadline", price:"$4,020", unit:"per proposal", d:"One proposal draft, finished two business days before the due date.", time:"Draft 2 business days before the deadline", effort:"Your experts answer our questions by agreed dates."},
+      {t:"Bid-Ready in 11 Days", price:"$8,710", unit:"/ month", d:"Ongoing proposal support: bid/no-bid calls, compliance matrices and drafts.", time:"Running in 11 days", effort:"Your experts answer our questions by agreed dates."}
+    ],
+    gname:"Two days early or it's free",
+    gtext:"The draft is ready 2 business days before the deadline. If not, that proposal isn't billed. Condition: your experts answer our questions by the agreed dates.",
+    bonus:null,
+    nope:"Winning the bid.",
+    limit:"Public solicitation documents and public company data only. We don't handle CUI, ITAR-controlled or classified information. You submit the proposal yourself.",
+    role:12400, roleSrc:"our estimate of what a proposal manager costs per month"
+  },
+  partner:{
+    short:"Partner Engine", chip:"PE", color:"#b9a6ff",
+    name:"Partner Engine: 25 Ranked Partners in 7 Days, then your partner channel run for you",
+    trigger:"You opened a partnerships, channel or alliances role",
+    who:"CEOs and CROs building a partner channel",
+    dream:"Your new partner manager starts with 25 ranked partners and 10 intros ready for approval, so first partner revenue comes sooner.",
+    proof:"A free map of 10 partners, each with the customer overlap that makes it a fit and its source.",
+    steps:[
+      {t:"A map of 10 partners", price:"Free", unit:"", d:"Ranked by shared customers and integration fit, not by partner size. Each with its source.", time:"5 business days", effort:"Nothing."},
+      {t:"25 Ranked Partners in 7 Days", price:"$2,100", unit:"one-time", d:"25 ranked partners plus 10 intros ready to send with one click.", time:"7 business days", effort:"Approve the list once, one click per intro."},
+      {t:"Your Partner Channel, Run for You", price:"$14,200", unit:"/ month", d:"Offered only after the sprint, once you've seen what it produced.", time:"After the sprint", effort:"Approve intros; you run the partner conversations."}
+    ],
+    gname:"25 in 7",
+    gtext:"25 ranked partners in 7 business days, or you don't pay for the sprint.",
+    bonus:null,
+    nope:"Signed partners or partner revenue. Those depend on your conversations.",
+    limit:null,
+    role:20286, roleSrc:"implied by our rule of pricing at about 70% of the role's cost"
+  },
+  clean:{
+    short:"Clean Pipeline", chip:"CP", color:"#ffbf5c",
+    name:"Clean Pipeline in 30 Days",
+    trigger:"You opened a RevOps or sales ops role, or merged with another company",
+    who:"CEOs and CROs who need reports leadership can trust",
+    dream:"Your new RevOps hire doesn't spend the first month cleaning, and leadership trusts the reports.",
+    proof:"A free duplicate and empty-field map in 72 hours, from a plain accounts export. No contacts, no login.",
+    steps:[
+      {t:"Duplicate and empty-field map, by owner", price:"Free", unit:"", d:"From a plain accounts export: name, domain, owner, created date. No contact data. Deleted within 7 days; a short NDA before you send.", time:"72 hours", effort:"One plain export. No CRM login."},
+      {t:"Pipeline Truth Audit in 10 Days", price:"$4,550", unit:"one-time", d:"A full audit of what in your pipeline can and can't be trusted.", time:"10 days", effort:"Exports agreed in advance."},
+      {t:"Clean Pipeline in 30 Days", price:"$8,680", unit:"/ month", d:"Ongoing cleanup and RevOps support, ticket by ticket.", time:"30 days to clean", effort:"Signed contract and data processing agreement first."}
+    ],
+    gname:"72 hours",
+    gtext:"Duplicate map within 72 hours of your export, or you don't pay the first week of the monthly plan. Any ticket solved within 1 business day, or it isn't billed.",
+    bonus:null,
+    nope:null,
+    limit:"Until a contract and a data processing agreement are signed, we work only with exports that contain no personal data.",
+    role:12400, roleSrc:"implied by our rule of pricing at about 70% of the role's cost"
+  },
+  rival:{
+    short:"Rival Radar", chip:"RR", color:"#ff9b8a",
+    name:"Rival Radar: Know Every Rival Move Within 72 Hours",
+    trigger:"You opened a product marketing role",
+    who:"CMOs, CEOs and CROs whose deals involve competitors",
+    dream:"Your reps know what to say when a buyer brings up a competitor, and your new product marketer doesn't spend a third of the week on research.",
+    proof:"A free read on what your top 3 competitors are hiring for right now. Every point with its source.",
+    steps:[
+      {t:"What your top 3 competitors are hiring for", price:"Free", unit:"", d:"What it points to, plus 3 lines your reps can use on calls this month.", time:"3 business days", effort:"Nothing."},
+      {t:"30 Competitors' Prices in One Table in 5 Days", price:"$990", unit:"one-time", d:"Every price that is public. Many companies hide theirs, so we don't promise all 30.", time:"5 days", effort:"Tell us who you compete with."},
+      {t:"Rival Radar", price:"$6,710", unit:"/ month", d:"Every competitor change, price, product, key hire, reported within 72 hours.", time:"Weekly report", effort:"Nothing beyond your competitor list."}
+    ],
+    gname:"72 hours",
+    gtext:"Every competitor change (price, product, key hire) is in your report within 72 hours, or that week isn't billed.",
+    bonus:null,
+    nope:null,
+    limit:null,
+    role:9586, roleSrc:"implied by our rule of pricing at about 70% of the role's cost"
   }
-  var N=16, C=6.5, LAYERS=3;            // grid half-size, arm half-width, depth (about 4,100 cubes)
-  var geo=(function(){ // small x instead of a cube
-    var L=0.46, c=0.17;
-    var pts=[[L-c,L],[L,L],[L,L-c],[c,0],[L,c-L],[L,-L],[L-c,-L],[0,-c],[c-L,-L],[-L,-L],[-L,c-L],[-c,0],[-L,L-c],[-L,L],[c-L,L],[0,c]];
-    var sh=new THREE.Shape(); sh.moveTo(pts[0][0],pts[0][1]);
-    for(var i=1;i<pts.length;i++) sh.lineTo(pts[i][0],pts[i][1]);
-    sh.closePath();
-    var g=new THREE.ExtrudeGeometry(sh,{depth:0.22,bevelEnabled:true,bevelThickness:0.04,bevelSize:0.03,bevelSegments:1});
-    g.translate(0,0,-0.11); g.computeVertexNormals(); return g;
-  })();
-  var mat=new THREE.MeshStandardMaterial({color:0x1e1e22,roughness:0.32,metalness:0.75,envMapIntensity:1.4});
-  var SC=(2*N+1)/17;                    // scatter scale relative to the old grid
+};
+var monthly = {outbound:6710,bid:8710,partner:14200,clean:8680,rival:6710};
+var ORDER = ["outbound","bid","partner","clean","rival"];
+function $(id){return document.getElementById(id)}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function fmt(n){return "$"+Math.round(n).toLocaleString("en-US")}
 
-  var cubes=[];
-  for(var zi=0;zi<LAYERS;zi++){
-    var z=zi-(LAYERS-1)/2;
-    for(var x=-N;x<=N;x++){
-      for(var y=-N;y<=N;y++){
-        if(Math.abs(x-y)<C||Math.abs(x+y)<C){
-          var home=new THREE.Vector3(x,y,z);
-          var dir=home.clone(); if(dir.lengthSq()<0.01) dir.set(Math.random()-.5,Math.random()-.5,1);
-          dir.normalize();
-          var rr=new THREE.Vector3(Math.random()*2-1,Math.random()*2-1,Math.random()*2-1).normalize();
-          var far=home.clone().multiplyScalar(1.25)
-            .add(dir.multiplyScalar((1.4+Math.random()*2.6)*SC))
-            .add(rr.multiplyScalar((1+Math.random()*1.3)*SC));
-          far.z+=(Math.random()*2-1)*5*SC;
-          cubes.push({home:home,far:far,
-            rot:new THREE.Vector3((Math.random()*2-1)*Math.PI*1.6,(Math.random()*2-1)*Math.PI*1.6,(Math.random()*2-1)*Math.PI*1.6),
-            delay:(Math.abs(x)+Math.abs(y))/(2*N)*0.35+Math.random()*0.18,
-            bob:Math.random()*Math.PI*2});
-        }
-      }
-    }
-  }
-  var mesh=new THREE.InstancedMesh(geo,mat,cubes.length);
-  mesh.instanceMatrix.setUsage(THREE.DynamicDrawUsage);
-  var col=new THREE.Color();
-  for(var i=0;i<cubes.length;i++){ var v=0.85+Math.random()*0.3; col.setRGB(v,v,v*1.03); mesh.setColorAt(i,col); }
-  if(mesh.instanceColor) mesh.instanceColor.needsUpdate=true;
-  mesh.visible=false;
-  group.add(mesh);
+/* ---------- NAV ---------- */
+var nav=document.querySelector("header.nav");
+function onScroll(){nav.classList.toggle("scrolled",window.scrollY>8)}
+window.addEventListener("scroll",onScroll,{passive:true});onScroll();
+var mb=$("menubtn"),nl=$("navlinks");
+mb.addEventListener("click",function(){var o=nl.classList.toggle("open");mb.setAttribute("aria-expanded",o);mb.setAttribute("aria-label",o?"Close menu":"Open menu")});
+nl.addEventListener("click",function(e){if(e.target.tagName==="A"){nl.classList.remove("open");mb.setAttribute("aria-expanded","false");mb.setAttribute("aria-label","Open menu")}});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&nl.classList.contains("open")){nl.classList.remove("open");mb.setAttribute("aria-expanded","false");mb.focus()}});
+$("yr").textContent=new Date().getFullYear();
 
-  // the solid X shown while assembled: same outline and depth as the cubes, no seams
-  var solidMat=new THREE.MeshStandardMaterial({color:0x1e1e22,roughness:0.4,metalness:0.7,envMapIntensity:1.6,transparent:true,opacity:1});
-  var solid=(function(){
-    var L=N+0.5, c=C, b=0.35, D=LAYERS;
-    var pts=[[L-c,L],[L,L],[L,L-c],[c,0],[L,c-L],[L,-L],[L-c,-L],[0,-c],[c-L,-L],[-L,-L],[-L,c-L],[-c,0],[-L,L-c],[-L,L],[c-L,L],[0,c]];
-    var sh=new THREE.Shape(); sh.moveTo(pts[0][0],pts[0][1]);
-    for(var i=1;i<pts.length;i++) sh.lineTo(pts[i][0],pts[i][1]);
-    sh.closePath();
-    var g=new THREE.ExtrudeGeometry(sh,{depth:D-2*b,bevelEnabled:true,bevelThickness:b,bevelSize:b,bevelOffset:-b,bevelSegments:4});
-    g.translate(0,0,-(D-2*b)/2);
-    g.computeVertexNormals();
-    return new THREE.Mesh(g,solidMat);
-  })();
-  solid.renderOrder=2;
-  group.add(solid);
+/* ---------- STRIP ---------- */
+var principles=["Free result before any call","Every point with its link and date","No logins before you pay","Cancel monthly plans any week","We never send from your domains","Guarantees that say what happens if we miss","Public data only for free results"];
+var sHtml=principles.concat(principles).map(function(t){return "<span>"+esc(t)+"</span>"}).join("");
+$("strip").innerHTML=sHtml;
 
-  // details on the solid X: spun-metal finish, engraved panel line, etched wordmark, moving highlight
-  var detailMats=[];
-  (function(){
-    var L=N+0.5, c=C, D=LAYERS, F=D/2;
-    var pts=[[L-c,L],[L,L],[L,L-c],[c,0],[L,c-L],[L,-L],[L-c,-L],[0,-c],[c-L,-L],[-L,-L],[-L,c-L],[-c,0],[-L,L-c],[-L,L],[c-L,L],[0,c]];
-    var area=0; for(var i=0;i<pts.length;i++){var p=pts[i],q=pts[(i+1)%pts.length];area+=p[0]*q[1]-q[0]*p[1];}
-    var sgn=area>0?1:-1;
-    function inset(g){
-      var n=pts.length,lines=[],out=[];
-      for(var i=0;i<n;i++){var p=pts[i],q=pts[(i+1)%n],dx=q[0]-p[0],dy=q[1]-p[1],l=Math.hypot(dx,dy);
-        var nx=-dy/l*sgn,ny=dx/l*sgn; lines.push([p[0]+nx*g,p[1]+ny*g,dx,dy]);}
-      for(var i=0;i<n;i++){var a=lines[(i-1+n)%n],b=lines[i];
-        var den=a[2]*b[3]-a[3]*b[2], t=((b[0]-a[0])*b[3]-(b[1]-a[1])*b[2])/den;
-        out.push(new THREE.Vector2(a[0]+a[2]*t,a[1]+a[3]*t));}
-      return out;
-    }
+/* ---------- FEED ---------- */
+var FEED=[
+  ["outbound","Opened a Director, Demand Generation role","B2B software · ~200 people"],
+  ["bid","Won a new federal contract","Federal IT services · ~150 people"],
+  ["partner","Opened a Head of Partnerships role","Data platform · ~90 people"],
+  ["clean","Announced a merger with a competitor","Logistics software · ~400 people"],
+  ["rival","Opened a Product Marketing Manager role","Security software · ~250 people"],
+  ["outbound","Opened an SDR Manager role","HR tech · ~120 people"],
+  ["bid","Opened a Proposal Manager role","Engineering services · ~300 people"],
+  ["clean","Opened a RevOps Manager role","Fintech · ~180 people"],
+  ["partner","Opened a Director of Cloud Alliances role","Cloud cost tools · ~70 people"],
+  ["outbound","Opened a VP of Sales role","Healthcare software · ~350 people"],
+  ["rival","Opened a Director, Product Marketing role","Developer tools · ~140 people"],
+  ["bid","Opened a Capture Manager role","Defense consulting · ~220 people"]
+];
+var fl=$("feedlist"),fi=0,ftimer=null,paused=false;
+function feedItem(f){
+  var p=P[f[0]],li=document.createElement("li");li.className="feed-item";
+  li.innerHTML='<span class="feed-dot" style="background:'+p.color+'1f;color:'+p.color+'" aria-hidden="true">'+p.chip+'</span>'+
+   '<div class="feed-main"><strong>'+esc(f[1])+'</strong><span>'+esc(f[2])+'</span></div>'+
+   '<a class="feed-go" href="#packages" data-pk="'+f[0]+'">'+esc(p.short)+' →</a>';
+  return li;
+}
 
-    // spun-metal texture: fine concentric brushing around the centre
-    var cv=document.createElement('canvas'); cv.width=cv.height=1024;
-    var cx=cv.getContext('2d'); cx.fillStyle='rgb(92,92,92)'; cx.fillRect(0,0,1024,1024);
-    for(var r=2;r<730;r+=1.3){
-      var v=70+Math.random()*60|0; cx.strokeStyle='rgba('+v+','+v+','+v+','+(0.25+Math.random()*0.35)+')';
-      cx.lineWidth=0.6+Math.random()*0.9; cx.beginPath(); cx.arc(512,512,r,0,Math.PI*2); cx.stroke();
-    }
-    var tex=new THREE.CanvasTexture(cv);
-    tex.repeat.set(1/(2*L),1/(2*L)); tex.offset.set(0.5,0.5);
-    solidMat.roughness=1; solidMat.roughnessMap=tex; solidMat.bumpMap=tex; solidMat.bumpScale=0.015;
-    solidMat.needsUpdate=true;
+function pushFeed(){
+  var li=feedItem(FEED[fi%FEED.length]);fi++;
+  fl.insertBefore(li,fl.firstChild);
+  while(fl.children.length>5)fl.removeChild(fl.lastChild);
+}
+for(var k=0;k<5;k++){pushFeed()}
+Array.prototype.forEach.call(fl.children,function(li){li.style.animation="none"});
+function startFeed(){if(ftimer||reduce)return;ftimer=setInterval(pushFeed,2800)}
+function stopFeed(){clearInterval(ftimer);ftimer=null}
+var fp=$("feedpause");
+if(reduce){paused=true;fp.textContent="Play";fp.setAttribute("aria-pressed","true")}
+fp.addEventListener("click",function(){
+  paused=!paused;fp.setAttribute("aria-pressed",paused);fp.textContent=paused?"Play":"Pause";
+  if(paused)stopFeed();else{ if(reduce){pushFeed()} else startFeed()}
+});
+if(!paused)startFeed();
+document.addEventListener("visibilitychange",function(){if(document.hidden)stopFeed();else if(!paused)startFeed()});
+fl.addEventListener("click",function(e){var a=e.target.closest("[data-pk]");if(a){selectPk(a.getAttribute("data-pk"))}});
 
-    // engraved panel line following the outline, front and back
-    var ring=new THREE.Shape(inset(1.05)); ring.holes.push(new THREE.Path(inset(1.3)));
-    var grooveGeo=new THREE.ShapeGeometry(ring);
-    var grooveMat=new THREE.MeshStandardMaterial({color:0x050506,roughness:0.6,metalness:0.4,transparent:true,polygonOffset:true,polygonOffsetFactor:-2});
-    var gF=new THREE.Mesh(grooveGeo,grooveMat); gF.position.z=F+0.002;
-    var gB=new THREE.Mesh(grooveGeo,grooveMat); gB.position.z=-F-0.002; gB.rotation.y=Math.PI;
-    // a fine bright chamfer just inside the groove
-    var lip=new THREE.Shape(inset(1.3)); lip.holes.push(new THREE.Path(inset(1.38)));
-    var lipMat=new THREE.MeshStandardMaterial({color:0x9a9aa2,roughness:0.2,metalness:1,transparent:true,polygonOffset:true,polygonOffsetFactor:-2});
-    var lF=new THREE.Mesh(new THREE.ShapeGeometry(lip),lipMat); lF.position.z=F+0.003;
-
-    // etched wordmark along the lower-right arm
-    var tc=document.createElement('canvas'); tc.width=1024; tc.height=128;
-    var tx=tc.getContext('2d'); tx.fillStyle='rgba(255,255,255,0.9)';
-    tx.font='600 92px Inter, Helvetica, Arial, sans-serif'; tx.textAlign='center'; tx.textBaseline='middle';
-    var word='X E N L U M A'; tx.fillText(word,512,66);
-    var ttex=new THREE.CanvasTexture(tc);
-    var textMat=new THREE.MeshBasicMaterial({map:ttex,transparent:true,color:0xd8d8de,opacity:0.6,polygonOffset:true,polygonOffsetFactor:-3});
-    var tm=new THREE.Mesh(new THREE.PlaneGeometry(14,1.75),textMat);
-    tm.position.set(L*0.5,-L*0.5,F+0.004); tm.rotation.z=-Math.PI/4;
-    textMat.userData.base=0.6;
-    // small serial line on the upper-left arm
-    var sc=document.createElement('canvas'); sc.width=1024; sc.height=96;
-    var sx=sc.getContext('2d'); sx.fillStyle='rgba(255,255,255,0.9)';
-    sx.font='500 54px Inter, Helvetica, Arial, sans-serif'; sx.textAlign='center'; sx.textBaseline='middle';
-    sx.fillText('BD DEPARTMENT  ·  PODGORICA',512,50);
-    var serialMat=new THREE.MeshBasicMaterial({map:new THREE.CanvasTexture(sc),transparent:true,color:0xc8c8ce,opacity:0.42,polygonOffset:true,polygonOffsetFactor:-3});
-    serialMat.userData.base=0.42;
-    var sm=new THREE.Mesh(new THREE.PlaneGeometry(13,1.22),serialMat);
-    sm.position.set(-L*0.5,L*0.5,F+0.004); sm.rotation.z=-Math.PI/4;
-
-    [gF,gB,lF,tm,sm].forEach(function(m){m.renderOrder=3; solid.add(m);});
-    detailMats.push(grooveMat,lipMat,textMat,serialMat);
-  })();
-
-  // a highlight that glides across the face while the X is at rest
-  var sweep=new THREE.PointLight(0xffffff,0,60,2); scene.add(sweep);
-  group.scale.setScalar(9/(2*N+1));
-
-  function resize(){
-    var w=stage.clientWidth,h=stage.clientHeight;
-    renderer.setSize(w,h,false);
-    camera.aspect=w/h;
-    camera.position.z=w/h<1.2?36:31;
-    camera.updateProjectionMatrix();
-  }
-  resize();
-  if(window.ResizeObserver) new ResizeObserver(resize).observe(stage); else addEventListener('resize',resize);
-
-  var dragging=false,lastX=0,lastY=0,spinY=0,spinX=0,velY=0,tiltX=0,tiltY=0;
-  stage.addEventListener('pointerdown',function(e){dragging=true;lastX=e.clientX;lastY=e.clientY;stage.setPointerCapture(e.pointerId);trigger();});
-  stage.addEventListener('pointermove',function(e){
-    var rct=stage.getBoundingClientRect();
-    tiltY=((e.clientX-rct.left)/rct.width-.5)*0.5;
-    tiltX=((e.clientY-rct.top)/rct.height-.5)*0.4;
-    if(!dragging) return;
-    velY=(e.clientX-lastX)*0.008; spinY+=velY; spinX+=(e.clientY-lastY)*0.006;
-    spinX=Math.max(-0.9,Math.min(0.9,spinX));
-    lastX=e.clientX;lastY=e.clientY;
+/* ---------- PACKAGES ---------- */
+var tabs=$("pktabs"),panels=$("pkpanels");
+var arrowSvg='<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+ORDER.forEach(function(id,i){
+  var p=P[id];
+  var b=document.createElement("button");
+  b.className="pk-tab";b.id="tab-"+id;b.setAttribute("role","tab");b.setAttribute("aria-controls","panel-"+id);
+  b.setAttribute("aria-selected",i===0?"true":"false");b.tabIndex=i===0?0:-1;b.dataset.pk=id;
+  b.innerHTML='<span class="chip" style="background:'+p.color+'" aria-hidden="true">'+p.chip+'</span>'+esc(p.short);
+  tabs.appendChild(b);
+  var labels=["Step 1 · Free result","Step 2 · Small first step","Step 3 · Monthly"];
+  var rungs=p.steps.map(function(s,j){
+    return '<div class="rung'+(j===0?' free':'')+'">'+
+      '<div class="rung-step"><span>'+labels[j]+'</span></div>'+
+      '<h4>'+esc(s.t)+'</h4>'+
+      '<div class="price">'+esc(s.price)+(s.unit?' <small>'+esc(s.unit)+'</small>':'')+'</div>'+
+      '<p>'+esc(s.d)+'</p>'+
+      '<div class="when"><span><b>Time:</b> '+esc(s.time)+'</span><span><b>From you:</b> '+esc(s.effort)+'</span></div>'+
+      '<span class="rung-arrow" aria-hidden="true">'+arrowSvg+'</span></div>';
+  }).join("");
+  var lim='';
+  if(p.limit)lim+='<div><h4>Boundary</h4><p>'+esc(p.limit)+'</p></div>';
+  if(p.bonus)lim+='<div><h4>Bonuses with the monthly plan</h4><ul>'+p.bonus.map(function(x){return '<li>'+esc(x)+'</li>'}).join("")+'</ul></div>';
+  if(p.nope)lim+='<div><h4>What we don\u2019t promise</h4><p>'+esc(p.nope)+'</p></div>';
+  if(!lim)lim='<div><h4>Why you can check us</h4><p>'+esc(p.proof)+'</p></div>';
+  var d=document.createElement("div");
+  d.className="pk-panel"+(i===0?" on":"");d.id="panel-"+id;d.setAttribute("role","tabpanel");d.setAttribute("aria-labelledby","tab-"+id);d.tabIndex=0;
+  d.innerHTML='<div class="pk-top"><div><span class="pk-trigger">\u25CF '+esc(p.trigger)+'</span><h3>'+esc(p.name)+'</h3><p class="pk-dream">'+esc(p.dream)+'</p></div>'+
+    '<dl class="pk-meta"><div><dt>For</dt><dd>'+esc(p.who)+'</dd></div><div><dt>Why you can check us</dt><dd>'+esc(p.proof)+'</dd></div></dl></div>'+
+    '<div class="ladder">'+rungs+'</div>'+
+    '<div class="pk-bottom"><div class="guar"><div class="gname"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#c8f56a" stroke-width="2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>Guarantee: \u201c'+esc(p.gname)+'\u201d</div><p>'+esc(p.gtext)+'</p></div>'+
+    '<div class="limits">'+lim+'</div></div>'+
+    '<div class="pk-cta"><a class="btn btn-primary" href="#request" data-req="'+id+'">Get the free result <span class="arr" aria-hidden="true">\u2192</span></a><small>No card. No call required.</small></div>';
+  panels.appendChild(d);
+});
+function selectPk(id,focus){
+  ORDER.forEach(function(x){
+    var on=x===id,t=$("tab-"+x),pn=$("panel-"+x);
+    t.setAttribute("aria-selected",on);t.tabIndex=on?0:-1;pn.classList.toggle("on",on);
   });
-  function up(){dragging=false;}
-  stage.addEventListener('pointerup',up); stage.addEventListener('pointercancel',up);
-  stage.addEventListener('pointerleave',function(){tiltX=0;tiltY=0;});
+  if(focus)$("tab-"+id).focus();
+}
+tabs.addEventListener("click",function(e){var b=e.target.closest(".pk-tab");if(b)selectPk(b.dataset.pk)});
+tabs.addEventListener("keydown",function(e){
+  var cur=ORDER.indexOf(document.activeElement.dataset.pk);if(cur<0)return;
+  var n=null;
+  if(e.key==="ArrowRight")n=(cur+1)%ORDER.length;
+  else if(e.key==="ArrowLeft")n=(cur-1+ORDER.length)%ORDER.length;
+  else if(e.key==="Home")n=0;else if(e.key==="End")n=ORDER.length-1;
+  if(n!==null){e.preventDefault();selectPk(ORDER[n],true)}
+});
+panels.addEventListener("click",function(e){var a=e.target.closest("[data-req]");if(a)$("f-pk").value=a.getAttribute("data-req")});
 
-  var HOLD=1.2, OUT=1.5, FLOAT=1.1, IN=1.9, SETTLE=0.4, CYCLE=HOLD+OUT+FLOAT+IN+SETTLE;
-  var t0=performance.now()/1000, offset=0.6;
-  function trigger(){ var t=((performance.now()/1000-t0)+offset)%CYCLE; if(t<HOLD-0.3) offset+=(HOLD-0.05)-t; }
-  function ease(t){return t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;}
-  function clamp(v){return v<0?0:v>1?1:v;}
+/* ---------- CALCULATOR ---------- */
+var cseg=$("calcseg"),cur="outbound",rc=$("rolecost"),mo=$("months");
+ORDER.forEach(function(id){
+  var b=document.createElement("button");b.type="button";b.textContent=P[id].short;b.dataset.pk=id;
+  b.setAttribute("aria-pressed",id===cur);cseg.appendChild(b);
+});
+function setCalcPk(id){
+  cur=id;Array.prototype.forEach.call(cseg.children,function(b){b.setAttribute("aria-pressed",b.dataset.pk===id)});
+  rc.value=P[id].role.toLocaleString("en-US");calc();
+}
+cseg.addEventListener("click",function(e){var b=e.target.closest("button");if(b)setCalcPk(b.dataset.pk)});
+function calc(){
+  var role=parseFloat(String(rc.value).replace(/[^0-9.]/g,""))||0,m=+mo.value,us=monthly[cur];
+  $("monthsv").textContent=m;$("o-m").textContent=m;
+  if(role<=0){$("o-role").textContent="—";$("o-us").textContent=fmt(us*m);$("o-diff").textContent="Enter the role's cost";$("b-role").style.width="0%";$("b-us").style.width="100%";return}
+  $("o-role").textContent=fmt(role*m);$("o-us").textContent=fmt(us*m);
+  var diff=(role-us)*m;
+  $("o-diff").textContent=(diff>=0?"":"\u2212")+fmt(Math.abs(diff))+(diff>=0?" saved":" more");
+  var mx=Math.max(role,us,1);
+  $("b-role").style.width=(role/mx*100)+"%";$("b-us").style.width=(us/mx*100)+"%";
+  var note="Our plan: "+fmt(us)+" per month for "+P[cur].short+". Default role cost ("+fmt(P[cur].role)+") is "+P[cur].roleSrc+". ";
+  if(cur==="partner")note+="The monthly plan is offered only after the $2,100 sprint. ";
+  note+="Every package still starts with a free result.";
+  $("calcnote").textContent=note;
+}
+rc.addEventListener("input",calc);
+rc.addEventListener("blur",function(){var v=parseFloat(String(rc.value).replace(/[^0-9.]/g,""));rc.value=isNaN(v)?"":Math.round(v).toLocaleString("en-US");calc()});
+mo.addEventListener("input",calc);
+setCalcPk(cur);
 
-  var visible=true;
-  if(window.IntersectionObserver) new IntersectionObserver(function(es){visible=es[0].isIntersecting;}).observe(stage);
+/* ---------- QUIZ ---------- */
+var qf=$("quizform"),qs=qf.querySelectorAll(".quiz-q"),qi=0,qerr=$("quizerr"),qback=$("quizback"),qnext=$("quiznext"),qres=$("quizres"),bars=document.querySelectorAll(".quiz-progress i");
+function showQ(i){
+  qi=i;Array.prototype.forEach.call(qs,function(f,j){f.hidden=j!==i});
+  Array.prototype.forEach.call(bars,function(b,j){b.classList.toggle("on",j<=i)});
+  qback.hidden=i===0;qnext.innerHTML=(i===2?"Show my package":"Next")+' <span class="arr" aria-hidden="true">\u2192</span>';qerr.textContent="";
+}
+function val(n){var c=qf.querySelector('input[name="'+n+'"]:checked');return c?c.value:null}
+qf.addEventListener("submit",function(e){
+  e.preventDefault();
+  if(!val("q"+qi)){qerr.textContent="Pick one option to continue.";return}
+  if(qi<2){showQ(qi+1);var first=qs[qi].querySelector("input");if(first)first.focus();return}
+  var pk=val("q0"),stage=val("q1"),start=val("q2"),p=P[pk];
+  var stepIdx={free:0,entry:1,main:2}[start];
+  if(pk==="partner"&&stepIdx===2)stepIdx=1;
+  var s=p.steps[stepIdx];
+  var why={open:"While the seat is open, this keeps the work moving.",new:"Your new hire starts on day one with the work already in hand.",none:"No hire needed: we do the work and you approve it."}[stage];
+  var extra=stepIdx>0?" Every package can still start with the free result: "+p.steps[0].t.toLowerCase()+" in "+p.steps[0].time+".":"";
+  if(pk==="partner"&&start==="main")extra+=" The monthly partner plan is offered only after the sprint.";
+  qres.innerHTML='<span class="tag" style="justify-self:start;color:'+p.color+';border-color:'+p.color+'66">Your fit</span>'+
+    '<h4>'+esc(p.short)+': start with '+esc(s.t)+'</h4>'+
+    '<p><b style="color:var(--text)">'+esc(s.price)+(s.unit?' '+esc(s.unit):'')+'</b> \u00b7 '+esc(s.time)+'. '+esc(why)+esc(extra)+'</p>'+
+    '<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:6px"><a class="btn btn-primary" href="#request" id="quizgo">Get the free result <span class="arr" aria-hidden="true">\u2192</span></a><a class="btn btn-ghost" href="#packages" id="quizsee">See the full package</a><button type="button" class="btn btn-ghost" id="quizagain">Start over</button></div>';
+  qf.hidden=true;qres.hidden=false;qres.focus();
+  $("quizgo").addEventListener("click",function(){$("f-pk").value=pk});
+  $("quizsee").addEventListener("click",function(){selectPk(pk)});
+  $("quizagain").addEventListener("click",function(){qf.reset();qres.hidden=true;qf.hidden=false;showQ(0);qs[0].querySelector("input").focus()});
+});
+qback.addEventListener("click",function(){if(qi>0)showQ(qi-1)});
+showQ(0);
 
-  var dummy=new THREE.Object3D(), rotY=0, prev=performance.now()/1000;
-  function frame(){
-    requestAnimationFrame(frame);
-    if(!visible) return;
-    var now=performance.now()/1000, dt=Math.min(now-prev,0.05); prev=now;
-    var t=reduce?0:((now-t0)+offset)%CYCLE;
-    for(var i=0;i<cubes.length;i++){
-      var u=cubes[i],k;
-      if(t<HOLD) k=0;
-      else if(t<HOLD+OUT) k=ease(clamp((t-HOLD-u.delay*0.6)/(OUT-0.25)));
-      else if(t<HOLD+OUT+FLOAT) k=1;
-      else k=1-ease(clamp((t-HOLD-OUT-FLOAT-(0.53-u.delay)*0.9)/(IN-0.5)));
-      var b=Math.sin(now*1.3+u.bob)*0.22*k;
-      dummy.position.set(u.home.x+(u.far.x-u.home.x)*k, u.home.y+(u.far.y-u.home.y)*k+b, u.home.z+(u.far.z-u.home.z)*k);
-      dummy.rotation.set(u.rot.x*k,u.rot.y*k,u.rot.z*k);
-      dummy.updateMatrix();
-      mesh.setMatrixAt(i,dummy.matrix);
-    }
-    mesh.instanceMatrix.needsUpdate=true;
-    // swap: solid X at rest, cubes only while breaking apart
-    var fadeOut=clamp((t-HOLD)/0.35), fadeIn=clamp((t-(CYCLE-SETTLE))/SETTLE);
-    var op=0; // always show the small x pieces, never the smooth solid X
-    solidMat.opacity=op; solid.visible=op>0.001;
-    for(var j=0;j<detailMats.length;j++){ var dm=detailMats[j]; dm.opacity=op*(dm.userData.base||1); }
-    var sw=reduce?0.5:clamp(t/HOLD);
-    sweep.position.set(-16+32*sw, 9-12*sw, 14);
-    sweep.intensity=reduce?0:Math.sin(Math.PI*sw)*2.2*op;
-    solidMat.depthWrite=op>0.999;
-    mesh.visible=op<0.999;
-    if(!dragging){ velY*=0.94; spinY+=velY; spinX*=0.97; }
-    if(!reduce) rotY+=dt*0.28;
-    root.rotation.y=-0.55+Math.sin(rotY)*0.45+spinY;
-    root.rotation.x=0.28+spinX;
-    group.rotation.x+=(tiltX-group.rotation.x)*0.05;
-    group.rotation.y+=(tiltY-group.rotation.y)*0.05;
-    group.rotation.z=Math.sin(rotY*0.7)*0.06;
-    renderer.render(scene,camera);
-  }
-  frame();
+/* ---------- REQUEST FORM ---------- */
+var fpk=$("f-pk");
+ORDER.forEach(function(id){var o=document.createElement("option");o.value=id;o.textContent=P[id].short;fpk.appendChild(o)});
+var rf=$("reqform"),ok=$("reqok");
+function setErr(id,msg){var el=$(id);el.setAttribute("aria-invalid",msg?"true":"false");$(id+"-e").textContent=msg||"";if(msg)el.setAttribute("aria-describedby",id+"-e");else el.removeAttribute("aria-describedby")}
+rf.addEventListener("submit",function(e){
+  e.preventDefault();
+  var n=$("f-name").value.trim(),em=$("f-email").value.trim(),st=$("f-site").value.trim(),pk=fpk.value,sg=$("f-sig").value.trim();
+  var bad=null;
+  setErr("f-name",n?"":"Please add your name.");if(!n)bad=bad||"f-name";
+  var emOk=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em);setErr("f-email",emOk?"":"Please add a valid work email.");if(!emOk)bad=bad||"f-email";
+  var stOk=/^(https?:\/\/)?[^\s.]+\.[^\s]{2,}$/i.test(st);setErr("f-site",stOk?"":"Please add your company website, e.g. example.com.");if(!stOk)bad=bad||"f-site";
+  if(bad){$(bad).focus();return}
+  var p=P[pk];
+  var subject="Free result request: "+p.short+" for "+st;
+  var body="Name: "+n+"\nWork email: "+em+"\nCompany website: "+st+"\nPackage: "+p.name+"\nFree result: "+p.steps[0].t+" ("+p.steps[0].time+")\n"+(sg?"What changed: "+sg+"\n":"");
+  var href="mailto:danilo@xenluma.com?subject="+encodeURIComponent(subject)+"&body="+encodeURIComponent(body);
+  ok.innerHTML='<strong>Almost done. Your email is ready.</strong><p>Your email app should open with the request filled in. Press send and we\u2019ll reply from danilo@xenluma.com. If nothing opened, <a href="'+esc(href)+'">click here</a> or write to <a href="mailto:danilo@xenluma.com">danilo@xenluma.com</a>.</p>';
+  ok.hidden=false;ok.focus();
+  try{window.location.href=href}catch(_){}
+});
 
-  function fallback(){
-    var d=document.createElement('div'); d.className='stage-fallback';
-    var s='';for(var x=0;x<9;x++)for(var y=0;y<9;y++){if(Math.abs(x-y)<=1||Math.abs(x+y-8)<=1)s+='<rect x="'+(x+.05)+'" y="'+(y+.05)+'" width=".9" height=".9" fill="#111113" stroke="#55555b" stroke-width=".04"/>';}
-    d.innerHTML='<svg width="46%" viewBox="0 0 9 9">'+s+'</svg>';
-    stage.appendChild(d);
-  }
+/* ---------- FAQ ---------- */
+var FAQ=[
+  ["Is the free result really free?","Yes. No card and no call required. You get the work, and if it isn't useful, you won't hear from us again."],
+  ["What do you need from me for the free result?","For four packages, nothing: we build it from public data and your website. Clean Pipeline needs one plain accounts export (name, domain, owner, created date, no contact data), deleted within 7 days, with a short NDA before you send it."],
+  ["Do you need access to our CRM, inbox or domain?","Not before you pay. We never send from your domains: we load messages into your own tool and you press start."],
+  ["We're already hiring for this role. Why you?","We don't replace the hire. Your new person starts on day one with a ready list, map or matrix, and the work keeps moving while the seat is open."],
+  ["How does billing work?","One-time packages are invoiced when delivered. Monthly plans are invoiced every week for what was delivered, due in 3 days. Work pauses if a payment is late. You can cancel any week."],
+  ["Do you guarantee meetings, won bids or signed partners?","No. Those depend on your conversations. We guarantee the work and its deadlines, and each package says what happens if we miss."],
+  ["Where does the data come from?","Public sources: job posts, SAM.gov and USAspending, company websites, public plan pages and news. Every point carries its link and date so you can check it."],
+  ["Do you work with sensitive government data?","No. For federal work we use public solicitation documents and public company data only. We don't handle CUI, ITAR-controlled or classified information, and you submit the proposal yourself."],
+  ["How many clients do you take?","In January, at most 4 new clients per package. That's our real capacity, not a sales tactic."],
+  ["Who is Xenluma?","A company registered in Podgorica, Montenegro, working with B2B teams in the US. Our research runs on our own software that reads public sources."]
+];
+$("faqlist").innerHTML=FAQ.map(function(f,i){return '<details class="rv'+(i%3?' d'+(i%3):'')+'"><summary>'+esc(f[0])+'<span class="pm" aria-hidden="true"></span></summary><div class="faq-a"><p>'+esc(f[1])+'</p></div></details>'}).join("");
+
+/* ---------- URL PARAM ?p=outbound ---------- */
+try{
+  var qp=new URLSearchParams(location.search).get("p");
+  if(qp&&P[qp]){selectPk(qp);fpk.value=qp;setCalcPk(qp)}
+}catch(_){}
+
+/* ---------- REVEAL ---------- */
+var rvs=document.querySelectorAll(".rv");
+if(reduce||!("IntersectionObserver" in window)){Array.prototype.forEach.call(rvs,function(el){el.classList.add("in")})}
+else{
+  var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add("in");io.unobserve(en.target)}})},{rootMargin:"0px 0px -8% 0px",threshold:.08});
+  Array.prototype.forEach.call(rvs,function(el){io.observe(el)});
+}
 })();
 </script>
-
-
-<script>
-(function(){
-var P=[{n:'BD Department, one month',fee:6000,mt:0,cap:false,note:'Flat $6,000 a month: no per-meeting fee, no commission. The starting number is a placeholder, not a forecast. Set your own.'},{n:'BD Team, one month',fee:3000,mt:250,cap:true,note:'$250 is billed only for qualified meetings that are held, up to your cap. The starting number is a placeholder, not a forecast. Set your own.'}];
-var $=function(i){return document.getElementById(i)},cur=1;
-var usd=function(x){return (x<0?'−$':'$')+Math.round(Math.abs(x)).toLocaleString('en-US')};
-function setPlan(i){cur=i;document.querySelectorAll('.plans button').forEach(function(b){b.setAttribute('aria-pressed',String(+b.dataset.plan===i))});$('f-cap').hidden=!P[i].cap;calc()}
-function calc(){var p=P[cur],m=+$('r-meet').value,cap=+$('r-cap').value,c=$('r-close').value/100,v=+$('r-val').value,g=$('r-mar').value/100;
-var billed=p.cap?Math.min(m,cap):m;
-var cost=p.fee+p.mt*billed;
-var deals=m*c,rev=deals*v,net=rev*g-cost;
-$('o-meet').textContent=m;$('o-cap').textContent=cap;$('o-close').textContent=Math.round(c*100)+'%';$('o-val').textContent=usd(v);$('o-mar').textContent=Math.round(g*100)+'%';
-$('s-meet').textContent=p.note;
-$('res-title').textContent=p.n;$('v-deals').textContent=deals.toFixed(1);$('v-rev').textContent=usd(rev);$('v-cost').textContent=usd(cost);$('v-net').textContent=usd(net);
-$('v-roi').textContent=cost>0&&rev>0?((rev*g)/cost).toFixed(1)+'×':'–';
-var per=v*g,be=$('v-be');
-if(per<=0){be.textContent='Set a margin above zero to see break-even.';}
-else{var need=cost/per;be.innerHTML='<b>Break-even: '+(need<1?'about '+Math.max(1,Math.round(need*100))+'% of one new client':need.toFixed(1)+' new clients')+' a month.</b> Everything after that is profit for you.';}}
-document.querySelectorAll('.plans button').forEach(function(b){b.addEventListener('click',function(){setPlan(+b.dataset.plan)})});
-['r-meet','r-cap','r-close','r-val','r-mar'].forEach(function(i){$(i).addEventListener('input',calc)});
-setPlan(1);
-})();
-</script>
-</body></html>
+</body>
+</html>
