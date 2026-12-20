@@ -218,6 +218,20 @@ footer .logo{font-size:19px;margin-bottom:14px}
 .met div{display:grid;grid-template-columns:10em minmax(0,1fr);gap:16px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--ln)}
 .met b{font-size:28px;font-weight:560;letter-spacing:-.03em;line-height:1.05;color:#fff;white-space:nowrap;font-stretch:92%}
 .met span{font-size:14.5px;color:var(--mu);line-height:1.4}
+
+.rr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.rc{border:1px solid var(--ln);border-radius:var(--r);padding:26px;background:var(--s1);display:flex;flex-direction:column;gap:12px;min-width:0}
+.rc .tg{font-size:13px;color:var(--blue2);letter-spacing:.04em;text-transform:uppercase;margin:0}
+.rc h3{font-size:21px;margin:0;display:flex;gap:10px;align-items:flex-start}
+.rc p{color:#c8c8cf;margin:0;font-size:15.5px}
+.rn{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:4px 0}
+.rn div{border-top:1px solid var(--ln2);padding-top:10px;min-width:0}
+.rn b{display:block;font-size:26px;color:#fff;font-weight:600;line-height:1.1}
+.rn span{display:block;font-size:13px;color:var(--mu);margin-top:4px}
+.rc .yg{color:var(--tx)}.rc .src{font-size:13.5px;color:var(--mu2)}.rc .src a{color:var(--mu)}
+.rc .go{margin-top:auto;font-size:15px}
+@media(max-width:860px){.rr{grid-template-columns:1fr}}
+@media(max-width:480px){.rn b{font-size:21px}.rc{padding:20px}}
 </style>
 </head><body>
 <header class="nav"><div class="w">
@@ -294,6 +308,10 @@ footer .logo{font-size:19px;margin-bottom:14px}
   <div class="pr"><b>$9,450</b><i>a month</i></div>
 </li></ol>
   <div class="tl2"><p><b>Who sends.</b> Nothing is sent in your name.</p><p><b>What we don't promise.</b> Winning the bid. We use public solicitation documents and public company data only. We never handle classified information or controlled data such as CUI or ITAR. Your authorized person talks to the contracting officer and signs every registration and certification. We prepare the questions and the agenda (FAR 3.104).</p></div>
+</div></section>
+<section class="sec" id="real-run"><div class="w">
+  <div class="head"><h2>Real runs on live data</h2></div>
+  <div class="rr" style="grid-template-columns:1fr;max-width:860px"><article class="rc" id="run-radar"><p class="tg">Real run on a live federal solicitation</p><h3><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 12l6-4.5"/><path d="M12 7a5 5 0 1 0 5 5"/><circle cx="12" cy="12" r="1" fill="currentColor"/></svg>One 46 page RFP turned into 277 tracked requirements</h3><p>The Compliance Pack step runs on the same tool. On a live Department of Energy RFP (89303326REM000152) it pulled every shall and must from Section L, each with its page and section.</p><div class="rn"><div><b>277</b><span>requirements in the matrix</span></div><div><b>46</b><span>pages read</span></div><div><b>100%</b><span>of rows carry a page number</span></div></div><p class="yg"><b>What you get:</b> Before you decide to bid, you see every requirement on one sheet with its page. Proposal guides put a manual matrix at 8 to 16 hours for 100 to 300 requirements.</p><p class="src">Sources: <a href="https://www.emcbc.doe.gov/SEB/Files/Hanford222S/FinalRFP/Sec%20L%20%5BFinal%20RFP%5D%20-%2089303326REM000152.pdf" rel="noopener">The solicitation (DOE, public PDF)</a> · <a href="https://blog.contrl.ai/compliance-matrix-rfp-guide" rel="noopener">Manual time estimate (contrl guide)</a></p></article></div>
 </div></section>
 <section class="sec" id="example"><div class="w ws">
   <div><h2>What the result looks like</h2><p class="mu">Fictional company, real public data. The three SAM.gov opportunities are real.</p><div class="met"><div><b>3</b><span>live SAM.gov opportunities read, attachments included</span></div><div><b>1 bid</b><span>and 2 skips, each with a one line reason</span></div><div><b>17 days</b><span>left on the opportunity we said to bid</span></div></div><p><a class="btn b2" href="../../sample/xenluma-bid-ready-sample.pdf">Open the full sample (PDF) <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p></div>
