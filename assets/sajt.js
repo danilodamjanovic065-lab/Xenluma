@@ -30,7 +30,7 @@ let B;const pit=()=>{if(!f)return;let P={};try{P=JSON.parse(f.dataset.pit)}catch
  // plaćena stepenica: naslov, tekst i dugme ne smiju nuditi besplatni korak
  const h=$('#s-h');if(!h)return;const v=sel.value,i=v.lastIndexOf(', $'),b=$('.btn',f);if(!B)B={h:h.textContent,t:$('#s-t').textContent,n:$('#s-n').textContent,b:b.textContent};const pl=i>0,im=v.slice(0,i);
  h.textContent=pl?'Ask for '+im:B.h;b.textContent=pl?'Ask for '+im:B.b;$('#s-t').textContent=pl?v.slice(i+2)+'. You pay nothing now. You read the agreement first.':B.t;$('#s-n').textContent=pl?'Next: we reply, you read the agreement, and you decide. Work starts after you sign and pay.':B.n;};
-if(sel){sel.addEventListener('change',pit);const id=new URLSearchParams(location.search).get('step'),o=id&&[...sel.options].find(x=>x.dataset.id===id||x.dataset.stari===id);if(o)sel.value=o.value;pit();addEventListener('pageshow',()=>{if(o&&!f.hidden)sel.value=o.value;pit()})}
+if(sel){sel.addEventListener('change',pit);const id=new URLSearchParams(location.search).get('step'),o=id&&[...sel.options].find(x=>x.dataset.id===id||(x.dataset.stari||'').split(' ').includes(id));if(o)sel.value=o.value;pit();addEventListener('pageshow',()=>{if(o&&!f.hidden)sel.value=o.value;pit()})}
 D.addEventListener('click',e=>{const a=e.target.closest('[data-step]');if(!a||!sel)return;const o=[...sel.options].find(x=>x.value===a.dataset.step);if(o){if(f.hidden)$('.nz').click();sel.value=o.value;pit();setTimeout(()=>$('#f-name').focus({preventScroll:true}),50)}});
 if(f){const d=$('.done'),t=$('textarea',d),po=$('[role=status]',d);
  f.addEventListener('submit',e=>{e.preventDefault();const v=Object.fromEntries(['name','email','site'].map(k=>[k,$('#f-'+k).value.trim()])),
